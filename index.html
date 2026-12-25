@@ -42,6 +42,7 @@ label.f{display:block;font-size:14px;font-weight:600}label.f>*{margin-top:4px;fo
 main{padding-bottom:90px}.in{max-width:1080px;margin:auto;padding:0 clamp(16px,3.5vw,44px)}
 </style>
 <div id="bar"><button data-a="menu">메뉴</button><b>특수교육 A<i>2</i>Z 부산</b></div>
+<div id="langs" role="group" aria-label="Language"></div><p id="lnote" hidden></p>
 <button id="shade" data-a="menu" aria-label="메뉴 닫기" hidden></button>
 <div id="app"><aside id="side"><div id="sidein"></div><div id="visits"></div></aside><main id="main" tabindex="-1" style="outline:0"></main></div>
 <style>
@@ -57,7 +58,7 @@ section{margin-top:30px}section>h2{margin-bottom:12px}
 @media(min-width:680px){.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1000px){.g3{grid-template-columns:repeat(3,minmax(0,1fr))}}.org .end{margin-top:auto}.org .end .call{margin:0}.svc>div+div{margin-top:24px}.svc h3{margin-bottom:8px}.svc li>.row{flex-direction:column;align-items:flex-start;gap:2px;height:100%}.svc li .t{padding:4px 14px 4px 0;min-height:38px;display:inline-flex;align-items:center}.now{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 .list,.links{list-style:none;padding:0;margin:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr))}.list>li,.links>li{padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--card)}
 .list.mini{grid-template-columns:repeat(auto-fill,minmax(min(100%,145px),1fr))}.nl{display:block}.nl>li{border-width:1.5px 0 0;border-radius:0;background:none;padding:12px 0}
-section:has(>details[data-ap]){display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));grid-auto-flow:row dense}section:has(>details[data-ap])>*:not(details[data-ap]){grid-column:1/-1}section>details[data-ap]{margin:0}.bix{columns:3 280px;column-gap:12px}.bix .card{break-inside:avoid;margin:0 0 12px;padding:12px 16px}.bix .card ul{list-style:none;margin:6px 0 0;padding:0}.bix li{border-top:1px solid #8883}.bix a{display:block;padding:7px 0;line-height:1.4}@media(max-width:679px){.bix .card{padding:10px 14px}.bix .card ul{display:flex;flex-wrap:wrap;gap:0 14px}.bix li{border:0}}footer>div{display:flex;flex-wrap:wrap;align-items:center;gap:2px 20px;margin:3px 0}@media(min-width:900px){.apb{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)!important}}.apb .ck{display:flex;flex-wrap:wrap;gap:0 20px}.apb .ck label{width:auto}.gb>h4+ul{display:flex;flex-wrap:wrap;gap:0 30px}.apm{margin:6px 0 16px;padding-left:20px}.apm li{margin:3px 0}section>details[data-ap][open]{grid-column:1/-1}
+section:has(>details[data-ap]){display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));grid-auto-flow:row dense}section:has(>details[data-ap])>*:not(details[data-ap]){grid-column:1/-1}section>details[data-ap]{margin:0}.bix{columns:3 280px;column-gap:12px}.bix .card{break-inside:avoid;margin:0 0 12px;padding:12px 16px}.bix .card ul{list-style:none;margin:6px 0 0;padding:0}.bix li{border-top:1px solid #8883}.bix a{display:block;padding:7px 0;line-height:1.4}@media(max-width:679px){.bix .card{padding:10px 14px}.bix .card ul{display:flex;flex-wrap:wrap;gap:0 14px}.bix li{border:0}}footer>div{display:flex;flex-wrap:wrap;align-items:center;gap:2px 20px;margin:3px 0}@media(min-width:900px){.apb{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)!important}}.apb .ck{display:flex;flex-wrap:wrap;gap:0 20px}.apb .ck label{width:auto}.gb>h4+ul{display:flex;flex-wrap:wrap;gap:0 30px}.brk{flex:0 0 100%;height:0;margin-top:-8px}.brk.off{display:none}.nl .row .b{padding-inline:12px}@media(max-width:679px){.nl .row{gap:6px}.nl .row .b{padding-inline:10px;font-size:15px}.nl .row .t{padding-inline:4px}}#langs{display:flex;justify-content:flex-end;gap:2px;background:var(--side);padding:3px 14px}#langs button{border:0;background:none;color:#fff;font-size:14px;min-height:34px;padding:3px 10px;border-radius:7px;cursor:pointer;white-space:nowrap}#langs button[aria-pressed=true]{background:#ffc933;color:#2a1f3d;font-weight:700}html:not([lang=ko]) #fb{max-width:46vw}@media(min-width:680px){html:not([lang=ko]) #fb{right:18px;bottom:78px}}#lnote{background:#fff3c4;color:#2a1f3d;font-size:13px;line-height:1.5;padding:5px 24px;text-align:right}@media(max-width:679px){#langs{justify-content:center;padding:2px 4px}#langs button{padding:3px 7px;min-height:38px}#lnote{text-align:left;padding:6px 16px}}html[lang|=zh] body{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Gothic A1",sans-serif;word-break:normal}html[lang=ja] body{font-family:"Hiragino Sans","Yu Gothic UI",Meiryo,"Noto Sans JP","Gothic A1",sans-serif;word-break:normal}html[lang=vi] body,html[lang=en] body{font-family:"Segoe UI",Roboto,"Noto Sans","Gothic A1",sans-serif}html:not([lang=ko]) .tabs a,html:not([lang=ko]) #side nav a{word-break:normal;overflow-wrap:normal}.apm{margin:6px 0 16px;padding-left:20px}.apm li{margin:3px 0}section>details[data-ap][open]{grid-column:1/-1}
 [hidden]{display:none!important}.foldb{margin-top:10px}section>.foldb{justify-self:start}
 .info{border-top:1.5px solid var(--line);padding:16px 0}.info p,.info ul{margin-top:6px;max-width:44em}.info ul,.card ol,.card ul{padding-left:1.2em}
 .ck label{display:flex;gap:10px;padding:9px 0;cursor:pointer}.ck input:checked+span{color:var(--soft);text-decoration:line-through}
@@ -1949,7 +1950,7 @@ db.cur=inc[0].id})},'가져오기')}
 const addScrap=(t,u,n,g)=>{if(P().scraps.some(s=>s.t===t&&s.u===u))return toast('이미 스크랩에 있습니다');P().scraps.push({id:uid(),up:Date.now(),t,u,n,g});save();toast('스크랩에 담았습니다');render()};
 const plain=h=>h.replace(/<\/li>/g,'\n').replace(/<li>/g,'- ').replace(/<[^>]+>/g,'').trim();
 /* 동작 */
-const ACT={bgrp(e,d){BK=d.k;render()},bopen(e,d){e.preventDefault();openA.clear();openA.add(d.id);BK=A.find(a=>a.id===d.id).g;render();$('main').querySelector(`[data-ap="${d.id}"]`)?.scrollIntoView({block:'start'})},kretry(){kP=null;$('nmsg').innerHTML='<p class="s">불러오는 중입니다.</p>';drawK()},gtd(e,d){OT.add(d.k);setTimeout(()=>$('td-'+d.k)?.scrollIntoView({block:'start'}),60)},hf(e,d){HF=d.k;render()},gnear(e,d){N.c=d.k;if(gi()>=0&&!cnt(d.k))N.all=true;N.i=-1;N.n=6;location.hash='near';setTimeout(()=>$('nsec')?.scrollIntoView({block:'start'}),80)},'scrap-hp'(e,d){const h=HP[d.i];addScrap(h[0],'https://map.kakao.com/link/search/'+encodeURIComponent(h[0]),[...h[2]].map(c=>DN[c]).join(', ')+'\n'+h[4]+'\n'+h[3]+'\n'+h[6]+'\n'+h[7],'병원')},
+const ACT={lang(e,d){setLang(d.l)},bgrp(e,d){BK=d.k;render()},bopen(e,d){e.preventDefault();openA.clear();openA.add(d.id);BK=A.find(a=>a.id===d.id).g;render();$('main').querySelector(`[data-ap="${d.id}"]`)?.scrollIntoView({block:'start'})},kretry(){kP=null;$('nmsg').innerHTML='<p class="s">불러오는 중입니다.</p>';drawK()},gtd(e,d){OT.add(d.k);setTimeout(()=>$('td-'+d.k)?.scrollIntoView({block:'start'}),60)},hf(e,d){HF=d.k;render()},gnear(e,d){N.c=d.k;if(gi()>=0&&!cnt(d.k))N.all=true;N.i=-1;N.n=6;location.hash='near';setTimeout(()=>$('nsec')?.scrollIntoView({block:'start'}),80)},'scrap-hp'(e,d){const h=HP[d.i];addScrap(h[0],'https://map.kakao.com/link/search/'+encodeURIComponent(h[0]),[...h[2]].map(c=>DN[c]).join(', ')+'\n'+h[4]+'\n'+h[3]+'\n'+h[6]+'\n'+h[7],'병원')},
 ncat(e,d){N.c=d.k;if(d.k&&!cnt(d.k))N.all=true;N.i=-1;N.n=6;render();$('nsec')?.scrollIntoView({block:'start'})},npick(e,d){N.i=+d.i;const l=nearList(),k=l.findIndex(x=>x.i===N.i);if(k>=N.n)N.n=k+1;render();const li=$('n-'+N.i);if(innerWidth>1020)li?.scrollIntoView({block:'nearest'});else (e.target.closest('svg,.kmap')?li:$('nbox'))?.scrollIntoView({block:'center'})},pgu(e,d){if(gi()>=0)return;P().gu=GU[d.g];P().dong='';save();render()},nmore(){N.n+=6;render()},nzoom(e,d){if(kM&&$('nbox')?.dataset.k){kM.setLevel(Math.min(12,Math.max(1,kM.getLevel()+(+d.v>1?-1:1))),{animate:true});return}N.z=Math.min(8,Math.max(1,N.z*d.v));render()},
 'scrap-near'(e,d){const o=GEO.o[d.i];addScrap(o[1],kmap(o[1],o[6],o[7],o[3]),NC[o[0]][0]+'\n'+o[3]+'\n'+o[4]+'\n'+o[5],'우리 동네')},'scrap-org'(e,d){const o=OG[d.i];addScrap(o[0],o[3],o[1]+'\n'+o[4]+'\n'+o[5].join('\n'),'지원기관')},
 'scrap-post'(e,d){const p=B.pub.find(p=>p.id===d.id);addScrap(p.t,'',p.x,'정보교류')},report:(e,d)=>ask('이 글을 신고할까요?',`<label class="f" for="d-x">이유<textarea id="d-x" maxlength="500"></textarea></label>`,()=>{const x=$('d-x').value.trim();if(!x)return false;sendB({k:'r',pid:d.id,nick:'',t:'',x,cat:'',gu:'',pub:''})},'신고'),
@@ -2003,9 +2004,395 @@ const FO=new Set();
 function folds(){const cap=innerWidth<680?4:6;main.querySelectorAll('ul.list:not(.nl),ul.links,.g3').forEach((e,i)=>one(e,[...e.children],i,e.matches('.wf')||e.closest('.svc')?innerWidth<680?3:6:cap,e));
 main.querySelectorAll('section').forEach((e,i)=>{const d=[...e.children].filter(x=>x.matches('details[data-ap]'));if(d.length)one(e,d,'a'+i,+e.dataset.cap||cap,null)});
 function one(e,k,i,cap,after){if(e.dataset.fo)return;e.dataset.fo=1;const key=location.hash+'|'+i;if(k.length<cap+2||FO.has(key))return;const h=k.slice(cap).filter(x=>!x.open);if(!h.length)return;h.forEach(x=>x.hidden=true);const b=document.createElement('button');b.type='button';b.className='b foldb';b.textContent=h.length+'개 더 보기';b.onclick=ev=>{ev.stopPropagation();FO.add(key);h.forEach(x=>x.hidden=false);b.remove();h[0].querySelector('a,button,summary')?.focus({preventScroll:true})};after?after.after(b):k[k.length-1].after(b)}}
-new MutationObserver((ms,o)=>{for(const m of ms)m.addedNodes.forEach(lines);folds();o.takeRecords()}).observe(document.body,{childList:true,subtree:true});
+/* ===== 다섯 나라 말 =====  ① 아래 표(직접 번역) ② 저장소가 번역한 글(BOARD_API) 순서로 씁니다. 기록·메모·별명은 번역하러 보내지 않습니다 */
+const LG={ko:'한국어',en:'English',zh:'中文',ja:'日本語',vi:'Tiếng Việt'},LI=['ko','en','zh','ja','vi'];
+const LNOTE={en:'Automatic translation for reference only. The Korean text is the original. Help in your language: Danuri Helpline',zh:'自动翻译仅供参考，以韩文内容为准。母语咨询：多文化咨询热线 Danuri',ja:'自動翻訳のため参考用です。原文は韓国語です。母国語での相談：タヌリコールセンター',vi:'Bản dịch tự động chỉ để tham khảo. Bản gốc là tiếng Hàn. Tư vấn bằng tiếng mẹ đẻ: Tổng đài Danuri'};
+const TDT=`부산시 전체|all of Busan|整个釜山|釜山全体|toàn Busan
+유·초·중|K–middle|幼·小·初|幼・小・中|mẫu giáo–THCS
+고|high school|高中|高校|THPT
+지적장애|Intellectual|智力障碍|知的障害|Khuyết tật trí tuệ
+지체장애|Physical|肢体障碍|肢体不自由|Khuyết tật vận động
+시각장애|Visual|视力障碍|視覚障害|Khiếm thị
+청각장애|Hearing|听力障碍|聴覚障害|Khiếm thính
+자폐성장애|Autism|自闭症|自閉症|Tự kỷ
+지적장애, 지체장애|Intellectual, physical|智力·肢体障碍|知的・肢体不自由|Trí tuệ, vận động
+공립(병설)|Public|公立（附设）|公立（併設）|Công lập
+공립(단설)|Public|公立（独立）|公立（単独）|Công lập
+심리상담|Counseling|心理咨询|心理相談|Tư vấn tâm lý
+아동발달센터|Child development center|儿童发育中心|児童発達センター|TT phát triển trẻ em
+언어치료|Speech therapy|语言治疗|言語療法|Trị liệu ngôn ngữ
+작업치료|Occupational therapy|作业治疗|作業療法|Hoạt động trị liệu
+물리치료|Physical therapy|物理治疗|理学療法|Vật lý trị liệu
+음악치료|Music therapy|音乐治疗|音楽療法|Trị liệu âm nhạc
+미술치료|Art therapy|美术治疗|美術療法|Trị liệu mỹ thuật
+놀이치료|Play therapy|游戏治疗|遊戯療法|Trị liệu trò chơi
+진단·평가, 선정·배치 상담|Evaluation & placement advice|诊断评估·安置咨询|診断・評価、配置の相談|Tư vấn đánh giá & xếp lớp
+장애아 보육(어린이집)|Daycare|残疾儿童保育（托儿所）|障害児保育（保育園）|Nhà trẻ cho trẻ khuyết tật
+특수학교·전공과|Special school & post-school|特殊学校·专攻科|特別支援学校・専攻科|Trường chuyên biệt & lớp nghề
+메뉴|Menu|菜单|メニュー|Menu
+특수교육|Special Ed|特殊教育|特別支援教育|GD đặc biệt
+부산|Busan|釜山|釜山|Busan
+지금 쓰는 기록장|Current notebook|当前记录本|使用中の記録帳|Sổ đang dùng
+우리 아이|My child|我的孩子|うちの子|Con tôi
+처음 화면|Home|首页|ホーム|Trang chủ
+내 주변 서비스|Services near me|我身边的服务|近くのサービス|Dịch vụ gần tôi
+부산의 지원기관|Support centers in Busan|釜山的支援机构|釜山の支援機関|Cơ quan hỗ trợ ở Busan
+생애주기|Life stages|人生阶段|ライフステージ|Các giai đoạn
+발달 살펴보기|Checking development|观察发育情况|発達を確認する|Theo dõi phát triển
+장애 등록·사회서비스|Disability registration & services|残疾登记与社会服务|障害登録・福祉サービス|Đăng ký khuyết tật & dịch vụ
+장애영유아 교육기관|Early childhood programs|残疾婴幼儿教育机构|障害乳幼児の教育機関|Cơ sở giáo dục mầm non
+진단·평가, 선정·배치|Evaluation & placement|诊断评估与安置|診断・評価、選定・配置|Đánh giá & xếp lớp
+초·중·고 교육서비스|School services|小初高教育服务|小中高の教育サービス|Dịch vụ giáo dục phổ thông
+전공과·진로직업|Post-school & careers|专攻科与就业|専攻科・進路就労|Lớp nghề & hướng nghiệp
+성인기 생활·복지|Adult life & welfare|成年生活与福利|成人期の生活・福祉|Cuộc sống & phúc lợi người lớn
+함께|Together|互助|みんなで|Cùng nhau
+정보교류|Community board|信息交流|情報交換|Trao đổi thông tin
+관리자에게 질문|Ask the manager|向管理员提问|管理者に質問|Hỏi quản trị viên
+내 도구|My tools|我的工具|マイツール|Công cụ của tôi
+기록장·메모지·스크랩|Notes, memos & clips|记录·便签·收藏|記録・メモ・スクラップ|Sổ, ghi chú & lưu trữ
+찾기|Search|搜索|検索|Tìm
+찾아보기|Search|搜索|検索|Tìm kiếm
+찾아볼 말|Search words|搜索词|検索する言葉|Từ cần tìm
+찾을 말|Search words|搜索词|検索する言葉|Từ cần tìm
+새기기 이사|Move to a new device|换新设备|新しい端末へ引っ越し|Chuyển sang máy mới
+부산에 사는 아이와 가족을 위한 안내입니다.|A guide for children and families living in Busan.|为居住在釜山的孩子和家庭提供的指南。|釜山で暮らす子どもと家族のための案内です。|Hướng dẫn dành cho trẻ em và gia đình sống ở Busan.
+발달이 걱정되는 첫날부터 성인기의 삶까지, 단계를 눌러 알아보고 신청하고 기록하세요.|From the first worry about development to adult life: tap a stage to learn, apply and keep records.|从最初担心发育到成年生活，点击各阶段即可了解、申请和记录。|発達が気になった日から成人期まで、段階を押して調べ、申請し、記録しましょう。|Từ ngày đầu lo lắng về sự phát triển đến khi trưởng thành: nhấn từng giai đoạn để tìm hiểu, đăng ký và ghi lại.
+발달 살피기|Development|发育观察|発達の確認|Phát triển
+등록·사회서비스|Registration|登记·服务|登録・福祉|Đăng ký & DV
+영유아 기관|Early childhood|婴幼儿机构|乳幼児機関|Mầm non
+진단·선정·배치|Evaluation|诊断·安置|診断・配置|Đánh giá
+성인기|Adulthood|成年期|成人期|Trưởng thành
+우리 동네 서비스|Services in my area|我所在地区的服务|地域のサービス|Dịch vụ khu tôi ở
+사는 곳 고르기|Choose where you live|选择居住地|住まいを選ぶ|Chọn nơi ở
+지금 신청할 것|What to apply for|现在可申请的项目|今申請できるもの|Có thể đăng ký
+진행 중인 신청|Applications in progress|正在办理的申请|申請中のもの|Đơn đang xử lý
+지금 할 일|To do now|现在要做的事|今すること|Việc cần làm
+지금 있는 단계|Current stage|目前所处阶段|今の段階|Giai đoạn hiện tại
+다가오는 날|Coming up|即将到来的日期|近い予定|Sắp tới
+신청 항목에 ‘다음 확인일’을 적으면 여기에 모입니다.|Dates you enter as “Next check” in an application appear here.|在申请项目中填写“下次确认日”后会显示在这里。|申請項目に「次の確認日」を入れるとここに集まります。|Ngày “Kiểm tra tiếp theo” bạn nhập sẽ hiện ở đây.
+생년월일을 넣으면 검진 시기도 알려 드립니다.|Enter a birth date to see check-up dates too.|填写出生日期后还会提示体检时间。|生年月日を入れると健診の時期もお知らせします。|Nhập ngày sinh để biết cả lịch khám.
+별명과 생년월일 넣기|Enter nickname & birth date|填写昵称和出生日期|ニックネームと生年月日を入力|Nhập biệt danh & ngày sinh
+단계별 진행|Progress by stage|各阶段进度|段階ごとの進み具合|Tiến độ từng giai đoạn
+최근 메모|Recent memos|最近的便签|最近のメモ|Ghi chú gần đây
+전체 보기|See all|查看全部|すべて見る|Xem tất cả
+메모하기|Write a memo|写便签|メモする|Ghi chú
+기능 개선 요청|Send feedback|改进建议|改善の要望|Góp ý
+구·군|District|区·郡|区・郡|Quận/Huyện
+읍·면·동|Neighborhood|邑·面·洞|邑・面・洞|Phường/Xã
+골라 주세요|Please choose|请选择|選んでください|Vui lòng chọn
+강서구|Gangseo-gu|江西区|江西区|Quận Gangseo
+금정구|Geumjeong-gu|金井区|金井区|Quận Geumjeong
+기장군|Gijang-gun|机张郡|機張郡|Huyện Gijang
+남구|Nam-gu|南区|南区|Quận Nam
+동구|Dong-gu|东区|東区|Quận Dong
+동래구|Dongnae-gu|东莱区|東莱区|Quận Dongnae
+부산진구|Busanjin-gu|釜山镇区|釜山鎮区|Quận Busanjin
+북구|Buk-gu|北区|北区|Quận Buk
+사상구|Sasang-gu|沙上区|沙上区|Quận Sasang
+사하구|Saha-gu|沙下区|沙下区|Quận Saha
+서구|Seo-gu|西区|西区|Quận Seo
+수영구|Suyeong-gu|水营区|水営区|Quận Suyeong
+연제구|Yeonje-gu|莲堤区|蓮堤区|Quận Yeonje
+영도구|Yeongdo-gu|影岛区|影島区|Quận Yeongdo
+중구|Jung-gu|中区|中区|Quận Jung
+해운대구|Haeundae-gu|海云台区|海雲台区|Quận Haeundae
+부산 전체|All of Busan|整个釜山|釜山全体|Toàn Busan
+사는 구·군과 동만 고르세요.|Just choose your district and neighborhood.|只需选择所住的区·郡和洞。|お住まいの区・郡と洞だけ選んでください。|Chỉ cần chọn quận và phường bạn ở.
+자세한 주소는 받지 않습니다.|We do not ask for your full address.|不收集详细地址。|詳しい住所は受け取りません。|Chúng tôi không hỏi địa chỉ cụ thể.
+지도에서 사는 곳을 눌러도 됩니다|You can also tap your area on the map|也可以在地图上点击居住地|地図で住まいを押しても選べます|Bạn cũng có thể nhấn khu mình ở trên bản đồ
+지금은 간단한 그림 지도입니다.|This is a simple drawn map.|目前显示的是简易地图。|今は簡単な絵の地図です。|Đây là bản đồ vẽ đơn giản.
+카카오 지도는 실제 사이트에서만 나옵니다.|Kakao Map appears only on the live website.|Kakao地图只在正式网站上显示。|カカオマップは実際のサイトでのみ表示されます。|Kakao Map chỉ hiện trên trang web chính thức.
+실제 사이트에서 열기|Open the live site|打开正式网站|実際のサイトで開く|Mở trang chính thức
+카카오 지도를 불러오지 못했습니다.|Could not load Kakao Map.|无法加载Kakao地图。|カカオマップを読み込めませんでした。|Không tải được Kakao Map.
+다시 불러오기|Reload|重新加载|再読み込み|Tải lại
+크게|Zoom in|放大|拡大|Phóng to
+작게|Zoom out|缩小|縮小|Thu nhỏ
+부산 전체 보기|Show all of Busan|查看整个釜山|釜山全体を見る|Xem toàn Busan
+전체|All|全部|すべて|Tất cả
+특수교육지원센터|Special education support center|特殊教育支援中心|特別支援教育支援センター|TT hỗ trợ GD đặc biệt
+특수학교|Special school|特殊学校|特別支援学校|Trường chuyên biệt
+장애어린이집|Daycare (disability)|残疾儿童托儿所|障害児保育園|Nhà trẻ khuyết tật
+유치원 특수학급|Kindergarten special class|幼儿园特殊班|幼稚園の特別支援学級|Lớp đặc biệt mẫu giáo
+초등 특수학급|Elementary special class|小学特殊班|小学校の特別支援学級|Lớp đặc biệt tiểu học
+초등학교 특수학급|Elementary special class|小学特殊班|小学校の特別支援学級|Lớp đặc biệt tiểu học
+중학교 특수학급|Middle school special class|初中特殊班|中学校の特別支援学級|Lớp đặc biệt THCS
+고등학교 특수학급|High school special class|高中特殊班|高校の特別支援学級|Lớp đặc biệt THPT
+치료지원 기관|Therapy provider|治疗支援机构|治療支援機関|Cơ sở trị liệu
+복지관·직업기관|Welfare & job center|福利馆·职业机构|福祉館・就労機関|TT phúc lợi & việc làm
+구·군청|District office|区·郡政府|区・郡庁|Ủy ban quận/huyện
+공립|Public|公立|公立|Công lập
+사립|Private|私立|私立|Tư thục
+전화걸기|Call|拨打电话|電話する|Gọi
+전화번호 미공개|Phone not listed|未公开电话|電話番号非公開|Không công khai SĐT
+지도에서 보기|Show on map|在地图上查看|地図で見る|Xem trên bản đồ
+카카오맵|Kakao Map|Kakao地图|カカオマップ|Kakao Map
+길찾기|Directions|路线|道順|Chỉ đường
+스크랩|Save|收藏|スクラップ|Lưu
+홈페이지|Website|官网|ホームページ|Trang web
+위치 보기|Location|查看位置|場所を見る|Xem vị trí
+신청 방법|How to apply|申请方法|申請方法|Cách đăng ký
+제공기관|Providers|提供机构|提供機関|Nơi cung cấp
+교육서비스|Education services|教育服务|教育サービス|Dịch vụ giáo dục
+사회서비스|Social services|社会服务|福祉サービス|Dịch vụ xã hội
+부산시교육청 특수교육 프로그램|Busan Office of Education programs|釜山市教育厅特殊教育项目|釜山市教育庁の特別支援教育プログラム|Chương trình của Sở GD Busan
+부산 전체에서 찾기|Search all of Busan|在整个釜山查找|釜山全体で探す|Tìm toàn Busan
+무료|Free|免费|無料|Miễn phí
+의무교육|Compulsory education|义务教育|義務教育|Giáo dục bắt buộc
+의무·무상교육|Free compulsory education|免费义务教育|義務・無償教育|Giáo dục bắt buộc, miễn phí
+학교에 신청|Apply at school|向学校申请|学校に申請|Đăng ký tại trường
+대여|Loan|借用|貸出|Cho mượn
+우리 동네|My area|我的地区|私の地域|Khu của tôi
+부산광역시장애아동·발달장애인지원센터|Busan Developmental Disability Support Center|釜山残疾儿童·发育障碍支援中心|釜山障害児・発達障害者支援センター|TT hỗ trợ khuyết tật phát triển Busan
+부산광역시장애인가족지원센터|Busan Disability Family Support Center|釜山残疾人家庭支援中心|釜山障害者家族支援センター|TT hỗ trợ gia đình người khuyết tật Busan
+우리아이발달지원단|Child Development Support Team|儿童发育支援团|こども発達支援団|Nhóm hỗ trợ phát triển trẻ em
+부산광역시장애인종합복지관|Busan Welfare Center for the Disabled|釜山残疾人综合福利馆|釜山障害者総合福祉館|TT phúc lợi người khuyết tật Busan
+부산 발달장애인 긴급돌봄센터|Emergency Care Center|发育障碍紧急照护中心|発達障害者緊急ケアセンター|TT chăm sóc khẩn cấp
+부산광역시장애인권익옹호기관|Busan Disability Rights Agency|釜山残疾人权益保护机构|釜山障害者権利擁護機関|Cơ quan bảo vệ quyền người khuyết tật Busan
+부산발달장애인훈련센터|Busan Vocational Training Center|釜山发育障碍职业训练中心|釜山発達障害者訓練センター|TT dạy nghề Busan
+장애인전용전화|Disability hotline|残疾人专用热线|障害者専用電話|Đường dây người khuyết tật
+두리발(장애인 콜택시)|Duribal (accessible taxi)|Duribal（残疾人叫车）|ドゥリバル（障害者用タクシー）|Duribal (taxi cho người khuyết tật)
+부산장애인부모회|Busan Parents’ Association|釜山残疾人家长会|釜山障害者父母会|Hội phụ huynh Busan
+더 찾아보기|More links|更多链接|もっと調べる|Xem thêm
+할 일|To do|待办事项|すること|Việc cần làm
+조회하기|Look up|查询|調べる|Tra cứu
+신청하기|Apply|申请|申請する|Đăng ký
+기록하기|Records|记录|記録する|Ghi lại
+알아두기|Good to know|须知|知っておくこと|Cần biết
+어디로 가나요?|Where to go|去哪里？|どこへ行く？|Đến đâu?
+준비할 것|What to bring|需要准备|準備するもの|Cần chuẩn bị
+이렇게 하세요|What to do|请这样做|こうしましょう|Làm như sau
+전화로 이렇게 말하세요|What to say on the phone|电话里这样说|電話でこう話します|Nói qua điện thoại
+알아두세요|Note|请注意|ご注意|Lưu ý
+준비물|Documents|所需材料|必要書類|Giấy tờ cần có
+자세한 내용|Details|详细内容|詳しい内容|Chi tiết
+문의|Contact|咨询|お問い合わせ|Liên hệ
+신청할 것|What you can apply for|可申请项目|申請できるもの|Có thể đăng ký
+열어 보기|Open|查看|開く|Mở
+내 신청 기록|My application record|我的申请记录|私の申請記録|Hồ sơ của tôi
+진행 상태|Status|进度|進み具合|Tình trạng
+선택|Select|选择|選択|Chọn
+관심|Interested|关注|関心あり|Quan tâm
+준비 중|Preparing|准备中|準備中|Đang chuẩn bị
+신청함|Applied|已申请|申請済み|Đã nộp
+심사 중|Under review|审核中|審査中|Đang xét
+받는 중|Receiving|领取中|受給中|Đang nhận
+완료|Done|完成|完了|Xong
+해당 없음|Not applicable|不适用|該当なし|Không áp dụng
+신청한 날|Date applied|申请日期|申請した日|Ngày nộp
+다음 확인일|Next check|下次确认日|次の確認日|Kiểm tra tiếp theo
+메모|Memo|备注|メモ|Ghi chú
+접수번호, 담당자, 들은 내용|Receipt no., contact person, what you heard|受理编号、负责人、听到的内容|受付番号、担当者、聞いた内容|Số hồ sơ, người phụ trách, nội dung
+입력하면 바로 저장되고, 실제 신청은 위 기관에서 합니다.|Saved automatically. Please apply at the office above.|输入后自动保存，实际申请请到上述机构办理。|入力するとすぐ保存されます。実際の申請は上の機関で行います。|Tự động lưu. Hãy nộp đơn tại cơ quan nêu trên.
+조건으로 찾기|Filter|按条件查找|条件で探す|Lọc theo điều kiện
+만 나이|Age|周岁|満年齢|Tuổi
+장애 등록|Disability registration|残疾登记|障害登録|Đăng ký khuyết tật
+기초수급·차상위|Low-income status|低保·次低收入|生活保護・次上位|Hộ thu nhập thấp
+아직 안 했어요|Not yet|尚未办理|まだです|Chưa
+했어요|Yes|已办理|しました|Rồi
+아니에요|No|不是|いいえ|Không
+맞아요|Yes|是|はい|Đúng
+최종 대상 여부는 접수 기관이 정합니다.|The office you apply to makes the final decision.|最终资格由受理机构决定。|最終的な対象かどうかは受付機関が決めます。|Cơ quan tiếp nhận quyết định cuối cùng.
+종류별로 보기|Browse by type|按类别查看|種類別に見る|Xem theo loại
+지원 이름을 누르면 대상, 금액, 신청 방법, 준비물이 나옵니다.|Tap a name to see who qualifies, amount, how to apply and documents.|点击名称可查看对象、金额、申请方法和所需材料。|名前を押すと対象、金額、申請方法、必要書類が出ます。|Nhấn tên để xem đối tượng, số tiền, cách đăng ký và giấy tờ.
+수당·연금|Allowances & pension|津贴·年金|手当・年金|Trợ cấp & lương hưu
+돌봄·재활|Care & rehab|照护·康复|ケア・リハビリ|Chăm sóc & phục hồi
+상담·가족|Counseling & family|咨询·家庭|相談・家族|Tư vấn & gia đình
+의료·건강|Medical & health|医疗·健康|医療・健康|Y tế & sức khỏe
+보조기기|Assistive devices|辅助器具|補助機器|Thiết bị trợ giúp
+요금 감면|Bill discounts|费用减免|料金の減免|Giảm phí
+차·교통|Car & transport|车辆·交通|車・交通|Xe & đi lại
+세금|Taxes|税金|税金|Thuế
+집·돈|Housing & money|住房·资金|住まい・お金|Nhà ở & tài chính
+일자리|Jobs|就业|仕事|Việc làm
+시각·청각|Vision & hearing|视力·听力|視覚・聴覚|Thị giác & thính giác
+장애인 등록|Disability registration|残疾人登记|障害者登録|Đăng ký người khuyết tật
+심사 결과 이의신청|Appeal the decision|对审查结果提出异议|審査結果への異議申立て|Khiếu nại kết quả
+장애인증명서·모바일 등록증|Disability certificate & mobile card|残疾人证明·手机登记证|障害者証明書・モバイル登録証|Giấy chứng nhận & thẻ di động
+장애아동수당|Disabled Child Allowance|残疾儿童津贴|障害児手当|Trợ cấp trẻ khuyết tật
+장애인연금|Disability Pension|残疾人年金|障害者年金|Lương hưu khuyết tật
+장애수당|Disability Allowance|残疾津贴|障害手当|Trợ cấp khuyết tật
+발달재활서비스|Developmental rehab voucher|发育康复服务|発達リハビリサービス|Dịch vụ phục hồi phát triển
+장애아 보육료|Childcare fee support|残疾儿童保育费|障害児保育料|Hỗ trợ phí nhà trẻ
+장애아 방과후 보육료|After-school care fee support|残疾儿童课后保育费|障害児放課後保育料|Hỗ trợ phí trông trẻ sau giờ học
+장애아가족 양육지원(돌봄)|Home care for families|残疾儿童家庭照护支援|障害児家族の養育支援|Hỗ trợ chăm sóc tại nhà
+장애인활동지원|Personal assistance|残疾人活动支援|障害者活動支援|Hỗ trợ hoạt động
+청소년 방과후활동서비스|After-school activities (teens)|青少年课后活动服务|青少年放課後活動|Hoạt động sau giờ học
+언어발달지원|Language development support|语言发育支援|言語発達支援|Hỗ trợ phát triển ngôn ngữ
+장애인 주간이용시설|Day center|残疾人日间设施|障害者デイ施設|Cơ sở ban ngày
+주간활동서비스|Adult day activities|日间活动服务|日中活動サービス|Hoạt động ban ngày
+최중증 발달장애인 통합돌봄|Intensive 1:1 care|极重度发育障碍综合照护|最重度発達障害者の統合ケア|Chăm sóc 1:1 chuyên sâu
+긴급돌봄서비스|Emergency care|紧急照护服务|緊急ケアサービス|Chăm sóc khẩn cấp
+발달장애인 부모상담 지원|Counseling for parents|发育障碍者家长咨询支援|発達障害者の親の相談支援|Tư vấn cho phụ huynh
+발달장애인 가족휴식 지원|Family respite trips|发育障碍者家庭休息支援|発達障害者家族の休息支援|Hỗ trợ gia đình nghỉ ngơi
+무료 법률구조|Free legal aid|免费法律援助|無料の法律支援|Trợ giúp pháp lý miễn phí
+개인별지원계획|Individual support plan|个人支援计划|個別支援計画|Kế hoạch hỗ trợ cá nhân
+장애인복지관 이용|Using welfare centers|使用残疾人福利馆|障害者福祉館の利用|Sử dụng TT phúc lợi
+공공후견 지원|Public guardianship|公共监护支援|公的後見支援|Hỗ trợ giám hộ công
+장애인 의료비 지원|Medical cost support|残疾人医疗费支援|障害者医療費支援|Hỗ trợ viện phí
+장애 등록 진단비·검사비 지원|Diagnosis & test fee support|残疾登记诊断费·检查费支援|障害登録の診断・検査費支援|Hỗ trợ phí chẩn đoán
+어린이 재활의료기관|Children’s rehab hospitals|儿童康复医疗机构|子どものリハビリ医療機関|Bệnh viện phục hồi cho trẻ
+발달장애인 거점병원·행동발달증진센터|Developmental disability hospital|发育障碍定点医院|発達障害者拠点病院|Bệnh viện khuyết tật phát triển
+부산 지역장애인보건의료센터|Busan Disability Health Center|釜山残疾人保健医疗中心|釜山障害者保健医療センター|TT y tế người khuyết tật Busan
+장애인 건강주치의·치과주치의|Personal doctor & dentist|残疾人健康·牙科主治医生|障害者かかりつけ医・歯科医|Bác sĩ & nha sĩ riêng
+장애친화 건강검진|Accessible check-ups|无障碍体检|障害にやさしい健康診断|Khám sức khỏe thân thiện
+보건소 재활·건강관리|Public health center rehab|保健所康复·健康管理|保健所のリハビリ・健康管理|Phục hồi tại TT y tế công
+장애친화 산부인과|Accessible OB-GYN|无障碍妇产科|障害にやさしい産婦人科|Sản phụ khoa thân thiện
+여성장애인 출산비용 지원|Childbirth support for disabled women|女性残疾人生育费支援|女性障害者の出産費用支援|Hỗ trợ sinh con cho phụ nữ khuyết tật
+건강보험료·장기요양보험료 경감|Health insurance reduction|健康·长期护理保险费减免|健康・長期療養保険料の軽減|Giảm phí bảo hiểm y tế
+장애인보조기기 교부|Free assistive devices|发放辅助器具|補助機器の交付|Cấp thiết bị trợ giúp
+보조기기 건강보험 급여|Insurance for assistive devices|辅助器具健康保险给付|補助機器の健康保険給付|Bảo hiểm chi trả thiết bị
+정보통신보조기기 보급|IT assistive devices|信息通信辅助器具普及|情報通信補助機器の普及|Thiết bị CNTT trợ giúp
+철도·도시철도 감면|Train & subway discount|铁路·地铁减免|鉄道・地下鉄の割引|Giảm giá tàu & metro
+이동통신 요금 감면|Mobile phone discount|手机费减免|携帯電話料金の割引|Giảm cước di động
+전기요금 감면|Electricity discount|电费减免|電気料金の割引|Giảm tiền điện
+문화·체육시설 감면|Culture & sports discount|文化·体育设施减免|文化・体育施設の割引|Giảm phí văn hóa, thể thao
+도시가스 요금 감면|Gas bill discount|燃气费减免|都市ガス料金の割引|Giảm tiền gas
+집전화·인터넷 요금 감면|Home phone & internet discount|固话·网络费减免|固定電話・ネット料金の割引|Giảm cước điện thoại bàn & internet
+TV 수신료 면제|TV license fee exemption|免除电视收视费|テレビ受信料の免除|Miễn phí thuê bao TV
+공영주차장 요금 감면|Public parking discount|公共停车场减免|公営駐車場の割引|Giảm phí đỗ xe công
+장애인 스포츠강좌이용권|Sports class voucher|残疾人体育课程券|障害者スポーツ講座利用券|Phiếu học thể thao
+장애인 체육시설|Sports facilities|残疾人体育设施|障害者体育施設|Cơ sở thể thao
+고속도로 통행료 감면|Expressway toll discount|高速公路通行费减免|高速道路料金の割引|Giảm phí cao tốc
+장애인자동차표지(주차표지)|Disabled parking permit|残疾人车辆标志（停车证）|障害者用自動車標識（駐車証）|Thẻ đỗ xe người khuyết tật
+취득세·자동차세 면제|Car tax exemption|免除购置税·车辆税|取得税・自動車税の免除|Miễn thuế xe
+차 살 때 개별소비세 면제|Excise tax exemption (car)|购车免个别消费税|車購入時の個別消費税免除|Miễn thuế tiêu thụ khi mua xe
+차 살 때 도시철도채권 면제|Subway bond exemption (car)|购车免地铁债券|車購入時の都市鉄道債券免除|Miễn trái phiếu metro khi mua xe
+자동차검사 수수료 할인|Car inspection discount|车检费优惠|車検手数料の割引|Giảm phí đăng kiểm
+소득세 장애인 공제|Income tax deduction|所得税残疾人扣除|所得税の障害者控除|Giảm trừ thuế thu nhập
+장애인 의료비 세액공제|Medical expense tax credit|残疾人医疗费税额扣除|障害者医療費の税額控除|Khấu trừ thuế viện phí
+장애인 특수교육비 세액공제|Special education tax credit|残疾人特殊教育费税额扣除|障害者特別支援教育費の税額控除|Khấu trừ thuế học phí đặc biệt
+장애인전용 보험료 세액공제|Insurance tax credit|残疾人专用保险费税额扣除|障害者専用保険料の税額控除|Khấu trừ thuế bảo hiểm
+증여세 줄이기(신탁)|Gift tax relief (trust)|减少赠与税（信托）|贈与税の軽減（信託）|Giảm thuế quà tặng (ủy thác)
+상속세 장애인 공제|Inheritance tax deduction|遗产税残疾人扣除|相続税の障害者控除|Giảm trừ thuế thừa kế
+보조기기 부가가치세 0%|0% VAT on devices|辅助器具增值税0%|補助機器の付加価値税0%|VAT 0% cho thiết bị
+장애인용 수입물품 관세 면제|Import duty exemption|残疾人用进口品免关税|障害者用輸入品の関税免除|Miễn thuế nhập khẩu
+특허 수수료 감면|Patent fee reduction|专利费减免|特許手数料の減免|Giảm phí sáng chế
+주택 특별공급|Special housing supply|住房特别供应|住宅の特別供給|Suất nhà ở đặc biệt
+장애인 자립자금 대여|Self-reliance loan|残疾人自立资金贷款|障害者自立資金の貸付|Vay vốn tự lập
+거주시설·공동생활가정 입소|Residential facilities|入住居住设施·共同生活之家|居住施設・グループホーム入所|Vào cơ sở cư trú
+재산관리지원서비스|Money management service|财产管理支援服务|財産管理支援サービス|Hỗ trợ quản lý tài sản
+지역사회 자립지원·자립생활주택|Independent living & housing|社区自立支援·自立住房|地域自立支援・自立生活住宅|Hỗ trợ sống tự lập & nhà ở
+실비 거주시설 이용료 지원|Residential fee support|自费居住设施费用支援|実費居住施設の利用料支援|Hỗ trợ phí cơ sở cư trú
+장애인고용공단 취업지원|Employment support (KEAD)|残疾人雇佣公团就业支援|障害者雇用公団の就職支援|Hỗ trợ việc làm (KEAD)
+장애인일자리사업|Public jobs program|残疾人就业岗位项目|障害者雇用事業|Chương trình việc làm công
+중증장애인 직업재활 지원|Vocational rehabilitation|重度残疾人职业康复支援|重度障害者の職業リハビリ|Phục hồi nghề nghiệp
+직업재활시설 이용|Sheltered workshops|使用职业康复设施|職業リハビリ施設の利用|Cơ sở phục hồi nghề
+수어통역센터|Sign language center|手语翻译中心|手話通訳センター|TT phiên dịch ngôn ngữ ký hiệu
+부산점자도서관|Busan Braille Library|釜山盲文图书馆|釜山点字図書館|Thư viện chữ nổi Busan
+시각장애인 생활지원센터|Center for the visually impaired|视障人士生活支援中心|視覚障害者生活支援センター|TT hỗ trợ người khiếm thị
+장애인방송 수신기 무료 보급|Free accessible TV receiver|免费发放无障碍电视接收器|障害者放送受信機の無料普及|Phát miễn phí đầu thu TV
+장애인방송·쉬운 방송 보기|Accessible & easy TV|无障碍·易懂节目|障害者放送・やさしい放送|Chương trình TV dễ tiếp cận
+장애아전문·통합어린이집 입소|Daycare enrollment|入读残疾儿童专门·融合托儿所|障害児専門・統合保育園の入所|Vào nhà trẻ chuyên biệt/hòa nhập
+유치원 특수학급·특수학교 유치부|Special kindergarten classes|幼儿园特殊班·特殊学校幼儿部|幼稚園特別支援学級・特別支援学校幼稚部|Lớp mẫu giáo đặc biệt
+특수교육대상자 진단·평가 의뢰|Request an evaluation|申请特殊教育诊断评估|特別支援教育の診断・評価依頼|Yêu cầu đánh giá
+배치 신청·변경|Placement request or change|申请·变更安置|配置の申請・変更|Xin hoặc đổi nơi học
+선정·배치 심사 청구|Appeal the placement|对安置决定申请复审|選定・配置の審査請求|Khiếu nại xếp lớp
+개별화교육지원팀 회의|IEP team meeting|个别化教育支援团队会议|個別教育支援チーム会議|Họp nhóm IEP
+치료지원(마중물카드)|Therapy card (Majungmul)|治疗支援（Majungmul卡）|治療支援（マジュンムルカード）|Thẻ trị liệu (Majungmul)
+통학비 지원|School transport support|通学费支援|通学費支援|Hỗ trợ đi học
+특수교육 지원인력|Classroom aide|特殊教育辅助人员|特別支援教育の支援員|Nhân viên hỗ trợ lớp học
+보조공학·학습보조기기|Assistive learning devices|辅助科技·学习辅助器具|補助工学・学習補助機器|Thiết bị hỗ trợ học tập
+행동중재 지원|Behavior support|行为干预支援|行動支援|Hỗ trợ hành vi
+장애학생 인권지원단|Student rights support team|残疾学生人权支援团|障害学生人権支援団|Nhóm bảo vệ quyền học sinh
+유치원 방과후 과정|Kindergarten after-school|幼儿园课后课程|幼稚園の預かり保育|Mẫu giáo sau giờ học
+방과후학교·돌봄|After-school & care|课后学校·照护|放課後学校・学童保育|Lớp sau giờ học & trông trẻ
+기관연계형 방과후 프로그램|After-school at partner centers|机构合作课后项目|機関連携の放課後プログラム|Chương trình sau giờ học liên kết
+순회교육|Visiting teacher|巡回教育|訪問教育|Giáo viên đến nhà
+병원학교·원격수업|Hospital school & online class|医院学校·远程授课|院内学級・遠隔授業|Trường bệnh viện & học từ xa
+장애학생 가족상담·부모교육|Family counseling & parent classes|残疾学生家庭咨询·家长教育|障害学生の家族相談・親教育|Tư vấn gia đình & lớp phụ huynh
+가족상담·부모교육|Family counseling & parent classes|家庭咨询·家长教育|家族相談・親教育|Tư vấn gia đình & lớp phụ huynh
+장애이해교육·통합교육 지원|Inclusion support|残疾理解·融合教育支援|障害理解・統合教育支援|Hỗ trợ giáo dục hòa nhập
+학교 진로·직업교육|Career education at school|学校升学·职业教育|学校の進路・職業教育|Hướng nghiệp tại trường
+전공과 지원|Apply to a post-school course|报考专攻科|専攻科への出願|Đăng ký lớp nghề
+전공과|Post-school course|专攻科|専攻科|Lớp nghề sau THPT
+우리아이 성장지킴이 발달검사|Free development screening|儿童成长守护发育检查|こども成長見守り発達検査|Kiểm tra phát triển miễn phí
+영유아 건강검진|Infant health check-up|婴幼儿健康检查|乳幼児健診|Khám sức khỏe trẻ nhỏ
+발달 정밀검사비 지원|Support for detailed tests|发育精密检查费支援|発達精密検査費の支援|Hỗ trợ phí kiểm tra chuyên sâu
+신청서(접수처에 있음)|Application form (at the office)|申请书（受理处有）|申請書（受付にあります）|Đơn đăng ký (có tại nơi nộp)
+보호자 신분증|Guardian’s ID|监护人身份证件|保護者の身分証|Giấy tờ tùy thân người giám hộ
+신분증|ID|身份证件|身分証|Giấy tờ tùy thân
+장애인등록증|Disability registration card|残疾人登记证|障害者登録証|Thẻ đăng ký khuyết tật
+통장 사본|Copy of bankbook|存折复印件|通帳のコピー|Bản sao sổ ngân hàng
+주민등록등본|Resident registration certificate|居民登记副本|住民登録謄本|Giấy đăng ký cư trú
+가족관계증명서|Family relation certificate|家庭关系证明|家族関係証明書|Giấy quan hệ gia đình
+개인정보 동의서|Privacy consent form|个人信息同意书|個人情報同意書|Đồng ý sử dụng thông tin
+자동차등록증|Vehicle registration|车辆登记证|自動車登録証|Đăng ký xe
+진료기록지|Medical records|诊疗记录|診療記録|Hồ sơ khám
+장애정도 심사용 진단서|Diagnosis for disability review|残疾程度审查用诊断书|障害程度審査用の診断書|Giấy chẩn đoán để xét khuyết tật
+먹는 약 목록|List of medicines|正在服用的药物清单|服用中の薬のリスト|Danh sách thuốc đang dùng
+없음|None|无|なし|Không có
+새 기록|New record|新记录|新しい記録|Ghi mới
+날짜(비우면 오늘)|Date (blank = today)|日期（空白为今天）|日付（空欄は今日）|Ngày (trống = hôm nay)
+종류|Type|类型|種類|Loại
+제목|Title|标题|タイトル|Tiêu đề
+내용|Content|内容|内容|Nội dung
+저장|Save|保存|保存|Lưu
+취소|Cancel|取消|キャンセル|Hủy
+닫기|Close|关闭|閉じる|Đóng
+기록 양식 넣기|Insert template|插入模板|書式を入れる|Chèn mẫu
+기록장|Notebook|记录本|記録帳|Sổ ghi
+메모지|Memos|便签|メモ帳|Ghi chú
+신청 현황|Applications|申请情况|申請状況|Tình trạng đơn
+단계|Stage|阶段|段階|Giai đoạn
+새 메모|New memo|新便签|新しいメモ|Ghi chú mới
+해요|Yes|会|できます|Có
+아직|Not yet|还不会|まだ|Chưa
+모르겠어요|Not sure|不清楚|わかりません|Không rõ
+아이 모습 살펴보기|Observe your child|观察孩子|子どもの様子を見る|Quan sát con
+영유아 검진 시기|Check-up schedule|婴幼儿体检时间|乳幼児健診の時期|Lịch khám
+생년월일 넣기|Enter birth date|填写出生日期|生年月日を入力|Nhập ngày sinh
+우리 동네 특수교육지원센터|Your special education center|所在地区特殊教育支援中心|地域の特別支援教育支援センター|TT GD đặc biệt khu bạn
+공식 사이트에서 조회하기|Official websites|在官方网站查询|公式サイトで調べる|Trang web chính thức
+우리 동 행정복지센터|Your community center|所在洞行政福利中心|地域の行政福祉センター|TT hành chính phường
+장애인복지 담당|Disability welfare desk|残疾人福利负责人|障害者福祉担当|Bộ phận phúc lợi khuyết tật
+국민건강보험공단|National Health Insurance Service|国民健康保险公团|国民健康保険公団|Bảo hiểm y tế quốc gia
+국민연금공단|National Pension Service|国民年金公团|国民年金公団|Quỹ hưu trí quốc gia
+한국장애인고용공단|Korea Employment Agency (KEAD)|韩国残疾人雇佣公团|韓国障害者雇用公団|Cơ quan việc làm KEAD
+주소지 주민센터|Your local community center|住所地居民中心|住所地の住民センター|TT hành chính nơi cư trú
+주소지 주민센터 또는 복지로에서 신청합니다.|Apply at your local community center or on Bokjiro.|到住所地居民中心或在Bokjiro网站申请。|住所地の住民センターまたは「福祉路」で申請します。|Nộp tại TT hành chính nơi cư trú hoặc trên Bokjiro.
+2026년 12월 확인 자료를 바탕으로 정리한 안내입니다.|Based on materials checked in December 2026.|根据2026年12月确认的资料整理。|2026年12月に確認した資料をもとにした案内です。|Dựa trên tài liệu kiểm tra tháng 12/2026.
+행정기관의 공식 사이트가 아닙니다.|This is not an official government website.|本网站不是行政机关官方网站。|行政機関の公式サイトではありません。|Đây không phải trang chính thức của cơ quan nhà nước.
+금액과 기준은 해마다 달라지므로 신청 전에 접수 기관에 확인하세요.|Amounts and rules change every year. Check with the office before applying.|金额和标准每年都会变化，申请前请向受理机构确认。|金額と基準は毎年変わるため、申請前に受付機関に確認してください。|Số tiền và tiêu chuẩn thay đổi hằng năm. Hãy hỏi cơ quan trước khi nộp.
+복지 상담은 국번 없이|Welfare helpline:|福利咨询电话：|福祉相談：局番なし|Tổng đài phúc lợi:
+입니다.|.|。|です。|.
+내 기록과 메모는 이 기기에만 저장되고, 질문과 정보교류에 올린 글만 관리자의 저장소로 보내집니다.|Your records stay on this device. Only questions and posts are sent to the manager.|您的记录只保存在本设备上，只有提问和交流帖子会发送给管理员。|記録とメモはこの端末だけに保存され、質問と投稿だけが管理者に送られます。|Ghi chép chỉ lưu trên máy này. Chỉ câu hỏi và bài đăng được gửi cho quản trị viên.
+관리자|Admin|管理员|管理者|Quản trị
+방문자 수|Visitors|访问人数|訪問者数|Lượt xem
+오늘|Today|今天|今日|Hôm nay`;
+let LANG='ko',TD={},CA={},TQ=new Set(),TB=new Set(),toff=false,tqT;
+const lget=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lset=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const HG=/[가-힣]/;
+/* 규칙 번역: [찾는 꼴, 영어, 중국어, 일본어, 베트남어]. $1·$2는 다시 번역해서 넣습니다 */
+const TP=[[/^(.+) 신청 방법$/,'How to apply: $1','$1：申请方法','$1：申請方法','Cách đăng ký: $1'],[/^(.+) 열기$/,'Open: $1','打开：$1','開く：$1','Mở: $1'],[/^(.+) 기록$/,'Records: $1','$1：记录','$1：記録','Ghi chép: $1'],
+[/^다음: (.+)$/,'Next: $1','下一步：$1','次：$1','Tiếp theo: $1'],[/^(\d+)[개곳] 더 보기$/,'Show $1 more','再看$1个','あと$1件を見る','Xem thêm $1'],[/^제공기관 (\d+)곳$/,'$1 providers','$1家机构','提供機関$1か所','$1 nơi cung cấp'],
+[/^(.+) 제공기관 (\d+)곳$/,'$1: $2 providers','$1：$2家机构','$1：提供機関$2か所','$1: $2 nơi cung cấp'],[/^(\d+)개를 찾았습니다\.$/,'$1 found.','找到$1项。','$1件見つかりました。','Tìm thấy $1.'],[/^(.+) (\d+)가지$/,'$1: $2','$1：$2项','$1：$2件','$1: $2'],
+[/^(.+) 상담 창구$/,'$1 help desk','$1 咨询窗口','$1 相談窓口','$1: quầy tư vấn'],[/^(.+) 장애인복지 상담$/,'$1: disability welfare','$1 残疾人福利咨询','$1 障害者福祉相談','$1: tư vấn phúc lợi'],[/^(.+)청$/,'$1 Office','$1厅','$1庁','UBND $1'],[/^(.+)에서 받을 수 있는 서비스$/,'Services in $1','$1可享受的服务','$1で受けられるサービス','Dịch vụ tại $1'],[/^(.+) 서비스 보기$/,'See services: $1','查看$1的服务','$1のサービスを見る','Xem dịch vụ $1'],
+[/^동 중심에서 약 (.+)$/,'about $1 away','距洞中心约$1','洞の中心から約$1','cách khoảng $1'],[/^특수학급 (\d+)$/,'special classes: $1','特殊班$1个','特別支援学級$1','số lớp đặc biệt: $1'],[/^관할: (.+)$/,'Covers: $1','管辖：$1','管轄：$1','Phụ trách: $1'],[/^지원: (.+)$/,'Levels: $1','支援：$1','対象：$1','Cấp: $1'],[/^할 일 (\d+)개 중 (\d+)개 완료$/,'$2 of $1 done','$1项中已完成$2项','$1件中$2件完了','Xong $2/$1'],[/^(\d+)개 중 (\d+)개 완료$/,'$2 of $1 done','$1项中已完成$2项','$1件中$2件完了','Xong $2/$1'],[/^할 일 (\d+\/\d+)$/,'To do $1','待办 $1','すること $1','Việc $1'],[/^기록 (\d+)건$/,'$1 records','记录$1条','記録$1件','$1 ghi chép'],
+[/^부산 장애인복지관 (\d+)곳$/,'$1 welfare centers in Busan','釜山残疾人福利馆$1家','釜山の障害者福祉館$1か所','$1 TT phúc lợi ở Busan'],[/^(.+) 찾기$/,'Find: $1','查找：$1','探す：$1','Tìm: $1'],[/^(.+)의 길, 함께 합니다$/,'Walking the path with $1','与$1一起走的路','$1の道、一緒に歩みます','Đồng hành cùng $1'],[/^지금 (.+?)이?의 발걸음$/,'$1: next steps','$1现在的脚步','$1の今の歩み','Bước đi của $1'],[/^(.+) (\d+)$/,'$1 $2','$1 $2','$1 $2','$1 $2']];
+function T(s,d=0,part=0){if(!HG.test(s))return s;let r=TD[s]||CA[s];if(r)return r;if(d>3)return null;const i=LI.indexOf(LANG);
+for(const p of TP){const m=p[0].exec(s);if(!m)continue;const nk=/길, 함께|발걸음/.test(p[0].source),a=m.slice(1).map(x=>T(x,d+1)||(nk?x:null));if(a.includes(null))continue;return p[i].replace(/\$(\d)/g,(_,n)=>a[n-1])}
+if(s.includes(', ')&&!/[.?!]/.test(s)){const a=s.split(', ').map(x=>TD[x]);if(a.every(Boolean))return a.join(', ')}if(s.includes(' · ')){const a=s.split(' · ').map(x=>T(x,d+1));if(!a.includes(null))return a.join(' · ');if(part&&a.some(x=>x!==null)){const o=s.split(' · ');return a.map((x,j)=>x??o[j]).join(' · ')}}return null}
+const TSK='script,style,textarea,.logo,#bar b,.pre,.memo,#langs,#lnote',TNO='#side,#bar,#hits,.nl,.kmap,#nsvg,dialog,#toast,.memos,.hero h1,.go b,.wf,.org>p.s';
+const tOK=()=>!toff&&!/^#(record|memo|scrap|talk|ask|admin|backup|search)|-log$/.test(location.hash);
+function trAll(){if(LANG==='ko')return;const w=document.createTreeWalker(document.body,4),l=[];let n;while(n=w.nextNode())if(n.__ko!==undefined&&n.data===n.__tr||HG.test(n.data))l.push(n);const ok=tOK(),nk=P().nick;
+for(const n of l){const e=n.parentElement;if(!e||e.closest(TSK))continue;if(n.data!==n.__tr)n.__ko=n.data;const k=n.__ko.trim();if(e.tagName==='OPTION'&&!e.hasAttribute('value'))e.setAttribute('value',k);const t=T(k,0,!!e.closest('.nl'));
+if(t!==null){const x=n.__ko.replace(k,()=>t);if(n.data!==x){n.data=x}n.__tr=x}else if(ok&&k.length<=600&&!TB.has(k)&&!e.closest(TNO)&&!(nk!=='우리 아이'&&k.includes(nk)))TQ.add(k)}
+document.querySelectorAll('[placeholder],[aria-label],[title]').forEach(e=>{for(const a of['placeholder','aria-label','title']){const v=e.getAttribute(a);if(!v||!HG.test(v))continue;const t=T(v);if(t){(e.__at??={})[a]=v;e.setAttribute(a,t)}}});
+document.querySelectorAll('.map a').forEach(a=>{const t=a.querySelector('text'),r=a.querySelector('rect');if(!t||!r||a.__f===t.textContent)return;a.__f=t.textContent;t.style.fontSize='19px';const b=t.getBBox();r.setAttribute('x',b.x-8);r.setAttribute('width',b.width+16)});
+if(TQ.size){clearTimeout(tqT);tqT=setTimeout(tSend,250)}}
+async function tSend(){const L=LANG;while(TQ.size&&!toff&&L===LANG){const t=[];let c=0;for(const x of TQ){if(t.length>=60||c+x.length>4500)break;t.push(x);c+=x.length;TQ.delete(x);TB.add(x)}
+try{const j=await api({a:'tr',l:L,t});if(L!==LANG)return;(j.items||[]).forEach((x,i)=>{if(x)CA[t[i]]=x});lset('a2z-tr-'+L,JSON.stringify({d:today(),m:CA}));trAll();btnRows()}catch(e){toff=e!=='busy'}}}
+function langBar(){$('langs').innerHTML=LI.map(k=>`<button data-a="lang" data-l="${k}" lang="${k}" aria-pressed="${k===LANG}">${LG[k]}</button>`).join('');$('lnote').innerHTML=LNOTE[LANG]?`${LNOTE[LANG]} <a href="tel:15771366">1577-1366</a>`:'';$('lnote').hidden=!LNOTE[LANG];document.documentElement.lang=LANG==='zh'?'zh-CN':LANG}
+function setLang(l,first){const w=document.createTreeWalker(document.body,4);let n;while(n=w.nextNode())if(n.__ko!==undefined){n.data=n.__ko;delete n.__ko;delete n.__tr}document.querySelectorAll('*').forEach(e=>{if(e.__at){for(const a in e.__at)e.setAttribute(a,e.__at[a]);delete e.__at}});
+LANG=LG[l]?l:'ko';if(!first)lset('a2z-lang',LANG);TD={};CA={};TQ.clear();TB.clear();toff=false;if(LANG!=='ko'){const i=LI.indexOf(LANG);for(const r of TDT.split('\n')){const a=r.split('|');if(a.length===5)TD[a[0]]=a[i]}try{const c=JSON.parse(lget('a2z-tr-'+LANG)||'{}');if(c.d===today())CA=c.m||{}}catch(e){}}
+langBar();render();trAll()}
+/* 기관 버튼: 전화번호 뒤에서 줄을 바꿔도 줄 수가 늘지 않으면 나머지 버튼을 아랫줄로 모읍니다 */
+const rowN=r=>[...r.children].filter(x=>x.offsetWidth&&!x.matches('.brk')).map(x=>x.offsetTop+x.offsetHeight/2).sort((a,b)=>a-b).reduce((n,y,i,a)=>n+(!i||y-a[i-1]>18),0);
+function btnRows(){main.querySelectorAll('.row').forEach(r=>{const c=r.querySelector(':scope>.call'),k=r.querySelector(':scope>.brk');if(!c||r.children.length<3||!r.offsetWidth||k&&r.dataset.w===r.offsetWidth+':'+r.textContent.length)return;k?.remove();r.dataset.w=r.offsetWidth+':'+r.textContent.length;const n=rowN(r),i=document.createElement('i');i.className='brk';c.after(i);if(n<2||rowN(r)>n)i.classList.add('off')})}
+let rzT;addEventListener('resize',()=>{clearTimeout(rzT);rzT=setTimeout(btnRows,150)});document.addEventListener('toggle',()=>btnRows(),true);document.fonts?.ready.then(()=>{main.querySelectorAll('.brk').forEach(x=>x.remove());btnRows()});
+new MutationObserver((ms,o)=>{for(const m of ms)m.addedNodes.forEach(lines);folds();trAll();btnRows();o.takeRecords()}).observe(document.body,{childList:true,subtree:true});
 if(/\.github\.io$/.test(location.hostname)){const im=new Image;im.alt='오늘 방문자 수';im.src='https://hits.sh/'+location.hostname+location.pathname.replace(/\/(index\.html)?$/,'')+'.svg?view=today-total&style=flat-square&label='+encodeURIComponent('오늘 / 전체')+'&color=2f2145&labelColor=c93a1c';$('visits').append('방문자 수',im)}else $('visits').textContent='방문자 수는 GitHub 주소에서 표시됩니다.';
-render();
+setLang(new URLSearchParams(location.search).get('lang')||lget('a2z-lang')||'ko',1);
 }
 </script>
 </body>

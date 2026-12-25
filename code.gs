@@ -10,6 +10,7 @@ function doGet() { return out_({ ok: true, items: pub_(rows_()) }); }
 function doPost(e) {
   var q;
   try { q = JSON.parse(e.postData.contents); } catch (err) { return out_({ ok: false, err: 'bad' }); }
+  if (q && q.a === 'tr') { try { return out_(tr_(q)); } catch (err) { return out_({ ok: false, err: 'server' }); } }
   var lock = LockService.getScriptLock();
   if (!lock.tryLock(15000)) return out_({ ok: false, err: 'busy' });
   try { return out_(run_(q)); }
@@ -78,6 +79,36 @@ function rows_() {
 function sheet_() {
   var ss = SpreadsheetApp.getActiveSpreadsheet(), sh = ss.getSheetByName('글');
   if (!sh) { sh = ss.insertSheet('글'); sh.getRange(1, 1, 1, COL.length).setValues([COL]); sh.setFrozenRows(1); }
+  return sh;
+}
+/* 사이트 안내글 번역: 한 번 번역한 글은 '번역' 시트에 모아 두고 다시 씁니다. 시트에서 고치면 사이트에도 다음 날부터 고친 글이 나옵니다 */
+function tr_(q) {
+  var to = { en: 'en', zh: 'zh-CN', ja: 'ja', vi: 'vi' }[q.l], t = Array.isArray(q.t) ? q.t.slice(0, 60) : [], len = 0;
+  if (!to || !t.length) return { ok: false, err: 'bad' };
+  t = t.map(function (x) { x = typeof x === 'string' ? x.trim() : ''; len += x.length; return x.length <= 600 && /[가-힣]/.test(x) && x.indexOf('\n') < 0 ? x : ''; });
+  if (len > 6000) return { ok: false, err: 'bad' };
+  var sh = trSheet_(), n = sh.getLastRow() - 1, map = {};
+  if (n > 0) sh.getRange(2, 1, n, 3).getDisplayValues().forEach(function (r) { if (r[0] === q.l) map['_' + r[1]] = r[2]; });
+  var miss = t.filter(function (x, i) { return x && !map['_' + x] && t.indexOf(x) === i; });
+  if (miss.length) {
+    var c = CacheService.getScriptCache(), day = 'tr' + Utilities.formatDate(new Date(), 'Asia/Seoul', 'yyyyMMdd'), used = +(c.get(day) || 0), size = miss.join('').length;
+    if (used + size <= 400000 && n < 20000) {
+      c.put(day, String(used + size), 21600);
+      var got = LanguageApp.translate(miss.join('\n'), 'ko', to).split('\n');
+      if (got.length !== miss.length) got = miss.map(function (x) { return LanguageApp.translate(x, 'ko', to); });
+      var rows = [];
+      miss.forEach(function (x, i) { var v = String(got[i] || '').trim(); if (v) { map['_' + x] = v; rows.push([q.l, x, v]); } });
+      var lock = LockService.getScriptLock();
+      if (rows.length && lock.tryLock(10000)) {
+        try { sh.getRange(sh.getLastRow() + 1, 1, rows.length, 3).setNumberFormat('@').setValues(rows); } finally { lock.releaseLock(); }
+      }
+    }
+  }
+  return { ok: true, items: t.map(function (x) { return map['_' + x] || ''; }) };
+}
+function trSheet_() {
+  var ss = SpreadsheetApp.getActiveSpreadsheet(), sh = ss.getSheetByName('번역');
+  if (!sh) { sh = ss.insertSheet('번역'); sh.getRange(1, 1, 1, 3).setValues([['언어', '한국어', '번역']]); sh.setFrozenRows(1); }
   return sh;
 }
 function out_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
