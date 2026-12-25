@@ -2,6 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#2f2145"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="특수교육 A2Z">
 <title>특수교육 A2Z</title>
 <meta name="claude:search" content="특수교육 A2Z는 발달 살펴보기부터 장애 등록, 진단·평가, 학교생활, 전공과, 성인기 복지까지 부산에 사는 장애인의 생애를 아홉 단계로 안내하는 한국어 사이트입니다. 구와 동을 고르면 행정복지센터 연락처와 제공기관이 지도에 나오고, 가족끼리 정보를 나누고 관리자에게 질문할 수 있습니다. 왼쪽 메뉴에서 단계를 골라 알아보고, 조회하고, 신청을 챙기고, 기록합니다. 메모지, 스크랩, 기록 내보내기가 있습니다. 생애주기 안내서, 육아 기록장, 사회서비스·교육서비스 찾기.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -28,13 +29,13 @@ label.f{display:block;font-size:14px;font-weight:600}label.f>*{margin-top:4px;fo
 <style>
 #app{display:grid;grid-template-columns:236px minmax(0,1fr);min-height:100vh}
 #side{background:var(--side);color:#fff;position:sticky;top:0;height:100vh;overflow-y:auto;padding:18px 12px 24px}
-#side .logo{display:block;font-size:23px;font-weight:900;text-decoration:none;padding:0 8px 12px}#side .logo b{color:#ffc933}#side .logo i,#bar i{font-style:normal;color:#ff4b3e}#find{display:flex;gap:6px;padding:4px 0}#find input{flex:1;min-height:42px;padding:6px 10px;background:#fff;color:#2a1f3d;border:0;font-size:15px}#find button{flex:none;min-height:42px;padding:0 12px;border:0;border-radius:8px;background:#ffc933;color:#2a1f3d;font-weight:800;cursor:pointer}
+#sidein{container-type:inline-size}#side .logo{display:block;white-space:nowrap;font-size:22px;font-size:min(22px,10.2cqw);font-weight:900;text-decoration:none;padding:0 8px 12px}#side .logo b{color:#ffc933}#side .logo i,#bar i{font-style:normal;color:#ff4b3e}#find{display:flex;gap:6px;padding:4px 0}#find input{flex:1;min-height:42px;padding:6px 10px;background:#fff;color:#2a1f3d;border:0;font-size:15px}#find button{flex:none;min-height:42px;padding:0 12px;border:0;border-radius:8px;background:#ffc933;color:#2a1f3d;font-weight:800;cursor:pointer}
 #who{display:block;width:100%;text-align:left;background:#ffffff1a;border:0;border-radius:8px;padding:10px 12px;color:#fff;cursor:pointer;margin-bottom:10px}#who small{display:block;font-size:13px;opacity:.8}#who strong{font-size:16px}
 #side nav a{display:flex;justify-content:space-between;gap:8px;align-items:center;min-height:42px;padding:6px 10px;border-radius:8px;text-decoration:none;font-size:15px}
 #side nav a:hover{background:#ffffff17}#side nav a[aria-current]{background:#ffc933;color:#2a1f3d;font-weight:800}#side nav small{flex:none;font-size:13px;opacity:.85}
 #side p{font-size:13px;opacity:.75;padding:14px 10px 4px}
 #bar{display:none}
-@media(max-width:679px){#app{display:block}#bar{display:flex;position:sticky;top:0;z-index:5;background:var(--side);color:#fff;align-items:center;gap:10px;padding:6px 12px}#bar button{min-height:44px;border:1.5px solid #fff9;border-radius:8px;background:none;color:#fff;padding:0 14px;font-weight:600}#bar b{font-size:18px}
+@media(max-width:679px){#app{display:block}#bar{display:flex;position:sticky;top:0;z-index:5;background:var(--side);color:#fff;align-items:center;gap:10px;padding:6px 12px}#bar button{min-height:44px;border:1.5px solid #fff9;border-radius:8px;background:none;color:#fff;padding:0 14px;font-weight:600}#bar b{font-size:min(18px,4vw);white-space:nowrap}
 #side{display:none;position:fixed;inset:0 20% 0 0;z-index:9;height:auto}#side.on{display:block}#shade{position:fixed;inset:0;background:#0009;z-index:8;border:0}}
 @media(min-width:680px) and (max-width:860px){#app{grid-template-columns:200px minmax(0,1fr)}}
 #shade[hidden]{display:none}
@@ -1898,6 +1899,12 @@ if(d.c==='file'&&t.files[0]){const r=new FileReader;r.onload=()=>importT(r.resul
 document.addEventListener('toggle',e=>{const td=e.target.dataset?.td;if(td&&e.target.open!==OT.has(td)){e.target.open?OT.add(td):OT.delete(td);if(e.target.open&&!td.startsWith('hp')){const j=td.lastIndexOf('-'),s=S.find(s=>s.id===td.slice(0,j));if(!e.target.querySelector('.gb'))e.target.insertAdjacentHTML('beforeend',gBody(s,+td.slice(j+1)))}}const po=e.target.dataset?.post;if(po)B.open=e.target.open?po:B.open===po?'':B.open;const i=e.target.dataset?.ap;if(i)e.target.open?openA.add(i):openA.delete(i)},true);
 addEventListener('storage',e=>{if(e.key===KEY&&e.newValue&&!dlg.open&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName))try{db=norm(JSON.parse(e.newValue));render()}catch(e){}});
 $('fb').href=FEEDBACK_URL;
+/* 한 줄에 한 문장: 안내글에서 문장이 끝나면 줄을 바꿉니다. 이용자가 쓴 글(.pre·메모)과 버튼·입력칸, '2026. 9.' 같은 날짜는 그대로 둡니다 */
+const SENT_END=/([가-힣)”’\"'」][.?!][)」]?)[ \n]+/,NOBR='.pre,.memo,button,a.b,textarea,select,option,input,svg,script,style,h1,h2,h3';
+function lines(root){if(root.nodeType===3)root=root.parentElement;if(!root||root.nodeType!==1||root.closest(NOBR))return;
+const w=document.createTreeWalker(root,4),l=[];let n;while(n=w.nextNode())if(SENT_END.test(n.data)&&!n.parentElement.closest(NOBR))l.push(n);
+for(let t of l){if(/flex|grid/.test(getComputedStyle(t.parentElement).display))continue;let m;while(m=SENT_END.exec(t.data)){const at=m.index+m[1].length,rest=t.splitText(at);rest.data=rest.data.replace(/^[ \n]+/,'');if(rest.data||rest.nextSibling&&rest.nextSibling.nodeName!=='BR')rest.before(document.createElement('br'));t=rest}}}
+new MutationObserver((ms,o)=>{for(const m of ms)m.addedNodes.forEach(lines);o.takeRecords()}).observe(document.body,{childList:true,subtree:true});
 if(/\.github\.io$/.test(location.hostname)){const im=new Image;im.alt='오늘 방문자 수';im.src='https://hits.sh/'+location.hostname+location.pathname.replace(/\/(index\.html)?$/,'')+'.svg?view=today-total&style=flat-square&label='+encodeURIComponent('오늘 / 전체')+'&color=2f2145&labelColor=c93a1c';$('visits').append('방문자 수',im)}else $('visits').textContent='방문자 수는 GitHub 주소에서 표시됩니다.';
 render();
 }
