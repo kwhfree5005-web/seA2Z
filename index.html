@@ -41,13 +41,13 @@ label.f{display:block;font-size:14px;font-weight:600}label.f>*{margin-top:4px;fo
 #shade[hidden]{display:none}
 main{padding-bottom:90px}.in{max-width:1080px;margin:auto;padding:0 clamp(16px,3.5vw,44px)}
 </style>
-<div id="bar"><button data-a="menu">메뉴</button><b>특수교육 A<i>2</i>Z 부산</b></div>
+<div id="bar"><button data-a="menu">메뉴</button><b>특수교육 A<i>2</i>Z 부산</b><button class="bz" data-a="big" aria-label="큰 글자" aria-pressed="false">가+</button></div>
 <div id="langs" role="group" aria-label="Language"></div><p id="lnote" hidden></p>
 <button id="shade" data-a="menu" aria-label="메뉴 닫기" hidden></button>
 <div id="app"><aside id="side"><div id="sidein"></div><div id="visits"></div></aside><main id="main" tabindex="-1" style="outline:0"></main></div>
 <style>
 .hero{background:var(--sun);color:var(--sunink);padding-top:26px;overflow:hidden}.hero .b{border-color:#2a1f3d}.hero .b:hover{background:#ffffff66}.hero .b.p{background:#2a1f3d;color:#fff}
-.go{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.go>a{background:#fff;color:#2a1f3d;border:1.5px solid #2a1f3d;border-radius:10px;padding:6px 12px;text-decoration:none;line-height:1.4;min-width:0}.go>a:hover{background:#fff6dd}.go b{display:block;font-size:15px}.go span{display:block;font-size:13px}.go i{font-style:normal;color:#b5300f;margin-left:6px}@media(max-width:760px){.go{display:grid;grid-template-columns:1fr 1fr}.go>a{padding:6px 10px}.go>a:first-child{grid-column:1/-1}}
+.go{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.go>a{background:#fff;color:#2a1f3d;border:1.5px solid #2a1f3d;border-radius:10px;padding:6px 12px;text-decoration:none;line-height:1.4;min-width:0}.go>a:hover{background:#fff6dd}.go b{display:block;font-size:15px}.go span{display:block;font-size:13px}.go i{font-style:normal;color:#b5300f;margin-left:6px}@media(max-width:760px){.go{display:grid;grid-template-columns:1fr 1fr}.go>a{padding:6px 10px}}
 .hero p{max-width:none;margin:8px 0 14px}@media(max-width:679px){.hero p{font-size:min(16px,4.3vw)}}.map{overflow-x:auto;margin-top:10px}.map svg{display:block;width:100%;min-width:600px;height:auto}
 .map a{cursor:pointer}.map a:hover circle,.map a:focus circle{stroke:#c93a1c}.map text{font-weight:800;font-size:22px;fill:#2a1f3d;text-anchor:middle}
 .head{background:var(--sun);color:var(--sunink);padding:26px 0 0}.head p{margin:8px 0 18px;max-width:42em}
@@ -69,6 +69,13 @@ details.ap{border:1.5px solid var(--line);border-radius:10px;background:var(--ca
 .apb{padding:16px;display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}.amt{font-weight:800;color:var(--pop)}
 .form{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}.form .w{grid-column:1/-1}
 .memos{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}.memo{border-radius:4px;padding:14px;color:#2a1f3d;white-space:pre-wrap;min-height:130px;display:flex;flex-direction:column;justify-content:space-between}.memo .t,.memo .s{color:#4b3f5e}
+.memo b.mx{display:block}.mg{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px}.mg span{background:#fff9;border-radius:4px;padding:1px 7px;font-size:13px;font-weight:600}.mf .form{gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}.mf textarea{min-height:130px}
+.sfind{display:flex;gap:8px;max-width:520px;margin:0 0 4px}.sfind input{flex:1;border-color:#2a1f3d;background:#fff;color:#2a1f3d}.sfind button{flex:none}
+.chk{display:flex;flex-wrap:wrap;align-items:center;gap:0 6px;margin-top:8px}.chk .t{padding-left:2px}
+.bz{min-height:34px;padding:3px 10px}#langs .bz{border:1.5px solid #fff9}#bar button{flex:none;white-space:nowrap}#bar .bz{margin-left:auto;margin-right:100px;padding:0 9px}#bar b{overflow:hidden}.head{display:flow-root}@media(max-width:400px){html:not([lang=ko]) #bar{gap:7px}html:not([lang=ko]) #bar>button:first-child{padding:0 9px}}@media(min-width:680px){#bar .bz{display:none}}@media(max-width:679px){#langs .bz{display:none}#langs .lgb .l2{display:grid;font-size:12px;line-height:1.2;text-align:left}}
+.big main,.big #sidein,.big dialog{zoom:1.2}.big .kmap{zoom:.8333}.big dialog{width:min(460px,calc(83vw - 26px));max-height:78vh}@media(max-width:679px){.big .tb{top:46.67px}}
+.sheet{background:#fff;color:#111;border:1.5px solid var(--line);border-radius:6px;padding:18px;font-size:14px;line-height:1.5;white-space:normal}.sheet h1{font-size:1.5em}.sheet h2{font-size:1.1em;margin:1em 0 .3em;border-bottom:1.5px solid #111;padding-bottom:.15em}.sheet table{border-collapse:collapse;width:100%}.sheet td,.sheet th{border:1px solid #999;padding:.25em .5em;text-align:left;vertical-align:top;font-weight:400}.sheet th{background:#f1f1f1;font-weight:700}.sheet .o2{columns:2;column-gap:1.6em}.sheet .o2 div,.sheet .sm{break-inside:avoid}.sheet .sm{margin:.35em 0}.sheet .sx{white-space:pre-wrap}
+@media print{@page{size:A4;margin:12mm}:root:root{color-scheme:light!important}#bar,#side,#langs,#lnote,#fbs,#toast,#shade,dialog,footer,.noprt{display:none!important}#app{display:block!important}main{padding:0;zoom:1!important}body:has(.sheet) .head{display:none}body:has(.sheet) .in{padding:0;max-width:none}body:has(.sheet) section{margin:0}.sheet{border:0;border-radius:0;padding:0;font-size:var(--pfs,11pt);-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 .m0{background:#ffe48a}.m1{background:#ffc9b8}.m2{background:#c5e8dc}.m3{background:#ddd0f3}
 .pre{white-space:pre-wrap}.q{padding:12px 0;border-top:1.5px solid var(--line)}.seg{display:flex;gap:6px;margin-top:6px}.seg button{flex:1;min-height:44px;border:1.5px solid var(--line);border-radius:8px;background:none;cursor:pointer}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
 .links li{display:flex;justify-content:space-between;align-items:center;gap:8px}.links a{display:block;text-decoration:none}.links a b{text-decoration:underline}.links span{display:block}
@@ -90,7 +97,7 @@ footer{margin-top:44px;border-top:1.5px solid var(--line);padding-top:16px;font-
 @media(max-width:339px){.svc .list,#stp{grid-template-columns:minmax(0,1fr)}}
 #langs{flex-wrap:wrap}#langs .lgb{display:inline-flex;align-items:center;gap:6px;border:1.5px solid #fff9}
 .head .in:not(:has(.tabs)){padding-bottom:16px}.head:has(+.tb) .in{padding-bottom:0}
-/* 할 일·조회하기·신청하기·기록하기 줄은 스크롤해도 위에 남습니다 */
+/* 할 일·조회하기·신청하기 줄은 스크롤해도 위에 남습니다 */
 .tb{position:sticky;top:0;z-index:3;background:var(--sun);color:var(--sunink)}html:has(.tb){scroll-padding-top:60px}.kmap{isolation:isolate}
 @media(max-width:679px){.tb{top:56px}html{scroll-padding-top:62px}html:has(.tb){scroll-padding-top:112px}.tabs a{flex:1 0 auto;padding-inline:8px;text-align:center}html:not([lang=ko]) .tabs a{padding:12px 4px;font-size:14px}}
 .adm2 .form{grid-template-columns:repeat(2,minmax(0,1fr))}.adm2{display:grid;gap:14px;align-items:start}@media(min-width:760px){.adm2{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}}
@@ -853,12 +860,12 @@ const GEO={"m":[[1958.82151, 0.75884], [-0.66365, -1533.63299], [-252260.77793, 
 ["t","마음공감 발달심리 상담센터",6,"부산진구 가야대로 464, 3층(개금동)","051-895-7770","심리, 상담",35.15286,129.02276],
 ["t","메디칼아동청소년발달센터",6,"부산진구 서면문화로 10, 영광도서빌딩 4층 402호","051-807-8683","언어치료,심리치료",35.15882,129.05761],
 ["t","몽키챌린지코칭센터",6,"부산진구 연지로 35 (연지동, 2층전부)","070-8231-6328","보육시설 운영업",35.17205,129.05332],
-["t","박&amp;정 언어발달심리센터",6,"부산진구 동성로 137, 301호(전포동, 서면동원오피스텔)","051-802-5254","언어심리",35.16071,129.06395],
+["t","박&정 언어발달심리센터",6,"부산진구 동성로 137, 301호(전포동, 서면동원오피스텔)","051-802-5254","언어심리",35.16071,129.06395],
 ["t","밸런스브레인 부산시청점",6,"부산진구 동평로405번길 130, 2층(양정동)","051-852-7889","아동교육 및 장애아동상담",35.17867,129.07342],
 ["t","봄빛 그리다 아트센터",6,"부산진구 신암로 70, 상가동 2층 201호 (범천동, 서면항도타워맨션)","051-632-2288","인지학습, 정서코칭, 음악, 미술",35.14793,129.05444],
 ["t","부산아동발달미술치료센터",6,"부산진구 서면문화로 6-1 8층 802호","051-809-1275","심리검사, 심리상담",35.15842,129.05814],
 ["t","부산아동청소년발달지원센터",6,"부산진구 가야대로 479, 6층(개금동, 한일빌딩)","051-896-4569","심리, 상담",35.15347,129.02461],
-["t","부산인지학습연구소&amp;한스말발달연구원",6,"부산진구 가야대로 749-1, 신동아오피스텔1303호","051-808-5597","상담",35.1581,129.05366],
+["t","부산인지학습연구소&한스말발달연구원",6,"부산진구 가야대로 749-1, 신동아오피스텔1303호","051-808-5597","상담",35.1581,129.05366],
 ["t","부산진구장애인복지관",6,"부산진구 전포대로300번길 6 (전포동)","051-808-8190","",35.16405,129.06585],
 ["t","부산진구종합사회복지관",6,"부산진구 복지로 117-12, 부산진구종합사회복지관 (개금동)","051-893-0035","",35.14261,129.02016],
 ["t","부산진구힐링문화센터",6,"부산진구 범양로 109, 2층(양정동)","051-915-1526","교육상담, ,심리상담, 정서발달",35.17318,129.06484],
@@ -1048,7 +1055,7 @@ const GEO={"m":[[1958.82151, 0.75884], [-0.66365, -1533.63299], [-252260.77793, 
 ["t","마인클랑피아노음악심리센터",9,"사하구 하신번영로 365,상가 146동 2층 201호 (하단동, 가락타운1단지)","","음악심리상담",35.1103,128.95854],
 ["t","몰운대언어심리센터",9,"사하구 다대낙조2길 3, 6층(다대동, 몰운대교육센터)","051-265-9995","아동언어심리상담",35.05039,128.96586],
 ["t","무지개 심리상담연구소",9,"사하구 낙동대로 542, 2층 217-A호(하단동, 대우에덴프라자)","010-6713-6334","상담(아동, 청소년, 성인)",35.11246,128.96479],
-["t","바로보청기&amp;언어발달센터",9,"사하구 사하로 200, 4층(괴정동)","051-207-7785","언어치료",35.09958,128.99371],
+["t","바로보청기&언어발달센터",9,"사하구 사하로 200, 4층(괴정동)","051-207-7785","언어치료",35.09958,128.99371],
 ["t","부산맘아동병원",9,"사하구 낙동대로 451, 금동빌딩2, 5, 6, 7, 8층 (하단동)","051-271-8275","소아과병원",35.10503,128.96899],
 ["t","사단법인 다락",9,"사하구 다대로429번길 23, 5층(다대동)","051-265-3147","사회조사",35.06373,128.98131],
 ["t","사하아동심리발달센터",9,"사하구 하신번영로167번길 50 (신평동)","070-7626-1375","심리발달상담",35.09778,128.95728],
@@ -1155,7 +1162,7 @@ const GEO={"m":[[1958.82151, 0.75884], [-0.66365, -1533.63299], [-252260.77793, 
 ["t","소리나눔음악심리센터",12,"연제구 과정로260번길 25, 1층(연산동)","070-7535-6405","음악치료",35.18907,129.09891],
 ["t","쓰임아동발달연구소(연제점)",12,"연제구 진남로 607, S001동 102호(연산동, 부산연산행복주택)","010-9372-6425","아동상담",35.17435,129.07966],
 ["t","아람언어청각치료센터",12,"연제구 교대로 6, 2층(거제동, 윤성빌딩)","051-502-0572","언어치료",35.19552,129.07928],
-["t","아이누리&amp;박 정신건강의학과의원",12,"연제구 고분로 2, 301(연산동, 중앙메디칼빌딩)","051-851-8875","정신과",35.18577,129.08249],
+["t","아이누리&박 정신건강의학과의원",12,"연제구 고분로 2, 301(연산동, 중앙메디칼빌딩)","051-851-8875","정신과",35.18577,129.08249],
 ["t","아이마음 언어심리연구소",12,"연제구 시청로 12, 203동 214호(연산동, 부산 더샵 시티애비뉴2차)","070-7542-8106","언어심리상담",35.18133,129.07622],
 ["t","연세i심리상담센터",12,"연제구 중앙대로 1125, 407 (연산동, 시티타워)","051-918-9559","아동심리상담",35.18805,129.08067],
 ["t","연제구 거제종합사회복지관",12,"연제구 아시아드대로46번길 45 (거제동)","051-507-8173","",35.1886,129.07085],
@@ -1200,7 +1207,7 @@ const GEO={"m":[[1958.82151, 0.75884], [-0.66365, -1533.63299], [-252260.77793, 
 ["t","책과 창의 꿈터",11,"수영구 수영로 410, 8층(남천동, 남천동 정암빌딩)","051-625-3039","심리상담",35.14247,129.10877],
 ["t","키즈블룸 심리발달창의센터",11,"수영구 남천동로10번길 10, 1층 108호(남천동, 라움팰리스타워)","051-755-5252","아동청소년 심리, 상담",35.14259,129.1093],
 ["t","트니aba언어발달센터",11,"수영구 무학로9번길 68-7, 702호(광안동, 우호 월러스빌)","010-8460-6273","그 외 기타 분류 안된 교육기관",35.16476,129.116],
-["t","플로리시언어&amp;상담센터",11,"수영구 망미번영로52번길 59 (수영동)","051-758-7942","심리상담",35.17027,129.11212],
+["t","플로리시언어&상담센터",11,"수영구 망미번영로52번길 59 (수영동)","051-758-7942","심리상담",35.17027,129.11212],
 ["t","홀트수영종합사회복지관",11,"수영구 장대골로 20-5, 1층(광안동)","051-760-3600","사회복지관운영",35.15935,129.11103],
 ["t","가나다사회서비스센타",8,"사상구 대동로 100-1, 4층(학장동)","051-328-0288","교육상담",35.13842,128.97894],
 ["t","가온누리언어심리발달연구소",8,"사상구 주례로 11, 3, 4층","051-325-3342","언어교정시설",35.15008,129.01162],
@@ -1293,6 +1300,8 @@ const GEO={"m":[[1958.82151, 0.75884], [-0.66365, -1533.63299], [-252260.77793, 
 <script>
 /* ===== 내용(제도 안내). 금액·기준이 바뀌면 이 부분만 고치면 됩니다 ===== */
 const BASE='2026년 12월 확인';
+/* 항목별 확인 날짜: 다시 확인한 항목만 여기에 적습니다. 예: kid:'2027년 1월 확인'. 적지 않은 항목은 위 BASE 날짜로 보입니다 */
+const CHK={};
 const L={
 grow:['부산육아종합지원센터 우리아이 성장지킴이','https://busan.childcare.go.kr/lbusan/d3_20000/d3_20036.jsp','무료 발달검사와 해석상담'],
 penv:['부산 순회교육 안내','https://www.pen.go.kr/main/cm/cntnts/cntntsView.do?mi=31796&cntntsId=397','신청 절차와 센터별 전화'],
@@ -1464,7 +1473,7 @@ const A=[
 {id:"medi",s:"social",g:"med",n:"장애인 의료비 지원",who:"의료급여 2종이거나 건강보험 차상위 본인부담 경감 대상인 등록 장애인",amt:"1차 외래 750원, 2·3차 본인부담금 지원",how:"따로 신청하지 않고 병원에서 등록증을 보여 줍니다. 적용이 안 되면 주민센터에 문의하세요.",docs:["장애인등록증", "의료급여증이나 건강보험증"],l:"mme",tel:"129",m:["동네 의원 외래는 본인부담금 가운데 750원을 지원합니다.", "2·3차 병원 외래와 입원은 의료급여가 적용되는 본인부담금을 지원합니다.", "입원 식대와 비급여 진료비, 약국 약값은 지원하지 않습니다.", "18세 미만이고 차상위라면 대상인지 꼭 확인하세요."],r:1,i:1},
 {id:"dxf",s:"social",g:"med",n:"장애 등록 진단비·검사비 지원",who:"새로 등록하는 기초생활수급자. 다시 판정받을 때는 차상위까지",amt:"진단서 1만 5천~4만 원, 검사비 최대 10만 원",how:"등록 신청을 할 때 주민센터에 함께 신청합니다.",docs:["신청서(접수처에 있음)", "진단서 발급비 영수증", "검사비 영수증", "통장 사본"],l:"mmd",tel:"주소지 주민센터",m:["지적·자폐성·정신 장애 진단서는 4만 원까지 지원합니다.", "그 밖의 장애 진단서는 1만 5천 원까지 지원합니다.", "행정기관이 직접 다시 판정하라고 한 경우는 소득과 상관없이 지원합니다.", "영수증은 버리지 말고 모아 두세요."],i:1},
 {id:"khos",s:"social",g:"med",n:"어린이 재활의료기관",who:"재활치료가 필요한 18세 이하 어린이·청소년",amt:"의사·치료사 팀의 맞춤 치료(건강보험)",how:"아래 병원에 전화해 “소아 재활 첫 진료”를 예약합니다. 대기가 길 수 있으니 두세 곳에 함께 문의하세요.",docs:["그동안의 검사 결과와 의무기록", "먹는 약 목록", "걱정되는 점 메모"],l:"mrh",tel:"부산 지역장애인보건의료센터 051-240-2482",m:["2027년부터 3년 동안 부산에서는 6곳이 지정됐습니다.", "메드윌병원, 큰솔병원, 맥켄지일신재활병원, 해운대푸른바다병원", "아이들의꿈재활의원, 아이윈의원", "뇌성마비, 신경근육질환, 발달지연 등이 대상입니다.", "2027년 1월부터 9세 미만은 기간 제한 없이 집중 치료를 받습니다."],a:[0, 18]},
-{id:"behh",s:"social",g:"med",n:"발달장애인 거점병원·행동발달증진센터",who:"자해나 공격 같은 어려운 행동으로 치료가 필요한 발달장애인",amt:"행동 치료와 여러 과 진료 연결",how:"온종합병원에 전화해 발달장애인 진료를 예약합니다.",docs:["장애인등록증", "진단서와 검사 결과", "행동이 일어난 날짜·상황 기록이나 영상"],l:"mbh",tel:"온종합병원 051-607-0012",m:["부산의 지정 병원은 부산진구 온종합병원입니다.", "행동 문제 치료와 다른 과 진료를 함께 의논할 수 있습니다.", "이 사이트의 기록장에 적은 행동 기록을 가져가면 도움이 됩니다."]},
+{id:"behh",s:"social",g:"med",n:"발달장애인 거점병원·행동발달증진센터",who:"자해나 공격 같은 어려운 행동으로 치료가 필요한 발달장애인",amt:"행동 치료와 여러 과 진료 연결",how:"온종합병원에 전화해 발달장애인 진료를 예약합니다.",docs:["장애인등록증", "진단서와 검사 결과", "행동이 일어난 날짜·상황 기록이나 영상"],l:"mbh",tel:"온종합병원 051-607-0012",m:["부산의 지정 병원은 부산진구 온종합병원입니다.", "행동 문제 치료와 다른 과 진료를 함께 의논할 수 있습니다.", "이 사이트에 메모한 행동 기록을 가져가면 도움이 됩니다."]},
 {id:"hcen",s:"social",g:"med",n:"부산 지역장애인보건의료센터",who:"부산에 사는 장애인과 장애가 예상되는 사람",amt:"건강검진·재활·주치의 연결 상담 무료",how:"전화하거나 누리집에서 상담을 신청합니다.",docs:["궁금한 점 메모"],l:"brh",tel:"051-240-2481",m:["서구 동아대학교병원에 있습니다.", "평일 9시~17시에 상담합니다.", "어느 병원에 가야 할지 모를 때 먼저 전화하기 좋은 곳입니다.", "장애 소아청소년의 재활치료와 구강검진도 연결해 줍니다.", "상담은 무료이고, 연결된 병원 진료비는 따로 듭니다."]},
 {id:"doc",s:"social",g:"med",n:"장애인 건강주치의·치과주치의",who:"건강주치의는 모든 장애인, 치과주치의는 중증장애인과 뇌병변·정신 경증장애인",amt:"건강 계획, 교육·상담, 방문진료",how:"건강보험공단에 주치의로 등록된 의원을 묻고, 그 의원에서 이용을 신청합니다.",docs:["장애인등록증", "신분증", "먹는 약 목록"],l:"mdr",tel:"국민건강보험공단 1577-1000",m:["일반건강관리는 만성질환 같은 평소 건강을 돌봅니다.", "주장애관리는 지체·뇌병변·시각·지적·정신·자폐성 중증장애인이 대상입니다.", "의사나 간호사가 집으로 찾아가는 방문진료도 있습니다.", "치과주치의는 불소도포, 치석 제거, 양치 교육을 합니다.", "시범사업이라 참여하는 병원이 정해져 있습니다."],r:1},
 {id:"chk2",s:"social",g:"med",n:"장애친화 건강검진",who:"국가건강검진을 받는 장애인과 움직임이 불편한 사람",amt:"검진 도움 인력·편한 장비·수어통역",how:"적어도 1주일 전에 전화로 예약하고 필요한 도움을 미리 말합니다.",docs:["건강검진표", "장애인등록증", "신분증"],l:"mfr",tel:"부산의료원 051-507-3000, 부산성모병원 051-933-7770",m:["부산에는 부산의료원(연제구)과 부산성모병원(남구)이 있습니다.", "휠체어에 앉아서 재는 장비와 넓은 탈의실이 있습니다.", "국가건강검진 항목은 본인부담금이 없습니다.", "비급여 검사를 더하면 비용이 듭니다."]},
@@ -1556,7 +1565,7 @@ const addD=(s,n)=>{const d=dt(s);d.setDate(d.getDate()+n);return iso(d)};
 const addM=(s,n)=>{const d=dt(s),day=d.getDate();d.setDate(1);d.setMonth(d.getMonth()+n);d.setDate(Math.min(day,new Date(d.getFullYear(),d.getMonth()+1,0).getDate()));return iso(d)};
 const months=b=>{if(!isD(b)||b>today())return null;const a=dt(b),t=new Date();return (t.getFullYear()-a.getFullYear())*12+t.getMonth()-a.getMonth()-(t.getDate()<a.getDate()?1:0)};
 const left=s=>Math.round((dt(s)-dt(today()))/864e5),dday=s=>{const n=left(s);return n===0?'오늘':n>0?n+'일 남음':-n+'일 지남'};
-const newP=n=>({id:uid(),nick:n,birth:'',gu:'',dong:'',key:'',ks:[],stage:'check',up:Date.now(),logs:[],memos:[],scraps:[],apply:{},ck:{},mile:{}});
+const newP=n=>({id:uid(),nick:n,birth:'',gu:'',dong:'',key:'',ks:[],stage:'check',up:Date.now(),memos:[],scraps:[],apply:{},ck:{},mile:{}});
 const ST=['관심','준비 중','신청함','심사 중','받는 중','완료','해당 없음'];
 let canSave=true,db;
 const str=(v,n=5000)=>typeof v==='string'?v.slice(0,n):'',arr=v=>Array.isArray(v)?v.filter(x=>x&&typeof x==='object'):[],obj=v=>v&&typeof v==='object'&&!Array.isArray(v)?v:{};
@@ -1566,8 +1575,9 @@ const OLDS={place:['assess',5],service:['school',5],register:['social',0],benefi
 const joinPl=x=>{x={...x};const to=k=>Object.hasOwn(OLDS,k)?OLDS[k][0]:k;x.stage=to(x.stage);if(Array.isArray(x.logs))x.logs=x.logs.map(l=>l&&typeof l.s==='string'?{...l,s:to(l.s)}:l);const c=x.ck;if(c&&typeof c==='object'){const r={...c};for(const k in OLDS)if(Array.isArray(c[k])){const[n,d]=OLDS[k];delete r[k];r[n]=[...new Set([...(Array.isArray(r[n])?r[n]:[]),...c[k].filter(Number.isInteger).map(i=>i+d)])]}x.ck=r}return x};
 function clean(x){x=joinPl(obj(x));const p=newP(str(x.nick,20)||'이름 없음');p.id=sid(x.id);p.up=+x.up||0;p.birth=isD(x.birth)?x.birth:'';p.gu=GU.includes(x.gu)?x.gu:'';p.dong=p.gu&&GEO.d[GU.indexOf(p.gu)].some(d=>d[0]===x.dong)?x.dong:'';const kk=v=>typeof v==='string'&&/^[a-z0-9]{20,60}$/i.test(v);p.key=kk(x.key)?x.key:'';p.ks=Array.isArray(x.ks)?x.ks.filter(kk).slice(0,30):[];p.stage=S.some(s=>s.id===x.stage)?x.stage:'check';
  const it=(o)=>({id:sid(o.id),up:+o.up||0});
- p.logs=arr(x.logs).map(o=>({...it(o),s:S.some(s=>s.id===o.s)?o.s:'check',d:isD(o.d)?o.d:today(),k:str(o.k,30),t:str(o.t,200),x:str(o.x,20000)}));
- p.memos=arr(x.memos).map(o=>({...it(o),x:str(o.x,20000),c:(+o.c||0)%4,pin:!!o.pin}));
+ /* 예전 '기록하기'의 기록(logs)은 메모로 옮깁니다. 번호가 같아 예전 백업을 가져와도 겹치지 않습니다 */
+ const mm=o=>{const b=it(o),x=str(o.x,20000);return{...b,s:S.some(s=>s.id===o.s)?o.s:'',d:isD(o.d)?o.d:iso(new Date(b.up||Date.now())),k:str(o.k,30),t:str(o.t,200),x,c:(+o.c||0)%4,pin:!!o.pin}},ms=new Map;
+ for(const o of[...arr(x.logs),...arr(x.memos)].map(mm))if(!ms.has(o.id)||ms.get(o.id).up<=o.up)ms.set(o.id,o);p.memos=[...ms.values()];
  p.scraps=arr(x.scraps).map(o=>({...it(o),t:str(o.t,300),u:url(o.u),n:str(o.n),g:str(o.g,40)}));
  for(const a of A){const o=obj(x.apply)[a.id];if(o&&typeof o==='object')p.apply[a.id]={st:ST.includes(o.st)?o.st:'',d:isD(o.d)?o.d:'',n:isD(o.n)?o.n:'',m:str(o.m),doc:Array.isArray(o.doc)?o.doc.filter(Number.isInteger):[]}}
  for(const s of S){const c=obj(x.ck)[s.id];if(Array.isArray(c))p.ck[s.id]=c.filter(i=>Number.isInteger(i)&&i>=0&&i<s.ck.length)}
@@ -1593,20 +1603,30 @@ const field=(id,l,h,w)=>`<label class="f${w?' w':''}" for="${id}">${l}${h}</labe
 const inp=(id,ph='',t='text')=>`<input id="${id}" type="${t}" placeholder="${ph}" value="${D(id)}" data-dr>`;
 const ta=(id,ph='')=>`<textarea id="${id}" placeholder="${ph}" data-dr>${D(id)}</textarea>`;
 const links=k=>'<ul class="links">'+k.map(x=>`<li><a href="${esc(L[x][1])}" target="_blank" rel="noopener"><b>${L[x][0]}</b><span class="s">${L[x][2]}</span></a><button class="t" data-a="scrap-link" data-id="${x}" style="flex:none">스크랩</button></li>`).join('')+'</ul>';
-const logRow=l=>`<li><div class="row sp"><div class="row"><span class="s">${kd(l.d)}</span><span class="tag">${esc(S.find(s=>s.id===l.s).m)}${l.k?' · '+esc(l.k):''}</span></div><div><button class="t" data-a="log-edit" data-id="${l.id}">고치기</button><button class="t" data-a="log-del" data-id="${l.id}">지우기</button></div></div><h3>${esc(l.t)}</h3><p class="pre">${phT(esc(l.x))}</p></li>`;
-const logs=a=>a.length?'<ul class="list">'+[...a].sort((x,y)=>y.d.localeCompare(x.d)||y.up-x.up).map(logRow).join('')+'</ul>':'<p class="s">아직 기록이 없습니다. 짧은 한 줄부터 남겨 보세요.</p>';
-const memoC=m=>`<div class="memo m${m.c}"><div>${phT(esc(m.x))}</div><div class="row sp"><span class="s">${m.pin?'고정됨':kd(iso(new Date(m.up||Date.now())))}</span><span><button class="t" data-a="memo-pin" data-id="${m.id}">${m.pin?'고정 풀기':'고정'}</button><button class="t" data-a="memo-edit" data-id="${m.id}">고치기</button><button class="t" data-a="memo-del" data-id="${m.id}">지우기</button></span></div></div>`;
-const memoSort=()=>[...P().memos].sort((a,b)=>b.pin-a.pin||b.up-a.up);
+const memoC=m=>{const g=[m.s&&S.find(s=>s.id===m.s).m,m.k].filter(Boolean);return `<div class="memo m${m.c}"><div>${g.length?`<div class="mg">${g.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:''}${m.t?`<b class="mx">${esc(m.t)}</b>`:''}<div class="mx">${phT(esc(m.x))}</div></div><div class="row sp"><span class="s">${kd(m.d)}${m.pin?' · 고정됨':''}</span><span><button class="t" data-a="memo-pin" data-id="${m.id}">${m.pin?'고정 풀기':'고정'}</button><button class="t" data-a="memo-edit" data-id="${m.id}">고치기</button><button class="t" data-a="memo-del" data-id="${m.id}">지우기</button></span></div></div>`};
+const memoSort=()=>[...P().memos].sort((a,b)=>b.pin-a.pin||b.d.localeCompare(a.d)||b.up-a.up);
 const openA=new Set();
 const BG={reg:'장애 등록',cash:'수당·연금',care:'돌봄·재활',fam:'상담·가족',med:'의료·건강',aid:'보조기기',fee:'요금 감면',car:'차·교통',tax:'세금',home:'집·돈',job:'일자리',sens:'시각·청각'};
+/* 맞춤 목록 조건: FA 나이가 따로 적히지 않은 항목의 나이, FR 등록해야 하는 항목, FI 기초수급·차상위만 되는 항목, FT 특수교육대상자만 되는 항목 */
+const FA={nursery:[0,6],kg:[3,6],ask:[0,20],pl:[0,20],review:[0,20],iep:[3,20],therapy:[3,20],bus:[3,20],helper:[3,20],tech:[3,20],behav:[3,20],rights:[3,20],visit:[0,20],hosp:[3,20],fam:[0,20],major:[17,120],obg:[15,120],job:[15,120],jobs:[18,120],day:[18,120],one:[18,64],urgent:[6,64],hsup:[19,120],guard:[19,120],money:[19,120]},FR=['jobs','live'],FI=['kid','allow','medi','dxf','aidg'],FT=['pl','iep','therapy','behav','link','visit','fam','voc','major'];
+const fAge=()=>{const m=months(P().birth);return F.age!==''?+F.age:m===null?null:Math.floor(m/12)};
+const fits=(a,age)=>{const g=a.a||FA[a.id];return !(age!==null&&g&&(age<g[0]||age>g[1])||F.r==='n'&&(a.r===1||FR.includes(a.id)||a.r===9&&age!==null&&age>=9)||F.i==='n'&&FI.includes(a.id)||F.t==='n'&&FT.includes(a.id))};
+const sel3=(id,k,l,no,yes)=>field(id,l,`<select id="${id}" data-c="flt" data-k="${k}"><option value="">전체</option><option value="n" ${F[k]==='n'?'selected':''}>${no}</option><option value="y" ${F[k]==='y'?'selected':''}>${yes}</option></select>`);
+const FG={check:'발달 확인',early:'어린이집·유치원',assess:'특수교육 선정·배치',school:'학교 교육서비스',career:'진로·직업'};
+function fit(){const age=fAge(),l=A.filter(a=>fits(a,age)),gl=(o,k)=>Object.keys(o).map(g=>[o[g],l.filter(a=>k(a)===g)]).filter(x=>x[1].length),box=x=>`<div class="bix">${x.map(([n,a])=>`<div class="card"><h3>${n}</h3><ul>${a.map(a=>`<li><a href="#${a.s}-apply" data-a="goto" data-id="${a.id}">${a.n}</a></li>`).join('')}</ul></div>`).join('')}</div>`,c=CT.find(c=>P().gu&&c[2].split(' ').includes(P().gu));
+const ed=gl(FG,a=>BG[a.g]?'':a.s),so=gl(BG,a=>a.g);
+return page('우리 아이 맞춤 목록','나이와 상황을 고르면 신청할 수 있는 것만 모아 보여 줍니다.',`<section class="card"><div class="form">${field('fa','만 나이',`<input id="fa" type="number" min="0" max="120" inputmode="numeric" data-c="flt" data-k="age" value="${age??''}">`)}${sel3('fr','r','장애 등록','아직 안 했어요','했어요')}${sel3('ft','t','특수교육대상자 선정','아직 안 됐어요','됐어요')}${sel3('fi','i','기초수급·차상위','아니에요','맞아요')}</div><div style="margin-top:12px">${guDong()}</div><p class="s" style="margin-top:8px">${l.length}개를 찾았습니다. 최종 대상 여부는 접수 기관이 정합니다.</p></section>
+${ed.length?`<section><h2>교육서비스</h2>${box(ed)}</section>`:''}${so.length?`<section><h2>사회서비스</h2>${box(so)}</section>`:''}
+${gi()<0?'':office()}${c?`<section class="card"><h2>우리 동네 특수교육지원센터</h2><p><b>${c[0]}</b> ${call(c[1])}</p></section>`:''}`)}
 let BK='';
 const benAll=()=>A.filter(a=>BG[a.g]);
+const ckd=a=>CHK[a.id]||BASE,oldA=a=>+ckd(a).slice(0,4)<new Date().getFullYear();
 function apply(a){const v=P().apply[a.id]||{doc:[]},on=v.st&&v.st!=='해당 없음';
 return `<details class="ap" data-ap="${a.id}" ${openA.has(a.id)?'open':''}><summary><div class="row sp"><h3>${a.n}</h3><span class="tag${on?' on':''}">${v.st||'열어 보기'}</span></div><div class="amt">${a.amt}</div><div class="s">${a.who}</div></summary>
-<div class="apb"><div>${a.m?`<h3>자세한 내용</h3><ul class="apm">${a.m.map(x=>`<li>${phT(x)}</li>`).join('')}</ul>`:''}<h3>신청 방법</h3><p>${phT(a.how)}</p><p style="margin:8px 0"><b>문의</b> ${/우리 동네 특수/.test(a.tel)&&gi()>=0?CT.filter(c=>c[2].split(' ').includes(P().gu)).map(c=>c[0]+' '+phT(c[1])).join(''):phT(a.tel,1)}</p><div class="row"><a class="b p" href="${esc(L[a.l][1])}" target="_blank" rel="noopener">${L[a.l][0]} 열기</a><button class="b" data-a="scrap-app" data-id="${a.id}">스크랩</button></div>
+<div class="apb"><div>${a.m?`<h3>자세한 내용</h3><ul class="apm">${a.m.map(x=>`<li>${phT(x)}</li>`).join('')}</ul>`:''}<h3>신청 방법</h3><p>${phT(a.how)}</p><p style="margin:8px 0"><b>문의</b> ${/우리 동네 특수/.test(a.tel)&&gi()>=0?CT.filter(c=>c[2].split(' ').includes(P().gu)).map(c=>c[0]+' '+phT(c[1])).join(''):phT(a.tel,1)}</p><div class="row"><a class="b p" href="${esc(L[a.l][1])}" target="_blank" rel="noopener">${L[a.l][0]} 열기</a><button class="b" data-a="scrap-app" data-id="${a.id}">스크랩</button><button class="b" data-a="share" data-id="${a.id}">공유</button></div><div class="chk s"><span>${ckd(a)}</span><button class="t" data-a="wrong" data-id="${a.id}">틀린 정보 알리기</button></div>
 <h3 style="margin-top:18px">준비물</h3><div class="ck">${a.docs.map((d,i)=>`<label><input type="checkbox" id="dc-${a.id}-${i}" data-c="doc" data-id="${a.id}" data-i="${i}" ${v.doc.includes(i)?'checked':''}><span>${d}</span></label>`).join('')}</div></div>
 <div><h3 style="margin-bottom:8px">내 신청 기록</h3><div class="form">${field('st-'+a.id,'진행 상태',`<select id="st-${a.id}" data-c="ap" data-id="${a.id}" data-k="st"><option value="">선택</option>${ST.map(s=>`<option ${v.st===s?'selected':''}>${s}</option>`).join('')}</select>`,1)}
-${field('ad-'+a.id,'신청한 날',`<input id="ad-${a.id}" type="date" data-c="ap" data-id="${a.id}" data-k="d" value="${v.d||''}">`)}${field('an-'+a.id,'다음 확인일',`<input id="an-${a.id}" type="date" data-c="ap" data-id="${a.id}" data-k="n" value="${v.n||''}">`)}
+${field('ad-'+a.id,'신청한 날',`<input id="ad-${a.id}" type="date" data-c="ap" data-id="${a.id}" data-k="d" value="${v.d||''}">`)}${field('an-'+a.id,'다음 확인일',`<input id="an-${a.id}" type="date" data-c="ap" data-id="${a.id}" data-k="n" value="${v.n||''}">`)}${v.n?`<button class="b w" data-a="cal" data-d="${v.n}" data-n="${esc(a.n)} 확인">달력에 넣기</button>`:''}
 ${field('am-'+a.id,'메모',`<textarea id="am-${a.id}" data-c="ap" data-id="${a.id}" data-k="m" placeholder="접수번호, 담당자, 들은 내용">${esc(v.m)}</textarea>`,1)}</div><p class="s">입력하면 바로 저장되고, 실제 신청은 위 기관에서 합니다.</p></div></div></details>`}
 let stAll=false; /* 첫 화면 '단계별 진행'을 모두 펼쳤는지 */
 const nextList=()=>{const o=[];for(const a of A){const v=P().apply[a.id];if(v?.n&&!['완료','해당 없음'].includes(v.st))o.push([v.n,a.n+' 확인','#'+a.s+'-apply'])}
@@ -1712,7 +1732,7 @@ ${f.length?`<section><h2>함께 보는 질문과 답</h2>${f.map(p=>`<details cl
 let AF='new';
 function admin(){if(!B.on||B.err||!B.adm)return askP();
 const K={q:'받은 글',p:'글',c:'댓글',r:'신고'},l=B.all.filter(o=>AF==='all'||(AF==='q'?o.k==='q'&&!o.ans:o.st==='new')).sort((a,b)=>b.at-a.at);
-return page('관리자',`확인할 글 ${B.all.filter(o=>o.st==='new').length}개, 답할 글 ${B.all.filter(o=>o.k==='q'&&!o.ans).length}개`,`<section><div class="chips">${[['new','확인할 글'],['q','답할 글'],['all','전체']].map(([k,n])=>`<button data-a="af" data-k="${k}" aria-pressed="${AF===k}">${n}</button>`).join('')}<button data-a="bload">새로고침</button><button data-a="admout">나가기</button></div>${l.length?'<ul class="list">'+l.map(o=>{const t=o.pid&&B.all.find(x=>x.id===o.pid);return `<li><div class="row"><span class="tag${o.k==='r'?' on':''}">${K[o.k]}</span><span class="tag">${o.k==='q'?(o.pub?'공개 동의':'비공개'):stt[o.st]}</span><span class="s">${esc([o.cat,o.gu,o.nick].filter(Boolean).join(' · '))} · ${bwhen(o.at)}</span></div>${t?`<p class="s">원글: ${esc(t.t||t.x.slice(0,60))}</p>`:''}<h3>${esc(o.t)}</h3><p class="pre">${tx(o.x)}</p>${o.k==='q'?`<form data-f="ans" data-id="${esc(o.id)}">${field('a-'+esc(o.id),'답변',`<textarea id="a-${esc(o.id)}" data-dr>${D('a-'+o.id)||esc(o.ans)}</textarea>`)}<div class="row" style="margin-top:8px"><button class="b p">답변 저장</button><button type="button" class="t" data-a="mdel" data-id="${esc(o.id)}">지우기</button></div></form>`:`<div class="row">${o.k==='r'?`<button class="b" data-a="mset" data-id="${esc(o.id)}" data-v="ok">확인함</button>${t?`<button class="b" data-a="mset" data-id="${esc(t.id)}" data-v="no">원글 숨기기</button>`:''}`:`${o.st!=='ok'?`<button class="b p" data-a="mset" data-id="${esc(o.id)}" data-v="ok">공개하기</button>`:''}${o.st!=='no'?`<button class="b" data-a="mset" data-id="${esc(o.id)}" data-v="no">숨기기</button>`:''}`}<button class="t" data-a="mdel" data-id="${esc(o.id)}">지우기</button></div>`}</li>`}).join('')+'</ul>':'<p>처리할 것이 없습니다.</p>'}</section>`)}
+return page('관리자',`확인할 글 ${B.all.filter(o=>o.st==='new').length}개, 답할 글 ${B.all.filter(o=>o.k==='q'&&!o.ans).length}개`,`<section><div class="chips">${[['new','확인할 글'],['q','답할 글'],['all','전체']].map(([k,n])=>`<button data-a="af" data-k="${k}" aria-pressed="${AF===k}">${n}</button>`).join('')}<button data-a="bload">새로고침</button><button data-a="admout">나가기</button></div>${l.length?'<ul class="list">'+l.map(o=>{const t=o.pid&&B.all.find(x=>x.id===o.pid);return `<li><div class="row"><span class="tag${o.k==='r'?' on':''}">${K[o.k]}</span><span class="tag">${o.k==='q'?(o.pub?'공개 동의':'비공개'):stt[o.st]}</span><span class="s">${esc([o.cat,o.gu,o.nick].filter(Boolean).join(' · '))} · ${bwhen(o.at)}</span></div>${t?`<p class="s">원글: ${esc(t.t||t.x.slice(0,60))}</p>`:''}<h3>${esc(o.t)}</h3><p class="pre">${tx(o.x)}</p>${o.k==='q'?`<form data-f="ans" data-id="${esc(o.id)}">${field('a-'+esc(o.id),'답변',`<textarea id="a-${esc(o.id)}" data-dr>${D('a-'+o.id)||esc(o.ans)}</textarea>`)}<div class="row" style="margin-top:8px"><button class="b p">답변 저장</button><button type="button" class="t" data-a="mdel" data-id="${esc(o.id)}">지우기</button></div></form>`:`<div class="row">${o.k==='r'?`<button class="b" data-a="mset" data-id="${esc(o.id)}" data-v="ok">확인함</button>${t?`<button class="b" data-a="mset" data-id="${esc(t.id)}" data-v="no">원글 숨기기</button>`:''}`:`${o.st!=='ok'?`<button class="b p" data-a="mset" data-id="${esc(o.id)}" data-v="ok">공개하기</button>`:''}${o.st!=='no'?`<button class="b" data-a="mset" data-id="${esc(o.id)}" data-v="no">숨기기</button>`:''}`}<button class="t" data-a="mdel" data-id="${esc(o.id)}">지우기</button></div>`}</li>`}).join('')+'</ul>':'<p>처리할 것이 없습니다.</p>'}</section>${chkList()}`)}
 const BE={many:'지금 글이 많이 올라오고 있습니다. 10분 뒤에 다시 보내 주세요',id:'주민등록번호로 보이는 숫자를 지워 주세요',auth:'비밀번호가 맞지 않거나 시도 횟수를 넘었습니다',busy:'잠시 뒤 다시 눌러 주세요'};
 const bDo=async(f,m)=>{try{const b=await backend();await f(b);if(m)toast(m);await loadB();return true}catch(e){toast(BE[e]||'저장하지 못했습니다. 잠시 뒤 다시 해 주세요');return false}};
 const risky=t=>/\d{6}\s*-?\s*[1-8]\d{6}/.test(t)?'주민등록번호로 보이는 숫자를 지워 주세요':/01[016789][\s.-]?\d{3,4}[\s.-]?\d{4}/.test(t)?'휴대전화 번호는 올릴 수 없습니다. 지우고 다시 올려 주세요':'';
@@ -1780,7 +1800,7 @@ kead:()=>`<h4>한국장애인고용공단</h4>${call('1588-1519')}`,
 gu:()=>{const o=GEO.o.find(o=>o[0]==='o'&&o[2]===gi());return o?`<h4>${o[1]} 장애인복지 담당</h4>${call(o[4])}`:no}};
 const GD={
 check:[
-{w:'집, 어린이집에서 평소 모습 그대로',p:['휴대전화 카메라','이 사이트의 기록하기'],h:['조회하기에서 나이에 맞는 발달 이정표를 확인하세요.','걱정되는 모습을 1~2주 동안 날짜와 함께 적으세요. “말이 늦다”보다 “물 달라고 할 때 손을 끌고 간다”처럼 본 그대로 적으면 의사가 이해하기 쉽습니다.','이름을 불렀을 때, 놀 때, 떼쓸 때를 1분 안팎의 영상으로 찍어 두세요.','어린이집 선생님에게 다른 아이들과 있을 때 모습도 물어보세요.'],t:'하던 말이나 행동이 사라졌거나, 경련이 있거나, 안 들리는 것 같으면 기록을 모으지 말고 바로 병원에 가세요.',g:['check-find','발달 이정표 보기'],k:['check-log','관찰 기록 쓰기']},
+{w:'집, 어린이집에서 평소 모습 그대로',p:['휴대전화 카메라','화면 아래 메모하기'],h:['조회하기에서 나이에 맞는 발달 이정표를 확인하세요.','걱정되는 모습을 1~2주 동안 날짜와 함께 적으세요. “말이 늦다”보다 “물 달라고 할 때 손을 끌고 간다”처럼 본 그대로 적으면 의사가 이해하기 쉽습니다.','이름을 불렀을 때, 놀 때, 떼쓸 때를 1분 안팎의 영상으로 찍어 두세요.','어린이집 선생님에게 다른 아이들과 있을 때 모습도 물어보세요.'],t:'하던 말이나 행동이 사라졌거나, 경련이 있거나, 안 들리는 것 같으면 기록을 모으지 말고 바로 병원에 가세요.',g:['check-find','발달 이정표 보기']},
 {w:'이 사이트의 조회하기 또는 국민건강보험공단',p:['아이 생년월일'],h:['왼쪽 위 별명 칸에 아이 생년월일을 넣으면 지금 받을 수 있는 차수와 기간이 나옵니다.','기간이 얼마 남지 않았다면 오늘 예약 전화를 하세요. 기간이 지나면 그 차수는 받을 수 없습니다.'],q:'“아이 생년월일이 ○○인데 지금 몇 차 검진을 받을 수 있나요?”',c:['국민건강보험공단','1577-1000'],g:['check-find','검진 차수 조회하기']},
 {w:'집에서 가까운 영유아 건강검진 기관(소아청소년과)',p:['건강보험증 또는 보호자 신분증','미리 쓴 문진표와 발달선별검사지','집에서 쓴 관찰 기록과 영상'],h:['공단 누리집의 검진기관 찾기나 공단 전화로 우리 동네 검진기관을 확인하세요.','병원에 전화해 “영유아 검진”으로 예약하세요. 일반 진료와 예약 시간이 다른 곳이 많습니다.','문진표와 발달선별검사지는 공단 누리집이나 앱에서 미리 쓰세요. 아이가 할 수 있을 것 같은 일이 아니라 실제로 하는 일에 표시하세요.','검진 날 걱정되는 점을 의사에게 먼저 말하고 영상을 보여 주세요.'],q:'“영유아 건강검진 ○차 예약하려고요. 발달 상담도 자세히 받고 싶습니다.”',c:['국민건강보험공단','1577-1000'],a:['kdst']},
 {w:'검진받은 병원 또는 국민건강보험공단 앱',h:['결과통보서에서 ‘발달평가’ 칸을 찾으세요. 병원에서 종이로 받을 수 있습니다.','<b>양호</b>: 다음 검진까지 지금처럼 살펴보세요.','<b>추적검사 요망</b>: 언제 다시 검사할지 의사에게 날짜를 받아 두세요.','<b>심화평가 권고</b>: 정밀검사 비용을 지원받을 수 있습니다. 아래 “정밀검사 병원 예약하기”로 바로 넘어가세요.'],t:'결과가 양호여도 걱정이 계속되면 정밀검사를 받을 수 있습니다. 비용 지원은 ‘심화평가 권고’가 있어야 합니다.'},
@@ -1801,26 +1821,26 @@ benefit:[
 early:[
 {w:'이 사이트의 내 주변 서비스',p:['사는 구·군과 동','아이 나이','등하원할 사람과 시간'],h:['장애어린이집과 유치원 특수학급을 지도에서 가까운 순서로 확인하세요.','만 3세 미만은 어린이집과 특수학교 영아학급, 만 3세부터는 유치원 특수학급과 특수학교 유치부도 함께 보세요.','마음에 드는 곳 세 곳을 스크랩하세요.'],n:['d','k'],g:['near','우리 동네 지도 보기']},
 {w:'스크랩한 기관 두 곳 이상',p:['아이에 대한 짧은 소개','아래 질문을 적은 메모'],h:['먼저 전화로 방문 시간을 잡으세요. 아이들이 활동하는 오전이 좋습니다.','가능하면 한 번은 어른만, 한 번은 아이와 함께 가세요.','교실에서 이것을 보세요: 선생님 한 명이 돌보는 아이 수, 아이들 표정, 쉴 수 있는 조용한 자리, 화장실과 문 잠금.','원장과 특수교사에게 하루 일과, 통합 활동, 어려운 행동을 대하는 방법, 치료 다녀오는 시간을 물어보세요.'],q:'“장애아 반(특수학급)에 자리가 있는지, 대기는 몇 명인지 알고 싶습니다. 방문 상담은 언제 할 수 있나요?”',n:['d','k']},
-{w:'이 사이트의 기록하기',h:['방문한 날 저녁에 바로 적으세요. 두 곳이 넘으면 금방 섞입니다.','질문 양식이 미리 들어 있습니다. 같은 순서로 적어야 비교하기 쉽습니다.','아이가 편안해했는지, 매일 다닐 수 있는 거리인지를 가장 무겁게 보세요.'],k:['early-log','방문 기록 쓰기']},
+{w:'화면 아래 메모하기',h:['방문한 날 저녁에 바로 적으세요. 두 곳이 넘으면 금방 섞입니다.','‘메모 양식 넣기’를 누르면 질문이 들어갑니다. 같은 순서로 적어야 비교하기 쉽습니다.','아이가 편안해했는지, 매일 다닐 수 있는 거리인지를 가장 무겁게 보세요.']},
 {w:'우리 구를 맡는 특수교육지원센터',p:['아이 나이와 지금 걱정되는 점','있으면 검사결과지'],h:['장애 등록이나 진단이 없어도 상담할 수 있습니다.','특수교육대상자로 선정되면 무엇을 받을 수 있는지, 지금 신청할 수 있는 때인지 물어보세요.','만 3세 미만이면 영아 교육과 순회교육도 물어보세요.'],q:'“○세 아이 보호자입니다. 유치원 특수학급이나 영아 특수교육을 알아보고 있는데 상담을 받고 싶습니다.”',a:['kg'],x:['ctr']},
 {w:'어린이집은 아이사랑과 주민센터, 유치원은 특수교육지원센터',p:['어린이집: 등록증, 진단·평가 결과 통지서, 의사 진단서 가운데 하나','유치원: 진단·평가 의뢰서와 배치 신청 서류'],h:['<b>어린이집</b>은 아이사랑에서 입소 대기를 신청하고, 주민센터에 장애아 보육료를 따로 신청하세요.','<b>유치원 특수학급과 특수학교 유치부</b>는 처음학교로가 아니라 특수교육지원센터의 배치 절차로 들어갑니다. 해마다 여름에 나오는 공지를 확인하세요.','자리가 없으면 대기 순서와 연락받을 시기를 적어 두고, 다른 곳도 함께 신청하세요.'],a:['nursery','daycare','kg'],x:['ctr','dong']}],
 assess:[
 {w:'영아부터 중학생은 우리 구를 맡는 특수교육지원센터, 고등학생은 부산특수교육지원센터',p:['아이 생년월일, 다니는 곳','받은 검사가 있으면 이름과 날짜'],h:['학교나 유치원에 다니면 담임교사에게 먼저 말해도 됩니다. 학교가 서류를 대신 보냅니다.','어린이집에 다니거나 집에 있는 아이는 보호자가 센터에 직접 전화하세요.','지금 신청할 수 있는지, 정해진 접수 기간이 있는지 꼭 물어보세요.'],q:'“○살 아이의 특수교육대상자 진단·평가를 의뢰하고 싶습니다. 언제 접수하고, 어떤 서류를 준비하면 되나요?”',x:['ctr']},
 {w:'다니는 학교·유치원 또는 특수교육지원센터',p:['보호자 신분증','주민등록등본(2개월 안에 뗀 것)'],h:['진단·평가 의뢰서, 배치 신청서, 기초조사서(보호자용), 개인정보 동의서를 받아 쓰세요.','기초조사서에는 잘하는 것과 도움이 필요한 상황을 함께 적으세요. 칸이 모자라면 따로 붙여도 됩니다.','배치 희망 학교는 가 본 뒤에 적으세요.','낸 서류는 사진으로 남기세요.'],a:['ask'],x:['ctr']},
 {w:'다녔던 병원과 치료센터',p:['의사 진단서·소견서(있으면, 6개월 안에 뗀 것)','장애인 등록 서류(있으면)','적응행동검사 결과','치료센터 평가서나 관찰 기록'],h:['가지고 있는 것부터 모으세요. 병원 진단서가 없어도 의뢰할 수 있습니다.','오래된 검사라도 변화를 보여 주니 버리지 말고 함께 내세요.','평가를 위해 비싼 검사를 새로 받기 전에 센터에 꼭 필요한지 먼저 물어보세요. 센터 평가는 무료입니다.'],x:['ctr']},
-{w:'집',h:['아이가 편하게 놀 때, 말할 때, 어려워할 때를 짧은 영상으로 찍어 두세요.','A4 한 장에 정리하세요: 잘하는 것, 어려운 것, 의사 표현 방법, 좋아하는 물건, 싫어하는 소리나 상황, 진정하는 방법.','평가 때 아이가 평소와 다르게 행동하면 이 자료가 평소 모습을 알려 줍니다.'],k:['assess-log','평소 모습 쓰기']},
+{w:'집',h:['아이가 편하게 놀 때, 말할 때, 어려워할 때를 짧은 영상으로 찍어 두세요.','A4 한 장에 정리하세요: 잘하는 것, 어려운 것, 의사 표현 방법, 좋아하는 물건, 싫어하는 소리나 상황, 진정하는 방법.','평가 때 아이가 평소와 다르게 행동하면 이 자료가 평소 모습을 알려 줍니다.']},
 {w:'평가 장소(학교, 센터, 필요하면 집)',p:['아이가 좋아하는 물건','간식과 물','안경, 보청기, 의사소통판','정리해 둔 자료'],h:['아이가 졸리거나 배고프지 않은 시간으로 부탁하세요.','며칠 전부터 “선생님과 놀이하러 간다”고 알려 주세요.','아이가 아프거나 힘들어하면 날짜를 바꿔 달라고 하세요.','끝나면 결과를 언제, 어떻게 받는지 물어보세요. 의뢰가 접수된 날부터 30일 안에 평가하고, 그 뒤 2주 안에 결과를 서면으로 알려 줍니다.'],q:'“평가 시간을 오전으로 잡을 수 있을까요? 보호자가 같이 있어도 되나요?”',x:['ctr']},
 {w:'집',h:['통지서 원본은 보관하고 사진도 찍어 두세요. 장애아 보육료를 신청하거나 학교를 옮길 때 다시 씁니다.','선정된 영역, 배치된 학교, 날짜를 확인하세요.','동의하기 어려우면 통지서를 받은 날을 적어 두고 심사 청구를 상담하세요.'],a:['review'],x:['ctr']},
 {w:'집에서 다닐 수 있는 학교의 특수학급과 특수학교',p:['학교에 물어볼 질문','통학 시간을 재 볼 시계'],h:['배치 신청은 보통 8월에 시작하니 봄이나 7월 전에 둘러보세요.','교무실에 전화해 특수학급 선생님과 방문 시간을 잡으세요.','볼 것: 특수학급 학생 수, 통합학급에서 지내는 시간, 지원인력, 화장실과 승강기, 급식실 소음.','특수학교는 통학버스 노선과 타는 시간, 전공과가 있는지도 확인하세요.','실제 등교 시간에 길을 한번 가 보세요.'],q:'“내년에 입학할 특수교육대상 아이 보호자입니다. 특수학급을 둘러보고 상담할 수 있을까요?”',n:['e','m','h','s']},
-{w:'집에서 가족이 함께',h:['아이에게 꼭 필요한 것 세 가지를 먼저 정하세요. 예: 가까운 거리, 또래와 지내는 시간, 의료 지원.','둘러본 학교를 그 세 가지로 비교하세요.','“이 학교를 원합니다”보다 “혼자 화장실을 못 가서 지원인력이 있는 학교가 필요합니다”처럼 이유를 적으세요.','아이가 의견을 말할 수 있으면 아이 생각도 적으세요.'],k:['place-log','비교 기록 쓰기']},
+{w:'집에서 가족이 함께',h:['아이에게 꼭 필요한 것 세 가지를 먼저 정하세요. 예: 가까운 거리, 또래와 지내는 시간, 의료 지원.','둘러본 학교를 그 세 가지로 비교하세요.','“이 학교를 원합니다”보다 “혼자 화장실을 못 가서 지원인력이 있는 학교가 필요합니다”처럼 이유를 적으세요.','아이가 의견을 말할 수 있으면 아이 생각도 적으세요.']},
 {w:'다니는 학교·유치원 또는 특수교육지원센터',p:['배치 신청서(희망 학교 4곳)','개인정보 동의서','개별화교육지원팀 회의록(학교가 준비)','주민등록등본(2개월 안에 뗀 것)'],h:['졸업반이면 1학기 말에 담임교사에게 올해 일정을 물어보세요. 2026학년도 서부 지역은 8월 중순부터 9월 초까지 접수했습니다.','학년 중간에 옮기고 싶을 때도 학교나 센터에 먼저 상담하세요.','접수 마감 일주일 전까지 서류를 모두 확인하세요.'],q:'“내년 ○학년 배치 신청 기간이 언제인가요? 학교에서 준비하는 서류와 제가 준비할 서류를 나눠 알려 주세요.”',a:['pl'],x:['ctr']},
 {w:'통지서 또는 신청한 학교·센터',h:['유·초·중은 10월 하순, 고등학교는 11월 초에 결과가 나왔습니다(2026학년도 서부 기준).','배치된 학교에 전화해 예비소집 날짜와 입학 전 상담을 잡으세요.','지원인력은 학교가 11월에 신청하니, 결과가 나오면 바로 필요한 도움을 말하세요.','원하지 않은 결과라면 특수교육운영위원회에 심사를 청구할 수 있습니다. 위원회는 30일 안에 답합니다.'],a:['review','helper'],x:['ctr']}],
 school:[
-{w:'집에서 쓰고 담임교사와 특수교사에게',h:['A4 한 장이면 충분합니다. 새 학기 시작 전이나 첫 주에 주세요.','이 순서로 쓰세요: 좋아하는 것, 싫어하는 것, 의사 표현 방법, 힘들 때 신호, 진정하는 방법, 먹는 약과 알레르기, 비상 연락처.','“산만해요” 대신 “10분쯤 앉아 있고, 귀를 막으면 시끄럽다는 뜻이에요”처럼 쓰세요.','통합학급 선생님에게도 같은 자료를 주세요.'],k:['school-log','소개 자료 쓰기']},
+{w:'집에서 쓰고 담임교사와 특수교사에게',h:['A4 한 장이면 충분합니다. 새 학기 시작 전이나 첫 주에 주세요.','이 순서로 쓰세요: 좋아하는 것, 싫어하는 것, 의사 표현 방법, 힘들 때 신호, 진정하는 방법, 먹는 약과 알레르기, 비상 연락처.','“산만해요” 대신 “10분쯤 앉아 있고, 귀를 막으면 시끄럽다는 뜻이에요”처럼 쓰세요.','통합학급 선생님에게도 같은 자료를 주세요.']},
 {w:'다니는 학교',p:['이번 학기에 이루고 싶은 것 한두 가지','최근 검사와 치료 결과','필요한 지원(치료, 통학, 지원인력, 보조기기) 목록'],h:['3월과 9월 초에 담임교사에게 회의 날짜를 물어보세요. 팀은 새 학년이 시작되고 2주 안에 꾸립니다.','일하느라 못 가면 시간을 바꾸거나 전화로 참여할 수 있는지 물어보세요.','가정에서 되는 것과 안 되는 것을 말하고, 학교 목표를 집에서 어떻게 이어 갈지 정하세요.','결정된 지원은 누가, 언제부터 하는지 확인해 적으세요.'],q:'“이번 학기 개별화교육지원팀 회의가 언제인가요? 보호자 의견서를 미리 드리고 싶습니다.”',a:['iep']},
 {w:'다니는 학교',h:['학기가 시작되고 30일 안에 계획이 만들어집니다. 그 무렵 담임교사에게 한 부를 달라고 하세요.','목표가 구체적인지 보세요. “의사소통 향상”보다 “원하는 간식을 그림카드로 요청하기”가 좋습니다.','회의에서 말한 지원이 빠졌으면 바로 고쳐 달라고 하세요.','파일로 모아 두면 학교를 옮기거나 성인 서비스를 신청할 때 씁니다.']},
 {w:'담임교사와 보건교사',p:['약 이름, 먹는 시간과 양을 적은 처방전 사본','경련·알레르기 대처법을 적은 의사 소견(있으면)','비상 연락처 두 명'],h:['학교에서 약을 먹어야 하면 학교 서식(투약 의뢰서)이 있는지 물어보세요.','경련이 있는 아이는 얼마나 지속되면 119를 부를지 의사와 정해 글로 전하세요.','현장체험학습 전에는 한 번 더 확인하세요.','약이 바뀌면 그날 알리세요.']},
-{w:'담임교사',p:['학기 초에 받은 개별화교육계획'],h:['학기 말에 목표마다 얼마나 이뤘는지 적은 평가 결과를 받으세요.','이룬 것, 아직인 것, 바꿀 것을 나눠 이야기하세요.','방학 동안 집에서 이어 할 한 가지를 정하세요.','다음 학기 회의에서 말할 것을 메모해 두세요.'],k:['school-log','평가 결과 적기']}],
+{w:'담임교사',p:['학기 초에 받은 개별화교육계획'],h:['학기 말에 목표마다 얼마나 이뤘는지 적은 평가 결과를 받으세요.','이룬 것, 아직인 것, 바꿀 것을 나눠 이야기하세요.','방학 동안 집에서 이어 할 한 가지를 정하세요.','다음 학기 회의에서 말할 것을 메모해 두세요.']}],
 service:[
 {w:'학교 개별화교육지원팀 회의',p:['필요한 서비스 목록과 이유','집이나 치료센터에서 본 구체적인 예'],h:['학교를 통해 받는 서비스는 대부분 이 회의에서 정합니다. 회의 전에 목록을 담임교사에게 주세요.','“치료가 필요해요”보다 “친구에게 말을 걸지 못해 언어치료가 필요해요”처럼 이유를 말하세요.','지원인력은 11월에 신청하니 가을 회의에서 꼭 말하세요.','안 된다고 하면 이유와 다른 방법을 물어보고 회의록에 남겨 달라고 하세요.'],a:['iep','helper'],x:['ctr']},
 {w:'다니는 학교에 신청하고, 원하는 치료기관으로',p:['치료기관 이용계획서'],h:['먼저 내 주변 서비스에서 치료지원 기관을 고르고 전화로 자리를 확인하세요.','학교에 이용계획서를 내면 담당교사가 등록합니다.','새 카드는 특수교육지원센터에서 받습니다.','기관을 바꾸려면 매월 25일부터 말일 사이에 학교에 말하세요.','발달재활 바우처와 같은 영역은 함께 받을 수 없으니 언어와 작업처럼 나누세요.'],q:'(치료기관에) “마중물카드로 이용하고 싶습니다. 가능한 요일과 시간, 한 달에 몇 번 받을 수 있는지 알려 주세요.”',a:['therapy'],n:'t',x:['ctr']},
@@ -1830,9 +1850,9 @@ service:[
 {w:'담임교사나 특수교사',p:['행동 기록(언제, 어디서, 무슨 일 뒤에)','집에서 써 본 방법'],h:['일주일쯤 행동 앞뒤 상황을 짧게 적어 두세요.','담임교사에게 행동중재 지원을 신청해 달라고 하세요. 신청은 학교가 합니다.','다치거나 수업이 멈출 만큼 급하면 ‘특별지원’으로 신청해 달라고 하세요. 2일 안에 전화상담, 5일 안에 학교 방문이 원칙입니다.','순회교사가 정한 방법을 집에서도 똑같이 할 수 있게 설명해 달라고 하세요.'],q:'“아이 행동 때문에 학교생활이 힘들어 보입니다. 특수교육지원센터의 행동중재 지원을 신청해 주실 수 있나요?”',a:['behav','fam'],x:['ctr']},
 {w:'다니는 학교나 특수교육지원센터, 급하면 112·117',p:['있었던 일을 적은 메모','사진·문자·진료 기록(있으면)'],h:['지금 위험하거나 성폭력·심한 폭력이면 먼저 112 또는 117에 신고하세요.','아이가 한 말은 고치지 말고 그대로 적으세요. 같은 질문을 여러 번 하지 마세요.','학교에 알리고, 인권지원단의 특별지원을 요청하세요.','그 뒤 어떻게 살펴 줄지, 누가 언제 연락할지 확인하세요.'],q:'“장애학생 인권침해가 걱정되는 일이 있어 인권지원단 상담을 받고 싶습니다.”',a:['rights'],x:['ctr']}],
 career:[
-{w:'집과 학교',h:['아이가 스스로 오래 하는 일, 집안일 가운데 잘하는 일을 적으세요.','힘들어하는 환경도 적으세요. 예: 소음, 냄새, 오래 서 있기.','버스 타기, 돈 내기, 시간 지키기, 혼자 화장실 가기처럼 일하는 데 필요한 생활 기술을 하나씩 연습하세요.','담임교사에게 학교에서 본 강점도 물어보세요.'],k:['career-log','강점 기록 쓰기']},
+{w:'집과 학교',h:['아이가 스스로 오래 하는 일, 집안일 가운데 잘하는 일을 적으세요.','힘들어하는 환경도 적으세요. 예: 소음, 냄새, 오래 서 있기.','버스 타기, 돈 내기, 시간 지키기, 혼자 화장실 가기처럼 일하는 데 필요한 생활 기술을 하나씩 연습하세요.','담임교사에게 학교에서 본 강점도 물어보세요.']},
 {w:'다니는 학교 또는 한국장애인고용공단',p:['장애인등록증','신분증','최근 검사결과지(있으면)'],h:['고등학생이면 담임교사에게 학교를 통해 직업평가를 받을 수 있는지 물어보세요.','직접 받으려면 공단에 전화해 구직 상담과 직업평가를 신청하세요.','결과를 들을 때 “맞는 일”과 함께 “필요한 도움”을 물어보세요.','결과지는 전공과나 취업 지원 때 다시 쓰니 보관하세요.'],q:'“고등학생 자녀의 직업평가를 받고 싶습니다. 신청 방법과 가장 빠른 날을 알려 주세요.”',a:['job'],x:['kead']},
-{w:'다니는 학교, 복지관·직업기관, 부산발달장애인훈련센터',p:['편한 옷과 신발','건강·약 정보'],h:['담임교사에게 올해 현장실습 일정과 장소를 물어보세요.','장애인복지관마다 바리스타, 제과·제빵, 조리 같은 실습이 다릅니다. 아래에서 우리 동네 기관을 확인하세요.','부산발달장애인훈련센터(부산진구 범일로 181)의 직업 체험은 학교에서 단체로 신청할 수 있는지 물어보세요.','실습이 끝나면 아이 느낌과 담당자 의견을 적어 두세요.'],n:'w',x:['kead'],k:['career-log','실습 기록 쓰기']},
+{w:'다니는 학교, 복지관·직업기관, 부산발달장애인훈련센터',p:['편한 옷과 신발','건강·약 정보'],h:['담임교사에게 올해 현장실습 일정과 장소를 물어보세요.','장애인복지관마다 바리스타, 제과·제빵, 조리 같은 실습이 다릅니다. 아래에서 우리 동네 기관을 확인하세요.','부산발달장애인훈련센터(부산진구 범일로 181)의 직업 체험은 학교에서 단체로 신청할 수 있는지 물어보세요.','실습이 끝나면 아이 느낌과 담당자 의견을 적어 두세요.'],n:'w',x:['kead']},
 {w:'전공과가 있는 특수학교와 직업재활기관',p:['아이와 함께 갈 날짜','질문 메모'],h:['고2 때 미리 두 곳 이상 가 보세요.','전공과는 수업 과목, 졸업 뒤 취업한 비율, 통학 방법, 뽑는 인원을 물어보세요.','훈련기관은 하루 시간표, 급여나 훈련수당, 대기 인원을 물어보세요.','아이가 하루 체험할 수 있는지 물어보세요.'],q:'“내년에 졸업하는 학생의 보호자입니다. 전공과를 견학하고 모집 일정도 알고 싶습니다.”',a:['major'],n:'s',g:['career-find','전공과 있는 학교 보기']},
 {w:'지원할 학교 누리집과 담임교사',p:['입학원서','졸업(예정)증명서','학교생활기록부','학교가 따로 요구하는 서류'],h:['전공과 모집은 학교마다 따로 하고, 대개 가을에 요강이 나옵니다. 9월부터 매주 누리집을 확인하세요.','원서 날짜, 면접이나 실기 날짜가 겹치지 않는지 달력에 적으세요.','대학에 가려면 어디가에서 장애인 특별전형을 찾고, 대학 장애학생지원센터에 전화하세요.'],a:['major']},
 {w:'주소지 동 행정복지센터',p:['신분증','장애인등록증','통장 사본'],h:['만 18세 생일 전에 장애인연금, 주간활동서비스, 활동지원 시간을 상담하세요.','졸업하면 학교에서 받던 치료·방과후 서비스가 끝납니다. 3월에 공백이 생기지 않게 겨울방학 전에 신청하세요.','발달장애인지원센터에 개인별지원계획을 신청하면 필요한 서비스를 묶어서 짜 줍니다.'],q:'“내년 2월에 졸업하는 발달장애 학생입니다. 졸업 뒤 바로 쓸 수 있는 주간활동서비스와 활동지원을 상담하고 싶습니다.”',a:['pension','day','plan'],x:['dong','dev']}],
@@ -1845,7 +1865,7 @@ adult:[
 {w:'부산발달장애인지원센터',p:['본인과 보호자 신분증','장애인등록증','통장과 재산 목록','걱정되는 상황 메모'],h:['만 19세가 되면 부모라도 은행 일이나 계약을 대신하기 어려워집니다. 미리 상담하세요.','후견이 꼭 필요한지, 재산관리지원서비스로 충분한지 먼저 물어보세요.','보호자가 없을 때 아이를 알 수 있게 하루 일과, 건강, 좋아하는 것, 연락할 사람을 정리해 두세요.','이 사이트의 기록 백업 파일도 믿을 만한 가족에게 맡겨 두세요.'],q:'“성인 발달장애 자녀의 후견과 재산 관리를 상담하고 싶습니다.”',a:['guard','money'],x:['dev']}]};
 const ul=(l,t)=>`<${t}>${l.map(x=>`<li>${phT(x,1)}</li>`).join('')}</${t}>`;
 function gBody(s,i){const g=GD[s.id][i],n=[].concat(g.n||[]);return `<div class="gb"><p><b>어디로 가나요?</b> ${g.w}</p>${g.p?`<h4>준비할 것</h4>${ul(g.p,'ul')}`:''}<h4>이렇게 하세요</h4>${ul(g.h,'ol')}${g.q?`<h4>전화로 이렇게 말하세요</h4><p class="say">${g.q}</p>`:''}${g.t?`<p class="say tip"><b>알아두세요</b> ${phT(g.t)}</p>`:''}${g.c?`<h4>${g.c[0]}</h4>${call(g.c[1])}`:''}${(g.x||[]).map(k=>X[k]()).join('')}
-<div class="row" style="margin-top:14px">${(g.a||[]).map(id=>{const a=A.find(a=>a.id===id);return `<a class="b" href="#${a.s}-apply" data-a="goto" data-id="${id}">${a.n} 신청 방법</a>`}).join('')}${n.map(k=>`<button class="b" data-a="gnear" data-k="${k}">${NC[k][0]} 찾기</button>`).join('')}${g.g?`<a class="b" href="#${g.g[0]}">${g.g[1]}</a>`:''}${g.k?`<a class="b" href="#${g.k[0]}">${g.k[1]}</a>`:''}<button class="b" data-a="memo-new">메모하기</button></div></div>`}
+<div class="row" style="margin-top:14px">${(g.a||[]).map(id=>{const a=A.find(a=>a.id===id);return `<a class="b" href="#${a.s}-apply" data-a="goto" data-id="${id}">${a.n} 신청 방법</a>`}).join('')}${n.map(k=>`<button class="b" data-a="gnear" data-k="${k}">${NC[k][0]} 찾기</button>`).join('')}${g.g?`<a class="b" href="#${g.g[0]}">${g.g[1]}</a>`:''}</div></div>`}
 const todoL=s=>s.ck.map((c,i)=>{const k=s.id+'-'+i,on=(P().ck[s.id]||[]).includes(i);return `<li class="td" id="td-${k}"><label><input type="checkbox" id="k-${k}" data-c="ck" data-id="${s.id}" data-i="${i}" ${on?'checked':''} aria-label="${esc(c)} 마침"></label><details data-td="${k}" ${OT.has(k)?'open':''}><summary class="${on?'done':''}"><b>${c}</b><span class="s">방법 보기</span></summary>${OT.has(k)?gBody(s,i):''}</details></li>`}).join('');
 /* 화면 */
 GD.social=[...GD.register,...GD.benefit];GD.school=[...GD.school,...GD.service];delete GD.register;delete GD.benefit;delete GD.service;
@@ -1863,32 +1883,31 @@ const nmI=n=>{const c=n.charCodeAt(n.length-1)-44032;return n+(c>=0&&c<11172&&c%
 function steps(cur,todo,going){const g=pct(cur),p=P(),m=months(p.birth),y=m===null?null:Math.floor(m/12),ac=k=>(k==='social'?benAll():A.filter(a=>a.s===k)).filter(a=>(k!=='social'||y===null||!a.a||(y>=a.a[0]&&y<=a.a[1]))).length,n=ac(cur.id),t=todo[0],f=going[0],c=N.c,al=N.all;let k=0;if(gi()>=0){N.c='';N.all=false;k=nearList().length;N.c=c;N.all=al}
 return `<div class="go"><a href="#${cur.id}" ${t?`data-a="gtd" data-k="${cur.id}-${t[1]}"`:''}><b>지금 ${esc(nmI(p.nick))}의 발걸음<i aria-label="할 일 ${g.t}개 중 ${g.n}개 마침">${g.n}/${g.t}</i></b><span>${t?'다음: '+t[0]:cur.n+' 모두 마침'}</span></a>
 <a href="#near"><b>우리 동네 서비스</b><span>${k?`${p.gu} 제공기관 ${k}곳`:'사는 곳 고르기'}</span></a>
-${f?`<a href="#${f.s}-apply" data-a="goto" data-id="${f.id}"><b>진행 중인 신청</b><span>${f.n}${going.length>1?` 외 ${going.length-1}건`:''} · ${p.apply[f.id].st}</span></a>`:`<a href="#${n?cur.id:'social'}-apply"><b>지금 신청할 것</b><span>${n?cur.n+' '+n:'사회서비스 '+ac('social')}가지</span></a>`}</div>`}
+${f?`<a href="#${f.s}-apply" data-a="goto" data-id="${f.id}"><b>진행 중인 신청</b><span>${f.n}${going.length>1?` 외 ${going.length-1}건`:''} · ${p.apply[f.id].st}</span></a>`:`<a href="#${n?cur.id:'social'}-apply"><b>지금 신청할 것</b><span>${n?cur.n+' '+n:'사회서비스 '+ac('social')}가지</span></a>`}
+<a href="#fit"><b>우리 아이 맞춤 목록</b><span>${y===null?'나이와 상황으로 고르기':`신청할 수 있는 것 ${A.filter(a=>fits(a,y)).length}가지`}</span></a></div>`}
 function home(){const p=P(),cur=S.find(s=>s.id===p.stage),tot=S.reduce((a,s)=>a+s.ck.length,0),dn=S.reduce((a,s)=>a+pct(s).n,0),nx=nextList(),m=months(p.birth);
 const going=A.filter(a=>['준비 중','신청함','심사 중'].includes(p.apply[a.id]?.st)),todo=cur.ck.map((c,i)=>[c,i]).filter(([,i])=>!(p.ck[cur.id]||[]).includes(i)).slice(0,3);
-return `<div class="hero"><div class="in"><h1>${esc(p.nick)}의 길, 함께 합니다</h1><p>부산에 사는 아이와 가족을 위한 안내입니다.<br>발달이 걱정되는 첫날부터 성인기의 삶까지, 단계를 눌러 알아보고 신청하고 기록하세요.</p>${steps(cur,todo,going)}</div>${map()}</div>
+return `<div class="hero"><div class="in"><h1>${esc(p.nick)}의 길, 함께 합니다</h1><p>부산에 사는 아이와 가족을 위한 안내입니다.<br>발달이 걱정되는 첫날부터 성인기의 삶까지, 단계를 눌러 알아보고 신청하고 기록하세요.</p><form class="sfind" data-f="find" role="search"><input id="hq" type="search" placeholder="예: 언어치료, 통학비, 두리발" aria-label="사이트 전체 검색"><button class="b p">찾기</button></form>${steps(cur,todo,going)}</div>${map()}</div>${backNote()}
 <div class="in"><section class="now"><div><div class="row sp"><h2>지금 할 일</h2><a class="s" href="#${cur.id}">${cur.n} 열기</a></div>
 ${todo.length?`<div class="ck">${todo.map(([c,i])=>`<div class="row" style="flex-wrap:nowrap"><label><input type="checkbox" id="h-${i}" data-c="ck" data-id="${cur.id}" data-i="${i}" aria-label="${c} 마침"></label><a href="#${cur.id}" data-a="gtd" data-k="${cur.id}-${i}">${c}</a></div>`).join('')}</div>`:'<p>이 단계의 할 일을 모두 마쳤습니다.</p>'}
 ${field('stage','지금 있는 단계',`<select id="stage" data-c="stage">${S.map(s=>`<option value="${s.id}" ${s.id===p.stage?'selected':''}>${s.n}</option>`).join('')}</select>`)}</div>
-<div><h2>다가오는 날</h2>${nx.length?'<ul class="list" style="margin-top:8px">'+nx.slice(0,4).map(n=>`<li><a href="${n[2]}"><b>${n[1]}</b></a><div class="s">${kd(n[0])} · ${dday(n[0])}</div></li>`).join('')+'</ul>':`<p style="margin-top:8px">신청 항목에 ‘다음 확인일’을 적으면 여기에 모입니다.${m===null?' 생년월일을 넣으면 검진 시기도 알려 드립니다.':''}</p>`}${m===null?'<button class="b" data-a="prof" style="margin-top:10px">별명과 생년월일 넣기</button>':`<p class="s" style="margin-top:8px">현재 만 ${Math.floor(m/12)}세 ${m%12}개월</p>`}</div></section>
-<section><div class="row sp"><h2>단계별 진행</h2><span class="s">할 일 ${tot}개 중 ${dn}개 완료</span></div><div class="grid" id="stp">${S.map((s,i)=>{const at=S.indexOf(cur),g=pct(s),n=p.logs.filter(l=>l.s===s.id).length;return `<a class="card" href="#${s.id}" style="text-decoration:none"${i===at||i===at+1||stAll?'':' hidden'}><div class="row"><h3>${s.n}</h3>${i===at?'<span class="tag on">지금 단계</span>':i===at+1?'<span class="tag">다음 단계</span>':''}</div><p class="s" style="margin:4px 0 8px">${s.age} · 할 일 ${g.n}/${g.t} · 기록 ${n}건</p><div class="pg"><i style="width:${g.p}%"></i></div></a>`}).join('')}</div><button class="b" data-a="stmore" aria-expanded="${stAll}" aria-controls="stp" style="margin-top:10px">${stAll?'접기':S.length-(cur===S[S.length-1]?1:2)+'개 더 보기'}</button></section>
+<div><h2>다가오는 날</h2>${nx.length?'<ul class="list" style="margin-top:8px">'+nx.slice(0,4).map(n=>`<li><a href="${n[2]}"><b>${n[1]}</b></a><div class="row sp"><span class="s">${kd(n[0])} · ${dday(n[0])}</span><button class="t" data-a="cal" data-d="${n[0]}" data-n="${esc(n[1])}">달력에 넣기</button></div></li>`).join('')+'</ul>':`<p style="margin-top:8px">신청 항목에 ‘다음 확인일’을 적으면 여기에 모입니다.${m===null?' 생년월일을 넣으면 검진 시기도 알려 드립니다.':''}</p>`}${m===null?'<button class="b" data-a="prof" style="margin-top:10px">별명과 생년월일 넣기</button>':`<p class="s" style="margin-top:8px">현재 만 ${Math.floor(m/12)}세 ${m%12}개월</p>`}</div></section>
+<section><div class="row sp"><h2>단계별 진행</h2><span class="s">할 일 ${tot}개 중 ${dn}개 완료</span></div><div class="grid" id="stp">${S.map((s,i)=>{const at=S.indexOf(cur),g=pct(s),n=p.memos.filter(l=>l.s===s.id).length;return `<a class="card" href="#${s.id}" style="text-decoration:none"${i===at||i===at+1||stAll?'':' hidden'}><div class="row"><h3>${s.n}</h3>${i===at?'<span class="tag on">지금 단계</span>':i===at+1?'<span class="tag">다음 단계</span>':''}</div><p class="s" style="margin:4px 0 8px">${s.age} · 할 일 ${g.n}/${g.t} · 메모 ${n}건</p><div class="pg"><i style="width:${g.p}%"></i></div></a>`}).join('')}</div><button class="b" data-a="stmore" aria-expanded="${stAll}" aria-controls="stp" style="margin-top:10px">${stAll?'접기':S.length-(cur===S[S.length-1]?1:2)+'개 더 보기'}</button></section>
 ${going.length?`<section><h2>진행 중인 신청</h2><ul class="list">${going.map(a=>`<li><a href="#${a.s}-apply" data-a="goto" data-id="${a.id}"><b>${a.n}</b></a> <span class="tag on">${p.apply[a.id].st}</span></li>`).join('')}</ul></section>`:''}
 <section><div class="row sp"><h2>최근 메모</h2><a href="#memo" class="s">전체 보기</a></div>${p.memos.length?`<div class="memos">${memoSort().slice(0,3).map(memoC).join('')}</div>`:'<p class="s">전화로 들은 내용, 물어볼 것, 떠오른 생각을 메모해 두세요.</p>'}</section></div>`}
-const TAB={'':'할 일',find:'조회하기',apply:'신청하기',log:'기록하기'};
+const TAB={'':'할 일',find:'조회하기',apply:'신청하기'};
 let F={age:'',r:'',i:''};
 function stage(s,t){let h='';const g=pct(s);
-if(t==='')h=`<section class="card"><div class="row sp"><h2>할 일</h2><span class="s">${g.t}개 중 ${g.n}개 완료</span></div><div class="pg" style="margin:6px 0 12px"><i style="width:${g.p}%"></i></div><p>할 일을 누르면 어디로 가서 무엇을 하는지 나옵니다. 사는 곳을 고르면 우리 동네 연락처로 바뀝니다.</p><div style="margin-top:12px">${guDong()}</div><ul class="tds">${todoL(s)}</ul></section><section><h2>알아두기</h2><div class="infos">${s.info.map((x,i)=>`<div class="info"><div class="row sp"><h3>${x[0]}</h3><button class="t" data-a="scrap-info" data-id="${s.id}" data-i="${i}">스크랩</button></div>${x[1][0]==='<'?phT(x[1],1):'<p>'+phT(x[1],1)+'</p>'}</div>`).join('')}</div><p class="s" style="margin-top:10px">${BASE} 기준</p></section>`;
+if(t==='')h=`<section class="card"><div class="row sp"><h2>할 일</h2><span class="s">${g.t}개 중 ${g.n}개 완료</span></div><div class="pg" style="margin:6px 0 12px"><i style="width:${g.p}%"></i></div><p>할 일을 누르면 어디로 가서 무엇을 하는지 나옵니다. 사는 곳을 고르면 우리 동네 연락처로 바뀝니다.</p><div style="margin-top:12px">${guDong()}</div><ul class="tds">${todoL(s)}</ul></section><section><h2>알아두기</h2><div class="infos">${s.info.map((x,i)=>`<div class="info" id="in-${s.id}-${i}"><div class="row sp"><h3>${x[0]}</h3><button class="t" data-a="scrap-info" data-id="${s.id}" data-i="${i}">스크랩</button></div>${x[1][0]==='<'?phT(x[1],1):'<p>'+phT(x[1],1)+'</p>'}</div>`).join('')}</div><p class="s" style="margin-top:10px">${BASE} 기준</p></section>`;
 if(t==='find')h=tool(s)+dir(s)+`<section><h2>공식 사이트에서 조회하기</h2>${links(s.lk)}</section>`;
 if(t==='apply'){const all=s.id==='social'?benAll():A.filter(a=>a.s===s.id);let li=all,f='';
- if(s.id==='social'){const m=months(P().birth),age=F.age!==''?+F.age:m===null?null:Math.floor(m/12);
-  li=all.filter(a=>{if(openA.has(a.id))return true;if(age!==null&&a.a&&(age<a.a[0]||age>a.a[1]))return false;if(F.r==='n'&&(a.r===1||(a.r===9&&age!==null&&age>=9)))return false;if(F.i==='n'&&a.i&&a.id!=='reh')return false;return true});
+ if(s.id==='social'){const age=fAge();
+  li=all.filter(a=>openA.has(a.id)||fits(a,age));
   f=`<section class="card"><h2>조건으로 찾기</h2><div class="form">${field('fa','만 나이',`<input id="fa" type="number" min="0" max="120" inputmode="numeric" data-c="flt" data-k="age" value="${esc(F.age!==''?F.age:age??'')}">`)}${field('fr','장애 등록',`<select id="fr" data-c="flt" data-k="r"><option value="">전체</option><option value="n" ${F.r==='n'?'selected':''}>아직 안 했어요</option><option value="y" ${F.r==='y'?'selected':''}>했어요</option></select>`)}${field('fi','기초수급·차상위',`<select id="fi" data-c="flt" data-k="i"><option value="">전체</option><option value="n" ${F.i==='n'?'selected':''}>아니에요</option><option value="y" ${F.i==='y'?'selected':''}>맞아요</option></select>`)}</div><p class="s" style="margin-top:8px">${li.length}개를 찾았습니다. 최종 대상 여부는 접수 기관이 정합니다.</p></section>`}
  if(s.id==='social'&&li.length){const has=Object.keys(BG).filter(k=>li.some(a=>a.g===k));if(!has.includes(BK))BK='';
   h=f+`<section><h2>종류별로 보기</h2><p class="s">지원 이름을 누르면 대상, 금액, 신청 방법, 준비물이 나옵니다.</p><div class="chips"><button data-a="bgrp" data-k="" aria-pressed="${!BK}">전체 ${li.length}</button>${has.map(k=>`<button data-a="bgrp" data-k="${k}" aria-pressed="${BK===k}">${BG[k]} ${li.filter(a=>a.g===k).length}</button>`).join('')}</div></section>`+(BK?`<section data-cap="99"><h2>${BG[BK]}</h2>${li.filter(a=>a.g===BK).map(apply).join('')}</section>`:`<section class="bix">${has.map(k=>`<div class="card"><h3>${BG[k]}</h3><ul>${li.filter(a=>a.g===k).map(a=>`<li><a href="#social-apply" data-a="bopen" data-id="${a.id}">${a.n}</a></li>`).join('')}</ul></div>`).join('')}</section>`)}
  else h=f+'<section><h2>신청할 것</h2>'+li.map(apply).join('')+(li.length?'':'<p>조건에 맞는 항목이 없습니다. 조건을 바꿔 보세요.</p>')+'</section>'}
-if(t==='log')h=logForm(s.id,s)+`<section><h2>${s.n} 기록</h2>${logs(P().logs.filter(l=>l.s===s.id))}</section>`;
 return `<div class="head"><div class="in"><h1>${s.n}</h1><p>${s.age} · ${s.lead}</p></div></div><div class="tb"><div class="in"><nav class="tabs" aria-label="${s.n} 메뉴">${Object.entries(TAB).map(([k,v])=>`<a href="#${s.id}${k?'-'+k:''}" ${k===t?'aria-current="page"':''}>${v}</a>`).join('')}</nav></div></div><div class="in">${h}</div>`}
-const logForm=(id,s)=>`<section class="card"><h2>새 기록</h2><form class="form" data-f="log" data-id="${id}">${field('l-d-'+id,'날짜(비우면 오늘)',inp('l-d-'+id,'','date'))}${field('l-k-'+id,'종류',`<select id="l-k-${id}" data-dr>${s.tp.map(k=>`<option ${drafts[dk('l-k-'+id)]===k?'selected':''}>${k}</option>`).join('')}</select>`)}${field('l-t-'+id,'제목',inp('l-t-'+id,'예: 첫 상담을 다녀온 날'),1)}${field('l-x-'+id,'내용',ta('l-x-'+id),1)}<div class="row w"><button class="b p">저장</button><button type="button" class="b" data-a="tpl" data-id="${id}">기록 양식 넣기</button></div></form></section>`;
 const calc=(id,l,rows)=>{const v=drafts[dk(id)];return `<section class="card">${field(id,l,`<input id="${id}" type="date" data-dr data-c="re" value="${D(id)}">`)}${isD(v)?'<ul class="list" style="margin-top:12px">'+rows.map(([t,n])=>`<li class="row sp"><b>${t}</b><span>${kd(addD(v,n))} · ${dday(addD(v,n))}</span></li>`).join('')+'</ul>':'<p class="s" style="margin-top:8px">날짜를 넣으면 기한을 계산합니다.</p>'}</section>`};
 const guSel=guDong;
 const tl=n=>call(n);
@@ -1912,55 +1931,104 @@ if(s.id!=='check')return '';
 const p=P(),m=months(p.birth),ks=Object.keys(M).map(Number),k=mAge??(m===null?24:ks.filter(x=>x<=m).pop()??12),v=p.mile[k]||{},q=M[k],n=Object.keys(v).length,no=q.filter((_,i)=>v[i]==='n').length;
 return `<section class="now"><div><h2>아이 모습 살펴보기</h2><p class="s">집에서 살펴보는 관찰표입니다. 정식 발달검사(K-DST)나 진단이 아닙니다.</p>${field('mage','살펴볼 월령',`<select id="mage" data-c="mage">${ks.map(x=>`<option value="${x}" ${x===k?'selected':''}>${x}개월(만 ${x/12===1.5?'1세 반':x/12+'세'})</option>`).join('')}</select>`)}
 ${q.map((t,i)=>`<div class="q"><b>${t}</b><div class="seg" role="group" aria-label="${t}">${[['y','해요'],['n','아직'],['u','모르겠어요']].map(([c,l])=>`<button data-a="mile" data-k="${k}" data-i="${i}" data-v="${c}" aria-pressed="${v[i]===c}">${l}</button>`).join('')}</div></div>`).join('')}
-<div class="note"><b>${n<q.length?`${q.length}개 중 ${n}개를 골랐습니다.`:no?`‘아직’이 ${no}개 있습니다.`:'살펴본 항목에 ‘아직’이 없습니다.'}</b><p>${no?'소아청소년과나 보건소에 이 내용을 보여 주고 상담해 보세요. 한 가지만 해당해도 상담할 수 있습니다.':'걱정되는 점이 있으면 결과와 관계없이 상담하세요.'} 하던 말이나 행동이 사라졌다면 바로 진료를 받으세요.</p>${n?`<button class="b" data-a="mile-save" data-k="${k}" style="margin-top:10px">결과를 기록으로 저장</button>`:''}</div></div>
-<div><h2>영유아 검진 시기</h2>${m===null?'<p style="margin:8px 0">생년월일을 넣으면 날짜로 보여 드립니다.</p><button class="b" data-a="prof">생년월일 넣기</button>':''}<ul class="list mini" style="margin-top:10px">${EX.map((e,i)=>{const a=m===null?'':addM(p.birth,e[0]),b=m===null?'':addD(addM(p.birth,e[1]+1),-1),on=a&&a<=today()&&today()<=b;return `<li><div class="row sp"><b>${i+2}차 · ${e[0]}~${e[1]}개월</b>${on?'<span class="tag on">지금</span>':''}</div>${a?`<div class="s">${kd(a)}<br>~ ${kd(b)}</div>`:''}</li>`}).join('')}</ul><p class="s">1차는 생후 14~35일입니다. 날짜는 계산한 값이니 정확한 기간은 건강보험공단에서 확인하세요.</p></div></section>`}
+<div class="note"><b>${n<q.length?`${q.length}개 중 ${n}개를 골랐습니다.`:no?`‘아직’이 ${no}개 있습니다.`:'살펴본 항목에 ‘아직’이 없습니다.'}</b><p>${no?'소아청소년과나 보건소에 이 내용을 보여 주고 상담해 보세요. 한 가지만 해당해도 상담할 수 있습니다.':'걱정되는 점이 있으면 결과와 관계없이 상담하세요.'} 하던 말이나 행동이 사라졌다면 바로 진료를 받으세요.</p>${n?`<button class="b" data-a="mile-save" data-k="${k}" style="margin-top:10px">결과를 메모로 저장</button>`:''}</div></div>
+<div><h2>영유아 검진 시기</h2>${m===null?'<p style="margin:8px 0">생년월일을 넣으면 날짜로 보여 드립니다.</p><button class="b" data-a="prof">생년월일 넣기</button>':''}<ul class="list mini" style="margin-top:10px">${EX.map((e,i)=>{const a=m===null?'':addM(p.birth,e[0]),b=m===null?'':addD(addM(p.birth,e[1]+1),-1),on=a&&a<=today()&&today()<=b;return `<li><div class="row sp"><b>${i+2}차 · ${e[0]}~${e[1]}개월</b>${on?'<span class="tag on">지금</span>':''}</div>${a?`<div class="s">${kd(a)}<br>~ ${kd(b)}</div>`:''}</li>`}).join('')}</ul>${exCal().length?'<button class="b" data-a="calx" style="margin:10px 0">검진 시기 모두 달력에 넣기</button>':''}<p class="s">1차는 생후 14~35일입니다. 날짜는 계산한 값이니 정확한 기간은 건강보험공단에서 확인하세요.</p></div></section>`}
 let q='';
-function hits(){const w=q.trim().toLowerCase().split(/\s+/).filter(Boolean);if(!w.length)return '';const ok=t=>w.every(x=>t.toLowerCase().includes(x)),o=[];
-for(const l of P().logs)if(ok(l.t+' '+l.x))o.push([l.t,'내 기록 · '+kd(l.d),l.x.slice(0,90),'#'+l.s+'-log']);
-for(const m of P().memos)if(ok(m.x))o.push([m.x.slice(0,40),'메모지','', '#memo']);
-for(const x of P().scraps)if(ok(x.t+' '+x.n+' '+x.g))o.push([x.t,'스크랩',x.n.slice(0,90),'#scrap']);
-for(const a of A){const v=P().apply[a.id];if(v?.m&&ok(a.n+' '+v.m))o.push([a.n,'신청 메모',v.m.slice(0,90),'#'+a.s+'-apply',a.id])}
-return `<h2>${o.length}건</h2><ul class="list">${o.slice(0,40).map(r=>`<li><a href="${r[3]}" ${r[4]?`data-a="goto" data-id="${r[4]}"`:''}><b>${esc(r[0])}</b></a><div class="s">${esc(r[1])}</div><p>${esc(r[2])}</p></li>`).join('')||'<li>내 메모와 기록에 없는 말입니다.</li>'}</ul>`}
-const mine=(k,d,h)=>{const p=P();return `<div class="head"><div class="in"><h1>기록장·메모지·스크랩</h1><p>${d}</p></div></div><div class="tb"><div class="in"><nav class="tabs" aria-label="내 기록 메뉴">${[['record','기록장',p.logs.length],['memo','메모지',p.memos.length],['scrap','스크랩',p.scraps.length]].map(([i,n,c])=>`<a href="#${i}" ${i===k?'aria-current="page"':''}>${n} ${c||''}</a>`).join('')}</nav></div></div><div class="in">${h}</div>`};
+/* 사이트 전체 검색: 띄어쓰기는 무시하고, 자주 쓰는 다른 이름(SYN)도 함께 찾습니다 */
+const SYN={콜택시:['두리발'],활동보조:['활동지원'],iep:['개별화교육'],특수반:['특수학급'],도움반:['특수학급'],주차증:['주차표지'],장애인카드:['등록증'],복지카드:['등록증'],언어치료:['발달재활','치료지원'],놀이치료:['발달재활','치료지원'],미술치료:['발달재활','치료지원'],심리치료:['발달재활','치료지원'],감각통합:['발달재활','치료지원'],치료비:['발달재활','치료지원'],바우처:['발달재활','활동지원'],성년후견:['후견'],발달검사:['발달 정밀검사']};
+const nsp=t=>String(t).replace(/<[^>]*>/g,' ').toLowerCase().replace(/\s+/g,'');let SI=null;
+function sIdx(){if(SI&&SI.l===LANG)return SI;const tr=n=>LANG==='ko'?'':' '+(TD[n]||''),o={l:LANG,a:[],t:[],i:[],o:[],w:[]};
+for(const a of A)o.a.push([a.n+tr(a.n),[a.who,a.amt,a.how,a.docs,a.m||''].join(' '),`<a href="#${a.s}-apply" data-a="goto" data-id="${a.id}"><b>${a.n}</b></a><p>${a.amt}</p>`]);
+for(const s of S){s.ck.forEach((c,i)=>{const g=GD[s.id][i];o.t.push([c+tr(c),[g.w,g.p||'',g.h,g.q||'',g.t||''].join(' '),`<a href="#${s.id}" data-a="gtd" data-k="${s.id}-${i}"><b>${c}</b></a><div class="s">${s.n}</div>`])});s.info.forEach((x,i)=>o.i.push([x[0]+tr(x[0]),x[1],`<a href="#${s.id}" data-a="ginfo" data-k="${s.id}-${i}"><b>${x[0]}</b></a><div class="s">${s.n}</div>`]))}
+const org=(n,sub,ad,tel,url,x)=>o.o.push([n,[sub,ad,x||''].join(' '),`<b>${esc(n)}</b><div class="s">${esc(sub)}</div><div class="row">${/^\d[\d-]+$/.test(tel||'')?call(tel):''}${ext(url,'카카오맵')}</div>`]);
+for(const x of OG)o.o.push([x[0],[x[4],...x[5]].join(' '),`<a href="#org"><b>${x[0]}</b></a><div class="s">부산의 지원기관</div><div class="row">${call(x[1])}</div>`]);
+for(const x of GEO.o)org(x[1],NC[x[0]][0]+(GU[x[2]]?' · '+GU[x[2]]:''),x[3],x[4],kmap(x[1],x[6],x[7],x[3]),x[5]);
+for(const h of HP)org(h[0],[...h[2]].map(c=>DN[c]).join(', ')+' · '+GU[h[1]],h[4],h[3],'https://map.kakao.com/link/search/'+encodeURIComponent(h[0]),'병원 '+h.slice(5).join(' '));
+for(const k in L)o.w.push([L[k][0],L[k][2],`<a href="${esc(L[k][1])}" target="_blank" rel="noopener"><b>${L[k][0]}</b></a><div class="s">${L[k][2]}</div>`]);
+for(const k of['a','t','i','o','w'])o[k]=o[k].map(x=>[nsp(x[0]),nsp(x[0]+' '+x[1]),x[2]]);return SI=o}
+function hits(){const w=q.trim().toLowerCase().split(/\s+/).filter(Boolean);if(!w.length)return '<p class="s">서비스 이름, 기관 이름, 궁금한 말을 적어 보세요. 예: 언어치료, 통학비, 두리발</p>';
+const v=w.map(x=>[nsp(x),...(SYN[x]||[]).map(nsp)]),find=l=>l.map((x,i)=>{let c=0;for(const a of v){const k=a.some(y=>x[0].includes(y))?a.findIndex(y=>x[0].includes(y))?2:3:a.some(y=>x[1].includes(y))?1:0;if(!k)return null;c+=k}return[c,i,x[2]]}).filter(Boolean).sort((a,b)=>b[0]-a[0]||a[1]-b[1]).map(x=>x[2]);
+const ok=t=>{t=nsp(t);return v.every(a=>t.includes(a[0]))},me=[],X=sIdx();
+for(const m of memoSort())if(ok(m.t+' '+m.k+' '+m.x))me.push(`<a href="#memo"><b>${esc(m.t||m.x.slice(0,40))}</b></a><div class="s">내 메모 · ${kd(m.d)}</div>${m.t?`<p>${esc(m.x.slice(0,90))}</p>`:''}`);
+for(const x of P().scraps)if(ok(x.t+' '+x.n+' '+x.g))me.push(`<a href="#scrap"><b>${esc(x.t)}</b></a><div class="s">스크랩</div><p>${esc(x.n.slice(0,90))}</p>`);
+for(const a of A){const z=P().apply[a.id];if(z?.m&&ok(z.m))me.push(`<a href="#${a.s}-apply" data-a="goto" data-id="${a.id}"><b>${a.n}</b></a><div class="s">신청 메모</div><p>${esc(z.m.slice(0,90))}</p>`)}
+const g=[['신청하는 서비스',find(X.a)],['내 메모와 스크랩',me],['할 일',find(X.t)],['알아두기',find(X.i)],['기관·병원',find(X.o).map((x,i)=>[P().gu&&x.includes(P().gu)?0:1,i,x]).sort((a,b)=>a[0]-b[0]||a[1]-b[1]).map(x=>x[2])],['공식 사이트',find(X.w)]].filter(x=>x[1].length);
+return g.map(([n,l])=>`<section><h2>${n} ${l.length}</h2><ul class="list">${l.slice(0,60).map(x=>`<li>${x}</li>`).join('')}</ul></section>`).join('')||'<p>찾는 말이 없습니다. 더 짧은 말로 찾아 보세요.</p>'}
+/* 달력: 휴대전화 달력 파일(.ics)과 구글 달력 */
+const exCal=()=>{const b=P().birth,o=[];if(months(b)===null)return o;EX.forEach((e,i)=>{const a=addM(b,e[0]),z=addD(addM(b,e[1]+1),-1);if(a>today())o.push([a,(i+2)+'차 영유아 검진 시작']);if(z>=today())o.push([z,(i+2)+'차 영유아 검진 마감'])});return o};
+const ics=l=>{const d=x=>x.replace(/-/g,''),e=x=>x.replace(/[\\;,]/g,'\\$&').replace(/\n/g,'\\n'),z=new Date().toISOString().replace(/[-:]|\.\d+/g,'');return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//A2Z Busan//KO','CALSCALE:GREGORIAN',...l.flatMap(([a,n])=>['BEGIN:VEVENT','UID:'+uid()+'@a2z','DTSTAMP:'+z,'DTSTART;VALUE=DATE:'+d(a),'DTEND;VALUE=DATE:'+d(addD(a,1)),'SUMMARY:'+e(n),'DESCRIPTION:'+e('특수교육 A2Z 부산'),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+e(n),'TRIGGER:-PT15H','END:VALARM','END:VEVENT']),'END:VCALENDAR',''].join('\r\n')};
+const saveIcs=async l=>{try{await saveF('특수교육A2Z_일정.ics',ics(l),'text/calendar');toast('달력 파일을 만들었습니다. 파일을 열면 달력에 들어갑니다')}catch(e){toast('파일을 만들지 못했습니다. 구글 달력을 써 보세요')}};
+/* 상담용 한 장 인쇄 */
+let PR={m:null,mi:true,ap:true};
+const prMile=()=>{const p=P(),m=months(p.birth),k=Object.keys(p.mile).map(Number).filter(k=>Object.keys(p.mile[k]).length).sort((a,b)=>a-b);return k.length?(k.includes(mAge)?mAge:k.filter(x=>m===null||x<=m).pop()??k[0]):null};
+const prM=()=>{const l=memoSort();if(!PR.m||PR.p!==db.cur){PR.p=db.cur;PR.m=new Set(l.slice(0,3).map(m=>m.id))}return l};
+function sheet(){const p=P(),m=months(p.birth),l=prM().filter(x=>PR.m.has(x.id)),k=PR.mi?prMile():null,ap=PR.ap?A.filter(a=>p.apply[a.id]?.st&&p.apply[a.id].st!=='해당 없음'):[],qx=(drafts[dk('pr-q')]||'').trim(),T={y:'○ 해요',n:'△ 아직',u:'? 모르겠어요'};
+return `<h1>상담 자료</h1><div>${esc(p.nick)}${m===null?'':` · 만 ${Math.floor(m/12)}세 ${m%12}개월`} · ${kd(today())} 작성</div>${qx?`<h2>오늘 물어볼 것</h2><div class="sx">${esc(qx)}</div>`:''}${k!==null?`<h2>${k}개월 관찰표</h2><div class="o2">${M[k].map((t,i)=>`<div>${T[p.mile[k][i]]||'－'} · ${t}</div>`).join('')}</div><div>집에서 살펴본 내용이며 정식 검사 결과가 아닙니다.</div>`:''}${l.length?`<h2>메모</h2>${l.map(x=>`<div class="sm"><b>${kd(x.d)}${x.k?' · '+esc(x.k):''}${x.t?' · '+esc(x.t):''}</b><div class="sx">${esc(x.x)}</div></div>`).join('')}`:''}${ap.length?`<h2>신청 현황</h2><table><tr><th>서비스</th><th>상태</th><th>신청한 날</th><th>다음 확인일</th></tr>${ap.map(a=>{const v=p.apply[a.id];return `<tr><td>${a.n}</td><td>${v.st}</td><td>${kd(v.d)}</td><td>${kd(v.n)}</td></tr>`}).join('')}</table>`:''}`}
+/* A4 한 장에 맞게 글자를 11pt에서 9.5pt까지 줄여 봅니다 */
+function prFit(){const b=$('sheet');if(!b)return;b.innerHTML=sheet();const c=document.createElement('div');c.className='sheet';c.style.cssText='position:absolute;left:-9999px;top:0;width:186mm;border:0;padding:0;visibility:hidden';c.innerHTML=b.innerHTML;document.body.append(c);const H=268*96/25.4;let z=11;for(;;z-=.5){c.style.fontSize=z+'pt';if(c.offsetHeight<=H||z<=9.5)break}const n=Math.ceil(c.offsetHeight/H);c.remove();document.documentElement.style.setProperty('--pfs',z+'pt');$('prn').textContent=n<2?'A4 한 장에 들어갑니다.':`내용이 많아 ${n}장이 됩니다. 메모를 줄이면 한 장에 들어갑니다.`}
+function printP(){const l=prM(),k=prMile(),n=A.filter(a=>P().apply[a.id]?.st&&P().apply[a.id].st!=='해당 없음').length,ck=(id,k,on,t)=>`<label class="ckl"><input type="checkbox" id="${id}" data-c="pr" data-k="${k}" ${on?'checked':''}>${t}</label>`;setTimeout(prFit);
+return page('상담용 한 장 인쇄','병원, 학교, 주민센터에 가져갈 내용을 한 장에 모읍니다.',`<section class="card noprt">${field('pr-q','오늘 물어볼 것',ta('pr-q','예: 언어치료는 일주일에 몇 번이 좋은가요?'))}<div class="row" style="margin-top:10px;gap:4px 20px">${k===null?'':ck('pr-mi','mi',PR.mi,k+'개월 관찰표')}${n?ck('pr-ap','ap',PR.ap,'신청 현황 '+n+'건'):''}</div>${l.length?`<details style="margin-top:8px"${l.length<7?' open':''}><summary>넣을 메모 고르기</summary><div class="row prl" style="gap:4px 20px">${l.map(m=>ck('pr-'+m.id,m.id,PR.m.has(m.id),esc((m.t||m.x).slice(0,24)))).join('')}</div></details>`:''}<div class="row" style="margin-top:12px"><button class="b p" data-a="print">인쇄하기</button><span class="s" id="prn"></span></div></section><section><div class="sheet" id="sheet"></div></section>`)}
+/* 백업 알림: 적은 것이 있고 한 달 넘게 백업하지 않았으면 첫 화면에 보입니다 */
+function backNote(){const t=db.ps.flatMap(p=>[...p.memos,...p.scraps]).map(x=>x.up).filter(Boolean),D30=2592e6,n=Date.now();if(!t.length||+(lget('a2z-snz')||0)>n)return '';const from=db.back||Math.min(...t);if(n-from<D30||Math.max(...t)<=db.back)return '';
+return `<div class="in"><div class="note row sp"><div><b>${db.back?'백업한 지 한 달이 넘었습니다.':'아직 백업한 적이 없습니다.'}</b><p class="s">메모는 이 기기에만 있어 기기를 잃어버리면 사라집니다.</p></div><div class="row"><a class="b p" href="#backup">백업하기</a><button class="t" data-a="snz">일주일 뒤에</button></div></div></div>`}
+/* 큰 글자 */
+let BIG=false;const setBig=v=>{BIG=v;document.documentElement.classList.toggle('big',v);document.querySelectorAll('.bz').forEach(b=>b.setAttribute('aria-pressed',v))};
+/* 관리자: 항목별 확인 날짜 */
+const chkList=()=>{const g={};for(const a of A)(g[ckd(a)]??=[]).push(a);const n=A.filter(oldA).length;return `<section><h2>정보 확인 현황</h2><p class="s">${n?`올해 아직 확인하지 않은 항목이 ${n}개입니다.`:'모든 항목을 올해 확인했습니다.'}</p>${Object.keys(g).sort((a,b)=>{const k=x=>{const m=x.match(/\d+/g).map(Number);return m[0]*100+(m[1]||0)};return k(a)-k(b)}).map(k=>`<details class="ap"><summary><b>${k}</b> <span class="s">${g[k].length}개</span></summary><div style="padding:14px 16px;display:flex;flex-wrap:wrap;gap:4px 16px">${g[k].map(a=>`<a href="#${a.s}-apply" data-a="goto" data-id="${a.id}">${a.n}</a>`).join('')}</div></details>`).join('')}</section>`};
+const mine=(k,d,h)=>{const p=P();return `<div class="head"><div class="in"><h1>메모·신청 현황·스크랩</h1><p>${d}</p></div></div><div class="tb"><div class="in"><nav class="tabs" aria-label="내 메모 메뉴">${[['memo','메모',p.memos.length],['record','신청 현황',A.filter(a=>p.apply[a.id]?.st).length],['scrap','스크랩',p.scraps.length]].map(([i,n,c])=>`<a href="#${i}" ${i===k?'aria-current="page"':''}>${n} ${c||''}</a>`).join('')}</nav></div></div><div class="in">${h}</div>`};
 const page=(t,d,h)=>`<div class="head"><div class="in"><h1>${t}</h1><p>${d}</p></div></div><div class="in">${h}</div>`;
 let fs='',fg='';
-const V={near,org:orgs,talk,ask:admin,admin,search:()=>page('내 메모 검색','내가 쓴 메모지, 기록, 스크랩에서 찾습니다.',`<section>${field('q','찾을 말',`<input id="q" type="search" data-q value="${esc(q)}" placeholder="예: 언어치료, 상담, 병원">`)}</section><section id="hits">${hits()}</section>`),
-record:()=>{const p=P(),l=p.logs.filter(x=>!fs||x.s===fs),ap=A.filter(a=>p.apply[a.id]?.st);return mine('record','모든 단계의 기록과 신청 현황을 시간 순서로 모았습니다.',`<section><h2>신청 현황</h2>${ap.length?`<ul class="list">${ap.map(a=>{const v=p.apply[a.id];return `<li><div class="row sp"><a href="#${a.s}-apply" data-a="goto" data-id="${a.id}"><b>${a.n}</b></a><span class="tag on">${v.st}</span></div><div class="s">${[v.d&&'신청 '+kd(v.d),v.n&&'다음 확인 '+kd(v.n)].filter(Boolean).join(' · ')}</div><p class="pre">${esc(v.m)}</p></li>`}).join('')}</ul>`:'<p class="s">신청하기에서 진행 상태를 고르면 여기에 모입니다.</p>'}</section><section><div class="row sp" style="margin-bottom:8px"><h2>기록 ${l.length}건</h2><label class="f" for="fs">단계<select id="fs" data-c="fs"><option value="">전체</option>${S.map(s=>`<option value="${s.id}" ${fs===s.id?'selected':''}>${s.n}</option>`).join('')}</select></label></div>${logs(l)}</section>`)},
-memo:()=>mine('memo','생각날 때 바로 적고, 중요한 것은 고정하세요.',`<section><button class="b p" data-a="memo-new">새 메모</button></section><section>${P().memos.length?`<div class="memos">${memoSort().map(memoC).join('')}</div>`:'<p class="s">첫 메모를 남겨 보세요.</p>'}</section>`),
+const V={near,org:orgs,talk,ask:admin,admin,fit,print:printP,search:()=>page('사이트 전체 검색','서비스, 할 일, 기관, 내 메모를 한 번에 찾습니다.',`<section>${field('q','찾을 말',`<input id="q" type="search" data-q value="${esc(q)}" placeholder="예: 언어치료, 통학비, 두리발">`)}</section><div id="hits">${hits()}</div>`),
+record:()=>{const p=P(),ap=A.filter(a=>p.apply[a.id]?.st);return mine('record','신청하기에서 고른 진행 상태를 한곳에 모았습니다.',`<section>${ap.length?`<ul class="list">${ap.map(a=>{const v=p.apply[a.id];return `<li><div class="row sp"><a href="#${a.s}-apply" data-a="goto" data-id="${a.id}"><b>${a.n}</b></a><span class="tag on">${v.st}</span></div><div class="s">${[v.d&&'신청 '+kd(v.d),v.n&&'다음 확인 '+kd(v.n)].filter(Boolean).join(' · ')}</div><p class="pre">${esc(v.m)}</p></li>`}).join('')}</ul>`:'<p class="s">신청하기에서 진행 상태를 고르면 여기에 모입니다.</p>'}</section>`)},
+memo:()=>{const l=memoSort().filter(m=>!fs||(fs==='-'?!m.s:m.s===fs));return mine('memo','화면 아래 ‘메모하기’로 적은 것이 모두 모입니다.',`<section><div class="row sp" style="margin-bottom:12px"><h2>메모 ${l.length}건</h2><label class="f" for="fs">단계<select id="fs" data-c="fs"><option value="">전체</option>${S.map(s=>`<option value="${s.id}" ${fs===s.id?'selected':''}>${s.n}</option>`).join('')}<option value="-" ${fs==='-'?'selected':''}>단계 없음</option></select></label></div>${l.length?`<div class="memos">${l.map(memoC).join('')}</div>`:`<p class="s">${fs?'이 단계의 메모가 없습니다.':'첫 메모를 남겨 보세요.'}</p>`}</section>`)},
 scrap:()=>{const p=P(),g=[...new Set(p.scraps.map(s=>s.g).filter(Boolean))],l=[...p.scraps].filter(s=>!fg||s.g===fg).sort((a,b)=>b.up-a.up);return mine('scrap','인터넷에서 찾은 유용한 글과 이 사이트의 안내를 모아 둡니다.',`<section class="card"><h2>찾은 결과 담기</h2><form class="form" data-f="scrap">${field('s-t','제목',inp('s-t'),1)}${field('s-u','주소(링크)',inp('s-u','https://'))}${field('s-g','분류',inp('s-g','예: 치료, 학교'))}${field('s-n','메모',ta('s-n','왜 유용했는지, 기억할 내용'),1)}<div class="w"><button class="b p">담기</button></div></form></section><section><div class="row sp"><h2>${l.length}개</h2>${g.length?`<label class="f" for="fg">분류<select id="fg" data-c="fg"><option value="">전체</option>${g.map(x=>`<option ${fg===x?'selected':''}>${esc(x)}</option>`).join('')}</select></label>`:''}</div>${l.length?'<ul class="list">'+l.map(s=>`<li><div class="row sp">${s.u?`<a href="${esc(s.u)}" target="_blank" rel="noopener"><b>${esc(s.t)}</b></a>`:`<b>${esc(s.t)}</b>`}<button class="t" data-a="scrap-del" data-id="${s.id}">지우기</button></div>${s.g?`<span class="tag">${esc(s.g)}</span>`:''}<p class="pre">${phT(esc(s.n))}</p></li>`).join('')+'</ul>':'<p class="s">아직 담은 것이 없습니다. 안내 글 옆의 ‘스크랩’을 눌러도 담깁니다.</p>'}</section>`)},
-backup:()=>page('새기기 이사','기록을 파일 하나로 내보내 다른 기기에서 그대로 이어 씁니다.',`<section class="grid"><div class="card"><h2>1. 이 기기에서 내보내기</h2><p style="margin:8px 0">체크, 신청, 기록, 메모, 스크랩이 모두 담깁니다.</p><div class="row"><button class="b p" data-a="export" data-id="one">${esc(P().nick)} 기록만</button><button class="b" data-a="export" data-id="all">모든 기록장</button></div><p class="s" style="margin-top:10px">${db.back?'마지막 백업 '+kd(iso(new Date(db.back))):'아직 백업한 적이 없습니다.'}</p><button class="t" data-a="copy" style="padding-left:0">파일 저장이 안 되면 글자로 복사</button></div>
+backup:()=>page('새기기 이사','기록을 파일 하나로 내보내 다른 기기에서 그대로 이어 씁니다.',`<section class="grid"><div class="card"><h2>1. 이 기기에서 내보내기</h2><p style="margin:8px 0">체크, 신청, 메모, 스크랩이 모두 담깁니다.</p><div class="row"><button class="b p" data-a="export" data-id="one">${esc(P().nick)} 기록만</button><button class="b" data-a="export" data-id="all">모든 기록장</button></div><p class="s" style="margin-top:10px">${db.back?'마지막 백업 '+kd(iso(new Date(db.back))):'아직 백업한 적이 없습니다.'}</p><button class="t" data-a="copy" style="padding-left:0">파일 저장이 안 되면 글자로 복사</button></div>
 <div class="card"><h2>2. 새 기기에서 가져오기</h2><p style="margin:8px 0">받은 파일을 고르세요. 이미 있는 기록은 지우지 않고 합칩니다.</p>${field('file','백업 파일',`<input id="file" type="file" accept=".json,application/json" data-c="file">`)}<details style="margin-top:10px"><summary>복사한 글자로 가져오기</summary><textarea id="paste" aria-label="복사한 백업 글자"></textarea><button class="b" data-a="paste">가져오기</button></details></div></section>
 <div class="note"><b>백업 파일에는 아이의 민감한 정보가 들어 있습니다.</b><p>비밀번호로 잠기지 않으니 공용 컴퓨터나 단체 대화방에 올리지 마세요. 기록은 이 기기의 브라우저에만 있어, 방문 기록을 지우면 함께 사라질 수 있습니다. 한 달에 한 번은 백업하세요.</p></div>
-<section><h2>기록장</h2><ul class="list">${db.ps.map(p=>`<li class="row sp"><div><b>${esc(p.nick)}</b> ${p.id===db.cur?'<span class="tag on">사용 중</span>':''}<div class="s">기록 ${p.logs.length} · 메모 ${p.memos.length} · 스크랩 ${p.scraps.length}</div></div><div>${p.id===db.cur?'<button class="t" data-a="prof">별명 고치기</button>':`<button class="t" data-a="use" data-id="${p.id}">열기</button>`}<button class="t" data-a="p-del" data-id="${p.id}">지우기</button></div></li>`).join('')}</ul><button class="b" data-a="p-new">기록장 추가</button></section>`)};
-const TL={record:'기록장·메모지·스크랩',search:'내 메모 검색',backup:'새기기 이사'};
-function render(){const h=location.hash.slice(1)||'home',[id,t='']=h.replace(/^(place|service|register|benefit)(?=-|$)/,k=>OLDS[k][0]).split('-'),s=S.find(x=>x.id===id),p=P(),cur=s?s.id:V[id]?id:'home';
-const a=(k,n,x='')=>`<a href="#${k}" ${k===cur||k==='record'&&/^(memo|scrap)$/.test(cur)?'aria-current="page"':''}><span>${n}</span>${x!==''?`<small>${x}</small>`:''}</a>`;
-$('sidein').innerHTML=`<a class="logo" href="#home">특수교육 <b>A<i>2</i>Z</b> 부산</a><button id="who" data-a="prof"><small>지금 쓰는 기록장</small><strong>${esc(p.nick)}</strong></button><nav aria-label="전체 메뉴">${a('home','처음 화면')}${a('near','내 주변 서비스')}${a('org','부산의 지원기관')}<p>생애주기</p>${S.map(x=>a(x.id,x.n,pct(x).p+'%')).join('')}<p>함께</p>${a('talk','정보교류')}<p>내 도구</p>${a('record',TL.record,p.logs.length+p.memos.length+p.scraps.length||'')}<form id="find" data-f="find" role="search"><input id="sq" type="search" value="${esc(q)}" placeholder="내 메모 검색" aria-label="내 메모 검색"><button>찾기</button></form>${a('backup',TL.backup)}</nav>`;
+<section><h2>기록장</h2><ul class="list">${db.ps.map(p=>`<li class="row sp"><div><b>${esc(p.nick)}</b> ${p.id===db.cur?'<span class="tag on">사용 중</span>':''}<div class="s">메모 ${p.memos.length} · 스크랩 ${p.scraps.length}</div></div><div>${p.id===db.cur?'<button class="t" data-a="prof">별명 고치기</button>':`<button class="t" data-a="use" data-id="${p.id}">열기</button>`}<button class="t" data-a="p-del" data-id="${p.id}">지우기</button></div></li>`).join('')}</ul><button class="b" data-a="p-new">기록장 추가</button></section>`)};
+const TL={memo:'메모·신청 현황·스크랩',fit:'우리 아이 맞춤 목록',print:'상담용 한 장 인쇄',search:'사이트 전체 검색',backup:'새기기 이사'};
+function render(){const see=/^#see-(\w+)$/.exec(location.hash),sa=see&&A.find(a=>a.id===see[1]);if(sa){openA.add(sa.id);BK=sa.g||'';history.replaceState(null,'','#'+sa.s+'-apply');setTimeout(()=>document.querySelector(`[data-ap="${sa.id}"]`)?.scrollIntoView({block:'start'}),120)}
+if(/-log$/.test(location.hash))history.replaceState(null,'','#memo');const h=location.hash.slice(1)||'home',[id,t='']=h.replace(/^(place|service|register|benefit)(?=-|$)/,k=>OLDS[k][0]).split('-'),s=S.find(x=>x.id===id),p=P(),cur=s?s.id:V[id]?id:'home';
+const a=(k,n,x='')=>`<a href="#${k}" ${k===cur||k==='memo'&&/^(record|scrap)$/.test(cur)?'aria-current="page"':''}><span>${n}</span>${x!==''?`<small>${x}</small>`:''}</a>`;
+$('sidein').innerHTML=`<a class="logo" href="#home">특수교육 <b>A<i>2</i>Z</b> 부산</a><button id="who" data-a="prof"><small>지금 쓰는 기록장</small><strong>${esc(p.nick)}</strong></button><nav aria-label="전체 메뉴"><form id="find" data-f="find" role="search"><input id="sq" type="search" value="${esc(q)}" placeholder="사이트 전체 검색" aria-label="사이트 전체 검색"><button>찾기</button></form>${a('home','처음 화면')}${a('fit',TL.fit)}${a('near','내 주변 서비스')}${a('org','부산의 지원기관')}<p>생애주기</p>${S.map(x=>a(x.id,x.n,pct(x).p+'%')).join('')}<p>함께</p>${a('talk','정보교류')}<p>내 도구</p>${a('memo',TL.memo,p.memos.length+p.scraps.length||'')}${a('print',TL.print)}${a('backup',TL.backup)}</nav>`;
 main.innerHTML=(canSave?'':'<div class="in"><div class="note"><b>이 브라우저에서는 기록이 저장되지 않습니다.</b><p>비공개 창을 닫고 일반 창에서 열거나, 나가기 전에 기록을 내보내세요.</p></div></div>')+(s?stage(s,TAB[t]?t:''):V[id]?V[id]():home())+`<div class="in"><footer><div><button class="b" data-a="notice">이용 안내</button><a class="b" href="#admin">관리자</a></div></footer></div>`;if(cur==='near')drawK();if(!B.ready&&/^(talk|ask|admin)$/.test(cur)&&!B.go){B.go=1;loadB()}}
 const menu=o=>{$('side').classList.toggle('on',o);$('shade').hidden=!o};
 addEventListener('hashchange',()=>{menu(false);render();scrollTo(0,0);main.focus({preventScroll:true})});
 /* 대화상자 */
 const dlg=$('dlg');let onOk=null;
 function ask(t,h,ok,l='저장'){onOk=ok;dlg.innerHTML=`<form data-f="dlg"><h2>${t}</h2>${h}<div class="row"><button class="b p">${l}</button><button type="button" class="b" data-a="close">닫기</button></div></form>`;if(!dlg.open)dlg.showModal();dlg.querySelector('input,textarea,button')?.focus()}
-const memoAsk=m=>ask(m?'메모 고치기':'새 메모',`<textarea id="d-x" aria-label="메모 내용" style="min-height:160px" ${m?'':'data-dr'}>${m?esc(m.x):D('d-x')}</textarea><label class="f" for="d-c" style="margin-top:10px">색<select id="d-c">${['노랑','살구','민트','보라'].map((c,i)=>`<option value="${i}" ${m?.c===i?'selected':''}>${c}</option>`).join('')}</select></label>`,()=>{const x=$('d-x').value.trim(),c=+$('d-c').value;if(!x)return false;if(m)Object.assign(m,{x,c,up:Date.now()});else{P().memos.push({id:uid(),x,c,pin:false,up:Date.now()});clearD(/^d-x$/)}save();toast('메모를 저장했습니다');render()});
+/* 메모하기 하나로 단계·종류·날짜·제목·양식·색까지 적습니다. 단계 화면에서 열면 그 단계가 골라져 있습니다 */
+const tpO=(id,k)=>{const l=[...(S.find(s=>s.id===id)?.tp||[])];if(k&&!l.includes(k))l.push(k);return '<option value="">선택 안 함</option>'+l.map(x=>`<option ${x===k?'selected':''}>${esc(x)}</option>`).join('')};
+const memoAsk=m=>{const at=location.hash.slice(1).split('-')[0],st=m?m.s:S.some(s=>s.id===at)?at:'',dr=m?'':'data-dr';
+ask(m?'메모 고치기':'메모하기',`<div class="mf"><div class="form">${field('d-t','제목(선택)',`<input id="d-t" maxlength="200" ${dr} value="${m?esc(m.t):D('d-t')}">`,1)}${field('d-x','내용',`<textarea id="d-x" ${dr}>${m?esc(m.x):D('d-x')}</textarea>`,1)}<button type="button" class="b w" id="d-tpl" data-a="tpl" ${st?'':'hidden'}>메모 양식 넣기</button>
+${field('d-s','단계',`<select id="d-s" data-c="ms"><option value="">단계 없음</option>${S.map(s=>`<option value="${s.id}" ${s.id===st?'selected':''}>${s.n}</option>`).join('')}</select>`)}${field('d-k','종류',`<select id="d-k" ${st||m?.k?'':'disabled'}>${tpO(st,m?.k)}</select>`)}${field('d-d','날짜',`<input id="d-d" type="date" value="${m?m.d:today()}">`)}${field('d-c','색',`<select id="d-c">${['노랑','살구','민트','보라'].map((c,i)=>`<option value="${i}" ${m?.c===i?'selected':''}>${c}</option>`).join('')}</select>`)}</div></div>`,
+()=>{const g=i=>$(i).value.trim(),t=g('d-t'),x=g('d-x');if(!t&&!x){toast('제목이나 내용을 적어 주세요');return false}const v={t,x,s:g('d-s'),k:g('d-k'),d:g('d-d')||today(),c:+g('d-c'),up:Date.now()};
+if(m)Object.assign(P().memos.find(o=>o.id===m.id)||{},v);else{P().memos.push({id:uid(),pin:false,...v});clearD(/^d-[tx]$/)}if(fs&&fs!==(v.s||'-'))fs='';save();toast('메모를 저장했습니다');render()});$('d-x').focus()};
 const profAsk=isNew=>{const p=isNew?{nick:'',birth:''}:P();ask(isNew?'기록장 추가':'기록장 정보',`${field('d-n','별명',`<input id="d-n" maxlength="20" value="${p.nick==='우리 아이'?'':esc(p.nick)}" placeholder="실명 대신 별명을 권합니다">`)}<div style="height:10px"></div>${field('d-b','생년월일(선택)',`<input id="d-b" inputmode="numeric" autocomplete="off" maxlength="10" value="${p.birth}" placeholder="예: 2020-03-15">`)}${!isNew&&db.ps.length>1?`<p class="s" style="margin-top:12px">다른 기록장 열기</p><div class="row" style="margin-top:4px">${db.ps.filter(x=>x.id!==db.cur).map(x=>`<button type="button" class="b" data-a="use" data-id="${x.id}">${esc(x.nick)}</button>`).join('')}</div>`:''}`,()=>{const n=$('d-n').value.trim()||(isNew?'':P().nick),b=$('d-b').value;if(!n)return false;if(isNew){const x=newP(n);db.ps.push(x);db.cur=x.id}P().nick=n;P().birth=isD(b)&&b<=today()?b:'';F={age:'',r:'',i:''};mAge=null;save();render();toast('저장했습니다')})};
 /* 내보내기·가져오기 */
 const pack=all=>JSON.stringify({app:'special-edu-a2z',v:1,at:new Date().toISOString(),cur:db.cur,ps:all?db.ps:[P()]},null,1);
+async function saveF(name,data,type){if(window.claude?.use){const d=await Promise.race([claude.use('downloads'),new Promise(r=>setTimeout(r,6000,null))]);if(!d)throw 0;await d.save({filename:name,data});return}
+const u=URL.createObjectURL(new Blob([data],{type})),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000)}
 async function exportF(all){const name=`특수교육A2Z_${(all?'전체':P().nick).replace(/[^\p{L}\p{N}_-]/gu,'')||'기록'}_${today()}.json`,data=pack(all);
-try{if(window.claude?.use){const d=await Promise.race([claude.use('downloads'),new Promise(r=>setTimeout(r,6000,null))]);if(!d)throw 0;await d.save({filename:name,data})}
-else{const u=URL.createObjectURL(new Blob([data],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000)}
+try{await saveF(name,data,'application/json');
 db.back=Date.now();store();render();toast('백업 파일을 만들었습니다')}catch(e){toast('파일을 저장하지 못했습니다. 아래의 글자로 복사를 써 주세요')}}
 function importT(txt){let x;try{x=JSON.parse(txt);if(x.app!=='special-edu-a2z'||!Array.isArray(x.ps)||!x.ps.length)throw 0}catch(e){toast('특수교육 A2Z 백업 파일이 아닙니다');return}
-const inc=x.ps.filter(o=>o&&typeof o==='object').map(clean);if(!inc.length)return toast('가져올 기록이 없습니다');const sum=inc.map(p=>`<li>${esc(p.nick)}: 기록 ${p.logs.length}, 메모 ${p.memos.length}, 스크랩 ${p.scraps.length}</li>`).join('');
+const inc=x.ps.filter(o=>o&&typeof o==='object').map(clean);if(!inc.length)return toast('가져올 기록이 없습니다');const sum=inc.map(p=>`<li>${esc(p.nick)}: 메모 ${p.memos.length}, 스크랩 ${p.scraps.length}</li>`).join('');
 ask('이 기록을 가져올까요?',`<ul style="padding-left:1.2em">${sum}</ul><p class="s">같은 항목은 더 최근에 고친 쪽을 남깁니다.</p>`,()=>{withUndo('기록을 가져왔습니다',()=>{
-const only=db.ps.length===1&&db.ps[0].nick==='우리 아이'&&!db.ps[0].birth&&!db.ps[0].gu&&!db.ps[0].key&&!db.ps[0].logs.length&&!db.ps[0].memos.length&&!db.ps[0].scraps.length&&!Object.keys(db.ps[0].apply).length&&!Object.values(db.ps[0].ck).some(c=>c.length)&&!Object.values(db.ps[0].mile).some(c=>Object.keys(c).length);if(only)db.ps=[];
-for(const n of inc){const i=db.ps.findIndex(p=>p.id===n.id);if(i<0){db.ps.push(n);continue}const o=db.ps[i],nw=n.up>=o.up,[lo,hi]=nw?[o,n]:[n,o],r={...hi};for(const k of['logs','memos','scraps']){const m=new Map;for(const e of[...o[k],...n[k]])if(!m.has(e.id)||m.get(e.id).up<e.up)m.set(e.id,e);r[k]=[...m.values()]}
+const only=db.ps.length===1&&db.ps[0].nick==='우리 아이'&&!db.ps[0].birth&&!db.ps[0].gu&&!db.ps[0].key&&!db.ps[0].memos.length&&!db.ps[0].scraps.length&&!Object.keys(db.ps[0].apply).length&&!Object.values(db.ps[0].ck).some(c=>c.length)&&!Object.values(db.ps[0].mile).some(c=>Object.keys(c).length);if(only)db.ps=[];
+for(const n of inc){const i=db.ps.findIndex(p=>p.id===n.id);if(i<0){db.ps.push(n);continue}const o=db.ps[i],nw=n.up>=o.up,[lo,hi]=nw?[o,n]:[n,o],r={...hi};for(const k of['memos','scraps']){const m=new Map;for(const e of[...o[k],...n[k]])if(!m.has(e.id)||m.get(e.id).up<e.up)m.set(e.id,e);r[k]=[...m.values()]}
 r.key=o.key||n.key;r.ks=[...new Set([...o.ks,...n.ks,o.key,n.key].filter(k=>k&&k!==r.key))];r.apply={...lo.apply,...hi.apply};r.ck={};for(const s of S)r.ck[s.id]=[...new Set([...(o.ck[s.id]||[]),...(n.ck[s.id]||[])])];r.mile={};for(const k in M)r.mile[k]={...lo.mile[k],...hi.mile[k]};db.ps[i]=r}
 db.cur=inc[0].id})},'가져오기')}
 const addScrap=(t,u,n,g)=>{if(P().scraps.some(s=>s.t===t&&s.u===u))return toast('이미 스크랩에 있습니다');P().scraps.push({id:uid(),up:Date.now(),t,u,n,g});save();toast('스크랩에 담았습니다');render()};
 const plain=h=>h.replace(/<\/li>/g,'\n').replace(/<li>/g,'- ').replace(/<[^>]+>/g,'').trim();
 /* 동작 */
-const ACT={lang(e,d){setLang(d.l)},bgrp(e,d){BK=d.k;render()},bopen(e,d){e.preventDefault();openA.clear();openA.add(d.id);BK=A.find(a=>a.id===d.id).g;render();$('main').querySelector(`[data-ap="${d.id}"]`)?.scrollIntoView({block:'start'})},kretry(){kP=null;$('nmsg').innerHTML='<p class="s">불러오는 중입니다.</p>';drawK()},gtd(e,d){OT.add(d.k);setTimeout(()=>$('td-'+d.k)?.scrollIntoView({block:'start'}),60)},hf(e,d){HF=d.k;render()},gnear(e,d){N.c=d.k;if(gi()>=0&&!cnt(d.k))N.all=true;N.i=-1;N.n=6;location.hash='near';setTimeout(()=>$('nsec')?.scrollIntoView({block:'start'}),80)},'scrap-hp'(e,d){const h=HP[d.i];addScrap(h[0],'https://map.kakao.com/link/search/'+encodeURIComponent(h[0]),[...h[2]].map(c=>DN[c]).join(', ')+'\n'+h[4]+'\n'+h[3]+'\n'+h[6]+'\n'+h[7],'병원')},
+const SITE=/\.github\.io$/.test(location.hostname)?location.origin+location.pathname:'https://kwhfree5005-web.github.io/seA2Z/';
+const ACT={big(){setBig(!BIG);lset('a2z-big',BIG?'1':'');btnRows();mbreak()},snz(){lset('a2z-snz',String(Date.now()+6048e5));render()},print(){prFit();if(window.print)window.print();else toast('이 화면에서는 인쇄할 수 없습니다. 크롬이나 사파리에서 열어 주세요')},
+ginfo(e,d){setTimeout(()=>$('in-'+d.k)?.scrollIntoView({block:'start'}),60)},
+async share(e,d){const a=A.find(a=>a.id===d.id),u=SITE+'#see-'+a.id,t=`${a.n}\n${a.amt}\n대상: ${a.who}\n문의: ${a.tel}`;if(navigator.share)try{await navigator.share({title:a.n,text:t,url:u});return}catch(e){if(e.name==='AbortError')return}try{await navigator.clipboard.writeText(t+'\n'+u);toast('안내를 복사했습니다. 대화방에 붙여 넣으세요')}catch(e){ask('안내 복사',`<textarea readonly style="min-height:160px">${esc(t+'\n'+u)}</textarea>`,()=>{},'확인')}},
+wrong(e,d){const a=A.find(a=>a.id===d.id);ask('틀린 정보 알리기',`<p><b>${a.n}</b></p><label class="f" for="e-x" style="margin-top:8px">어떤 점이 다른가요?<textarea id="e-x" data-dr maxlength="1000" placeholder="예: 전화번호가 바뀌었어요">${D('e-x')}</textarea></label><p class="s" style="margin-top:6px">관리자에게만 보냅니다. 답변은 ‘관리자’ 화면에서 봅니다.</p>`,()=>{const x=$('e-x').value.trim();if(!x)return false;sendB({k:'q',cat:'정보 수정',gu:'',nick:'익명',t:('[정보 수정] '+a.n).slice(0,100),x,pid:'',pub:''},/^e-x$/)},'보내기')},
+cal(e,d){const n=d.n,a=d.d,g='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(n)+'&dates='+a.replace(/-/g,'')+'/'+addD(a,1).replace(/-/g,'');ask('달력에 넣기',`<p><b>${esc(n)}</b><br>${kd(a)}</p><p class="s">달력 파일은 하루 전 오전 9시에 알려 줍니다.</p><div class="row"><a class="b" href="${esc(g)}" target="_blank" rel="noopener">구글 달력에 넣기</a></div>`,()=>{saveIcs([[a,n]])},'달력 파일 받기')},calx(){saveIcs(exCal())},
+lang(e,d){setLang(d.l)},bgrp(e,d){BK=d.k;render()},bopen(e,d){e.preventDefault();openA.clear();openA.add(d.id);BK=A.find(a=>a.id===d.id).g;render();$('main').querySelector(`[data-ap="${d.id}"]`)?.scrollIntoView({block:'start'})},kretry(){kP=null;$('nmsg').innerHTML='<p class="s">불러오는 중입니다.</p>';drawK()},gtd(e,d){OT.add(d.k);setTimeout(()=>$('td-'+d.k)?.scrollIntoView({block:'start'}),60)},hf(e,d){HF=d.k;render()},gnear(e,d){N.c=d.k;if(gi()>=0&&!cnt(d.k))N.all=true;N.i=-1;N.n=6;location.hash='near';setTimeout(()=>$('nsec')?.scrollIntoView({block:'start'}),80)},'scrap-hp'(e,d){const h=HP[d.i];addScrap(h[0],'https://map.kakao.com/link/search/'+encodeURIComponent(h[0]),[...h[2]].map(c=>DN[c]).join(', ')+'\n'+h[4]+'\n'+h[3]+'\n'+h[6]+'\n'+h[7],'병원')},
 ncat(e,d){N.c=d.k;if(d.k&&!cnt(d.k))N.all=true;N.i=-1;N.n=6;render();$('nsec')?.scrollIntoView({block:'start'})},npick(e,d){N.i=+d.i;const l=nearList(),k=l.findIndex(x=>x.i===N.i);if(k>=N.n)N.n=k+1;render();const li=$('n-'+N.i);if(innerWidth>1020)li?.scrollIntoView({block:'nearest'});else (e.target.closest('svg,.kmap')?li:$('nbox'))?.scrollIntoView({block:'center'})},pgu(e,d){if(gi()>=0)return;P().gu=GU[d.g];P().dong='';save();render()},nmore(){N.n+=6;render()},nzoom(e,d){if(kM&&$('nbox')?.dataset.k){kM.setLevel(Math.min(12,Math.max(1,kM.getLevel()+(+d.v>1?-1:1))),{animate:true});return}N.z=Math.min(8,Math.max(1,N.z*d.v));render()},
 'scrap-near'(e,d){const o=GEO.o[d.i];addScrap(o[1],kmap(o[1],o[6],o[7],o[3]),NC[o[0]][0]+'\n'+o[3]+'\n'+o[4]+'\n'+o[5],'우리 동네')},'scrap-org'(e,d){const o=OG[d.i];addScrap(o[0],o[3],o[1]+'\n'+o[4]+'\n'+o[5].join('\n'),'지원기관')},
 'scrap-post'(e,d){const p=B.pub.find(p=>p.id===d.id);addScrap(p.t,'',p.x,'정보교류')},report:(e,d)=>ask('이 글을 신고할까요?',`<label class="f" for="d-x">이유<textarea id="d-x" maxlength="500"></textarea></label>`,()=>{const x=$('d-x').value.trim();if(!x)return false;sendB({k:'r',pid:d.id,nick:'',t:'',x,cat:'',gu:'',pub:''})},'신고'),
@@ -1973,32 +2041,31 @@ stmore(){stAll=!stAll;render();document.querySelector('[data-a=stmore]')?.focus(
 langs(){lgOn=!lgOn;langBar();document.querySelector('.lgb').focus()},
 admout(){B.adm=false;B.pw='';B.all=[];render();scrollTo(0,0)},
 'memo-new':()=>memoAsk(),'memo-edit':(e,d)=>memoAsk(P().memos.find(m=>m.id===d.id)),'memo-pin'(e,d){const m=P().memos.find(m=>m.id===d.id);m.pin=!m.pin;save();render()},'memo-del':(e,d)=>withUndo('메모를 지웠습니다',()=>P().memos=P().memos.filter(m=>m.id!==d.id)),
-'log-del':(e,d)=>withUndo('기록을 지웠습니다',()=>P().logs=P().logs.filter(m=>m.id!==d.id)),
-'log-edit'(e,d){const l=P().logs.find(x=>x.id===d.id);ask('기록 고치기',`<div class="form">${field('d-d','날짜',`<input id="d-d" type="date" value="${l.d}">`,1)}${field('d-t','제목',`<input id="d-t" value="${esc(l.t)}">`,1)}${field('d-x','내용',`<textarea id="d-x">${esc(l.x)}</textarea>`,1)}</div>`,()=>{Object.assign(l,{d:$('d-d').value||l.d,t:$('d-t').value.trim()||l.t,x:$('d-x').value,up:Date.now()});save();render();toast('고쳤습니다')})},
-tpl(e,d){const x=$('l-x-'+d.id),s=S.find(s=>s.id===d.id);x.value=(x.value?x.value+'\n\n':'')+s.tpl;x.dispatchEvent(new Event('input',{bubbles:true}));x.focus()},
+tpl(){const x=$('d-x'),s=S.find(s=>s.id===$('d-s').value);if(!s)return;x.value=(x.value?x.value+'\n\n':'')+s.tpl;x.dispatchEvent(new Event('input',{bubbles:true}));x.focus()},
 'scrap-link':(e,d)=>addScrap(L[d.id][0],L[d.id][1],L[d.id][2],'공식 사이트'),'scrap-app'(e,d){const a=A.find(a=>a.id===d.id);addScrap(a.n,L[a.l][1],`${a.amt}\n대상: ${a.who}\n신청: ${a.how}\n문의: ${a.tel}`,'지원·신청')},'scrap-info'(e,d){const s=S.find(s=>s.id===d.id),x=s.info[d.i];addScrap(x[0],'',plain(x[1]),s.m)},'scrap-del':(e,d)=>withUndo('스크랩을 지웠습니다',()=>P().scraps=P().scraps.filter(m=>m.id!==d.id)),
 'to-scrap'(){drafts[dk('s-t')]=q.trim();keepD();location.hash='scrap'},goto(e,d){openA.add(d.id);BK=A.find(a=>a.id===d.id)?.g||'';setTimeout(()=>document.querySelector(`[data-ap="${d.id}"]`)?.scrollIntoView({block:'start'}),60)},
 mile(e,d){const m=P().mile[d.k]??={};if(m[d.i]===d.v)delete m[d.i];else m[d.i]=d.v;save();render();document.querySelector(`[data-a=mile][data-i="${d.i}"][data-v="${d.v}"]`)?.focus({preventScroll:true})},
-'mile-save'(e,d){const m=P().mile[d.k],T={y:'해요',n:'아직',u:'모르겠어요'};P().logs.push({id:uid(),up:Date.now(),s:'check',d:today(),k:'관찰',t:d.k+'개월 관찰표',x:M[d.k].map((t,i)=>`${T[m[i]]||'고르지 않음'}: ${t}`).join('\n')});save();render();toast('기록하기에 저장했습니다')},
+'mile-save'(e,d){const m=P().mile[d.k],T={y:'해요',n:'아직',u:'모르겠어요'};P().memos.push({id:uid(),up:Date.now(),s:'check',d:today(),k:'관찰',c:0,pin:false,t:d.k+'개월 관찰표',x:M[d.k].map((t,i)=>`${T[m[i]]||'고르지 않음'}: ${t}`).join('\n')});save();render();toast('메모에 저장했습니다')},
 export:(e,d)=>exportF(d.id==='all'),async copy(){try{await navigator.clipboard.writeText(pack(true));toast('모든 기록을 복사했습니다')}catch(e){ask('기록 복사',`<p>아래 글자를 모두 골라 복사하세요.</p><textarea readonly style="min-height:200px">${esc(pack(true))}</textarea>`,()=>{},'확인')}},paste:()=>importT($('paste').value)};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)ACT[b.dataset.a]?.(e,b.dataset);else if(e.target.closest('#side a'))menu(false)});
 /* 생년월일: 숫자만 쳐도 2020-03-15 꼴로 맞춥니다 */
 document.addEventListener('input',e=>{const t=e.target;if(t.id!=='d-b')return;const d=t.value.replace(/\D/g,'').slice(0,8);if(t.selectionStart===t.value.length&&!/^delete/.test(e.inputType||''))t.value=[d.slice(0,4),d.slice(4,6),d.slice(6)].filter(Boolean).join('-');const v=t.value;t.setCustomValidity(!v||isD(v)&&iso(dt(v))===v&&v<=today()?'':'생년월일 8자리를 적어 주세요. 예: 20200315')});
 document.addEventListener('submit',e=>{e.preventDefault();const f=e.target.dataset;
 if(f.f==='dlg'){const o=onOk;if(o?.()!==false&&onOk===o)dlg.close();else if(onOk===o)dlg.querySelector('input,textarea')?.focus()}
-if(f.f==='log'){const g=k=>$('l-'+k+'-'+f.id).value,t=g('t').trim(),x=g('x').trim();if(!t&&!x)return toast('제목이나 내용을 적어 주세요');P().logs.push({id:uid(),up:Date.now(),s:f.id,d:g('d')||today(),k:g('k'),t:t||x.split('\n')[0].slice(0,40),x});clearD(new RegExp('^l-.-'+f.id+'$'));save();render();toast('기록했습니다')}
 const vv=i=>$(i)?.value.trim()||'',nb=e.submitter;
 if(f.f==='talk')return sendB({k:'p',cat:vv('t-c'),gu:vv('t-g'),nick:vv('t-n')||'익명',t:vv('t-t'),x:vv('t-x'),pid:'',pub:''},/^t-/,nb);
-if(f.f==='find'){q=$('sq').value;menu(false);if(location.hash==='#search')render();else location.hash='search';return}
+if(f.f==='find'){q=e.target.querySelector('input').value;menu(false);if(location.hash==='#search')render();else location.hash='search';return}
 if(f.f==='ask')return sendB({k:'q',cat:'관리자에게',gu:P().gu,nick:vv('q-n')||'익명',t:vv('q-t'),x:vv('q-x'),pid:'',pub:$('q-p').checked?'1':''},/^q-/,nb);
 if(f.f==='cmt'){B.open=f.id;return sendB({k:'c',pid:f.id,cat:'',gu:'',nick:drafts[dk('t-n')]||'익명',t:'',x:vv('m-'+f.id),pub:''},new RegExp('^m-'),nb)}
 if(f.f==='login'){const pw=$('pw')?.value||'';document.activeElement?.blur();bDo(async b=>{await b.login(pw);B.adm=true},'').then(()=>render());return}
 if(f.f==='ans'){const x=vv('a-'+f.id);if(!x)return toast('답변을 적어 주세요');document.activeElement?.blur();bDo(b=>b.set(B.all.find(o=>o.id===f.id),{ans:x,st:'ok'}),'답변을 저장했습니다').then(k=>k&&(clearD(/^a-/),render()));return}
 if(f.f==='scrap'){let u=$('s-u').value.trim();if(u&&!/^https?:\/\//i.test(u))u='https://'+u;const t=$('s-t').value.trim()||u;if(!t)return toast('제목이나 주소를 적어 주세요');const v=[t,u,$('s-n').value.trim(),$('s-g').value.trim()];clearD(/^s-/);addScrap(...v)}});
-document.addEventListener('input',e=>{const t=e.target;if('dr'in t.dataset){drafts[dk(t.id)]=t.value;keepD()}if('q'in t.dataset){q=t.value;$('hits').innerHTML=hits();if($('sq'))$('sq').value=q}
+document.addEventListener('input',e=>{const t=e.target;if('dr'in t.dataset){drafts[dk(t.id)]=t.value;keepD()}if(t.id==='pr-q')prFit();if('q'in t.dataset){q=t.value;$('hits').innerHTML=hits();if($('sq'))$('sq').value=q}
 if(t.dataset.k==='m'&&t.dataset.c==='ap'){(P().apply[t.dataset.id]??={doc:[]}).m=t.value;save()}});
 document.addEventListener('change',e=>{const t=e.target,d=t.dataset,again=()=>{const i=t.id;render();$(i)?.focus({preventScroll:true})};
 const flip=(a,i)=>a.includes(i)?a.filter(x=>x!==i):[...a,i];
+if(d.c==='pr'){if(d.k==='mi'||d.k==='ap')PR[d.k]=t.checked;else t.checked?PR.m.add(d.k):PR.m.delete(d.k);prFit()}
+if(d.c==='ms'){$('d-k').innerHTML=tpO(t.value);$('d-k').disabled=!t.value;$('d-tpl').hidden=!t.value}
 if(d.c==='ck'){P().ck[d.id]=flip(P().ck[d.id]||[],+d.i);save();again()}
 if(d.c==='doc'){const v=P().apply[d.id]??={doc:[]};v.doc=flip(v.doc,+d.i);save()}
 if(d.c==='ap'&&d.k!=='m'){const v=P().apply[d.id]??={doc:[]};v[d.k]=t.value;if(d.k==='st'&&t.value==='신청함'&&!v.d)v.d=today();save();again()}
@@ -2011,7 +2078,7 @@ document.addEventListener('toggle',e=>{const td=e.target.dataset?.td;if(td&&e.ta
 addEventListener('storage',e=>{if(e.key===KEY&&e.newValue&&!dlg.open&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName))try{db=norm(JSON.parse(e.newValue));render()}catch(e){}});
 $('fb').href=FEEDBACK_URL;
 /* 한 줄에 한 문장: 안내글에서 문장이 끝나면 줄을 바꿉니다. 이용자가 쓴 글(.pre·메모)과 버튼·입력칸, '2026. 9.' 같은 날짜는 그대로 둡니다 */
-const SENT_END=/([가-힣)”’\"'」][.?!][)」]?)[ \n]+/,NOBR='.pre,.memo,button,a.b,textarea,select,option,input,svg,script,style,h1,h2,h3';
+const SENT_END=/([가-힣)”’\"'」][.?!][)」]?)[ \n]+/,NOBR='.pre,.memo,.sheet,button,a.b,textarea,select,option,input,svg,script,style,h1,h2,h3';
 function lines(root){if(root.nodeType===3)root=root.parentElement;if(!root||root.nodeType!==1||root.closest(NOBR))return;
 const w=document.createTreeWalker(root,4),l=[];let n;while(n=w.nextNode())if(SENT_END.test(n.data)&&!n.parentElement.closest(NOBR))l.push(n);
 for(let t of l){if(/flex|grid/.test(getComputedStyle(t.parentElement).display))continue;let m;while(m=SENT_END.exec(t.data)){const at=m.index+m[1].length,rest=t.splitText(at);rest.data=rest.data.replace(/^[ \n]+/,'');if(rest.data||rest.nextSibling&&rest.nextSibling.nodeName!=='BR')rest.before(document.createElement('br'));t=rest}}}
@@ -2065,7 +2132,7 @@ const TDT=`부산시 전체|all of Busan|整个釜山|釜山全体|toàn Busan
 정보교류|Community board|信息交流|情報交換|Trao đổi thông tin
 관리자에게 질문|Ask the manager|向管理员提问|管理者に質問|Hỏi quản trị viên
 내 도구|My tools|我的工具|マイツール|Công cụ của tôi
-기록장·메모지·스크랩|Notes, memos & clips|记录·便签·收藏|記録・メモ・スクラップ|Sổ, ghi chú & lưu trữ
+메모·신청 현황·스크랩|Memos, applications & clips|便签·申请情况·收藏|メモ・申請状況・スクラップ|Ghi chú, đơn & lưu trữ
 찾기|Search|搜索|検索|Tìm
 찾아보기|Search|搜索|検索|Tìm kiếm
 찾아볼 말|Search words|搜索词|検索する言葉|Từ cần tìm
@@ -2097,8 +2164,8 @@ const TDT=`부산시 전체|all of Busan|整个釜山|釜山全体|toàn Busan
 접기|Show less|收起|閉じる|Thu gọn
 지금 단계|Current stage|当前阶段|今の段階|Giai đoạn hiện tại
 다음 단계|Next stage|下一阶段|次の段階|Giai đoạn tiếp theo
-내 메모 검색|Search my memos|搜索我的便签|マイメモ検索|Tìm ghi chú
-내가 쓴 메모지, 기록, 스크랩에서 찾습니다.|Searches your memos, records and clips.|在您的便签、记录和收藏中搜索。|自分のメモ・記録・スクラップから探します。|Tìm trong ghi chú, ghi chép và mục đã lưu của bạn.
+사이트 전체 검색|Search the whole site|搜索全站|サイト全体を検索|Tìm toàn trang
+서비스, 할 일, 기관, 내 메모를 한 번에 찾습니다.|Search services, to-dos, organizations and your memos at once.|一次搜索服务、待办、机构和我的便签。|サービス、すること、機関、自分のメモを一度に探します。|Tìm dịch vụ, việc cần làm, cơ quan và ghi chú cùng lúc.
 글을 남기면 관리자가 읽고 답합니다.|Leave a message and the manager will reply.|留言后管理员会阅读并回复。|メッセージを残すと管理者が読んで答えます。|Hãy để lại lời nhắn, quản trị viên sẽ trả lời.
 관리자에게 글 남기기|Message the manager|给管理员留言|管理者にメッセージ|Nhắn cho quản trị viên
 다른 가족이 답변을 봐도 좋아요|Other families may see the answer|可以公开回复供其他家庭查看|回答を他の家族に公開してもよいです|Cho phép gia đình khác xem câu trả lời
@@ -2196,7 +2263,7 @@ const TDT=`부산시 전체|all of Busan|整个釜山|釜山全体|toàn Busan
 할 일|To do|待办事项|すること|Việc cần làm
 조회하기|Look up|查询|調べる|Tra cứu
 신청하기|Apply|申请|申請する|Đăng ký
-기록하기|Records|记录|記録する|Ghi lại
+화면 아래 ‘메모하기’로 적은 것이 모두 모입니다.|Everything you write with “Write a memo” is kept here.|用屏幕下方“写便签”写的内容都在这里。|画面下の「メモする」で書いたものがすべて集まります。|Mọi ghi chú bạn viết đều nằm ở đây.
 알아두기|Good to know|须知|知っておくこと|Cần biết
 어디로 가나요?|Where to go|去哪里？|どこへ行く？|Đến đâu?
 준비할 것|What to bring|需要准备|準備するもの|Cần chuẩn bị
@@ -2369,9 +2436,57 @@ TV 수신료 면제|TV license fee exemption|免除电视收视费|テレビ受�
 저장|Save|保存|保存|Lưu
 취소|Cancel|取消|キャンセル|Hủy
 닫기|Close|关闭|閉じる|Đóng
-기록 양식 넣기|Insert template|插入模板|書式を入れる|Chèn mẫu
+메모 양식 넣기|Insert template|插入模板|書式を入れる|Chèn mẫu
 기록장|Notebook|记录本|記録帳|Sổ ghi
-메모지|Memos|便签|メモ帳|Ghi chú
+날짜|Date|日期|日付|Ngày
+색|Color|颜色|色|Màu
+우리 아이 맞춤 목록|List for my child|适合我孩子的清单|わが子に合うリスト|Danh sách cho con tôi
+상담용 한 장 인쇄|Print a one-page summary|打印一页咨询资料|相談用に1枚印刷|In một trang để tư vấn
+나이와 상황을 고르면 신청할 수 있는 것만 모아 보여 줍니다.|Choose age and situation to see only what you can apply for.|选择年龄和情况，只显示可以申请的项目。|年齢と状況を選ぶと、申請できるものだけを表示します。|Chọn tuổi và hoàn cảnh để chỉ xem những gì có thể đăng ký.
+특수교육대상자 선정|Special education eligibility|特殊教育对象选定|特別支援教育の対象認定|Được công nhận GD đặc biệt
+아직 안 됐어요|Not yet|还没有|まだです|Chưa
+됐어요|Yes|已选定|認定済み|Đã được
+발달 확인|Development checks|发育检查|発達の確認|Kiểm tra phát triển
+어린이집·유치원|Daycare & kindergarten|托儿所·幼儿园|保育園・幼稚園|Nhà trẻ & mẫu giáo
+특수교육 선정·배치|Eligibility & placement|特殊教育选定·安置|認定・配置|Công nhận & xếp lớp
+학교 교육서비스|School services|学校教育服务|学校の教育サービス|Dịch vụ tại trường
+진로·직업|Careers & jobs|升学·就业|進路・職業|Hướng nghiệp & việc làm
+나이와 상황으로 고르기|Choose by age and situation|按年龄和情况选择|年齢と状況で選ぶ|Chọn theo tuổi và hoàn cảnh
+공유|Share|分享|共有|Chia sẻ
+틀린 정보 알리기|Report wrong information|反馈错误信息|間違いを知らせる|Báo thông tin sai
+어떤 점이 다른가요?|What is wrong?|哪里不对？|どこが違いますか？|Sai ở điểm nào?
+예: 전화번호가 바뀌었어요|e.g. The phone number has changed|例：电话号码变了|例：電話番号が変わりました|VD: Số điện thoại đã đổi
+2026년 12월 확인|Checked December 2026|2026年12月确认|2026年12月確認|Kiểm tra tháng 12/2026
+달력에 넣기|Add to calendar|添加到日历|カレンダーに追加|Thêm vào lịch
+검진 시기 모두 달력에 넣기|Add all check-ups to calendar|将所有体检时间添加到日历|健診の時期をすべて追加|Thêm tất cả lịch khám
+달력 파일 받기|Get calendar file|下载日历文件|カレンダーファイルを保存|Tải tệp lịch
+구글 달력에 넣기|Add to Google Calendar|添加到谷歌日历|Googleカレンダーに追加|Thêm vào Google Lịch
+달력 파일은 하루 전 오전 9시에 알려 줍니다.|The calendar file reminds you at 9 a.m. the day before.|日历文件会在前一天上午9点提醒。|カレンダーファイルは前日の午前9時に知らせます。|Tệp lịch sẽ nhắc bạn lúc 9 giờ sáng hôm trước.
+병원, 학교, 주민센터에 가져갈 내용을 한 장에 모읍니다.|Gather what to bring to the clinic, school or community center on one page.|把要带去医院、学校、居民中心的内容汇总到一页。|病院、学校、住民センターに持っていく内容を1枚にまとめます。|Gom nội dung mang đến bệnh viện, trường học, trung tâm vào một trang.
+오늘 물어볼 것|Questions for today|今天要问的问题|今日聞きたいこと|Điều cần hỏi hôm nay
+넣을 메모 고르기|Choose memos to include|选择要放入的便签|入れるメモを選ぶ|Chọn ghi chú để in
+인쇄하기|Print|打印|印刷する|In
+A4 한 장에 들어갑니다.|Fits on one A4 page.|可放入一张A4纸。|A4用紙1枚に収まります。|Vừa một trang A4.
+백업한 지 한 달이 넘었습니다.|It has been over a month since your last backup.|距上次备份已超过一个月。|前回のバックアップから1か月以上たちました。|Đã hơn một tháng kể từ lần sao lưu trước.
+아직 백업한 적이 없습니다.|You have not backed up yet.|还没有备份过。|まだバックアップしていません。|Bạn chưa sao lưu lần nào.
+메모는 이 기기에만 있어 기기를 잃어버리면 사라집니다.|Memos are only on this device and are lost if you lose it.|便签只保存在本设备上，设备丢失后会消失。|メモはこの端末だけにあり、端末をなくすと消えます。|Ghi chú chỉ có trên máy này và sẽ mất nếu bạn mất máy.
+백업하기|Back up|备份|バックアップする|Sao lưu
+일주일 뒤에|In a week|一周后|1週間後に|Một tuần sau
+큰 글자|Large text|大字|大きい文字|Chữ lớn
+가+ 큰 글자|A+ Large text|A+ 大字|A+ 大きい文字|A+ Chữ lớn
+서비스 이름, 기관 이름, 궁금한 말을 적어 보세요. 예: 언어치료, 통학비, 두리발|Type a service, an organization or any word.|请输入服务名、机构名或想了解的词。|サービス名、機関名、知りたい言葉を入れてください。|Nhập tên dịch vụ, cơ quan hoặc từ bạn muốn tìm.
+찾는 말이 없습니다. 더 짧은 말로 찾아 보세요.|No results. Try a shorter word.|没有结果，请用更短的词搜索。|見つかりません。短い言葉で探してみてください。|Không có kết quả. Hãy thử từ ngắn hơn.
+신청하는 서비스|Services to apply for|可申请的服务|申請するサービス|Dịch vụ cần đăng ký
+내 메모와 스크랩|My memos and clips|我的便签和收藏|自分のメモとスクラップ|Ghi chú và mục đã lưu
+기관·병원|Organizations & hospitals|机构·医院|機関・病院|Cơ quan & bệnh viện
+공식 사이트|Official websites|官方网站|公式サイト|Trang chính thức
+예: 언어치료, 통학비, 두리발|Search services|搜索服务|サービスを検索|Tìm dịch vụ
+제목(선택)|Title (optional)|标题（可选）|タイトル（任意）|Tiêu đề (tùy chọn)
+단계 없음|No stage|不分阶段|段階なし|Không chọn giai đoạn
+선택 안 함|None|不选择|選択しない|Không chọn
+메모 고치기|Edit memo|修改便签|メモを直す|Sửa ghi chú
+결과를 메모로 저장|Save result as a memo|将结果保存为便签|結果をメモに保存|Lưu kết quả vào ghi chú
+화면 아래 메모하기|“Write a memo” at the bottom of the screen|屏幕下方的“写便签”|画面下の「メモする」|Nút “Ghi chú” ở cuối màn hình
 신청 현황|Applications|申请情况|申請状況|Tình trạng đơn
 단계|Stage|阶段|段階|Giai đoạn
 새 메모|New memo|新便签|新しいメモ|Ghi chú mới
@@ -2409,13 +2524,13 @@ const TP=[[/^(.+) 신청 방법$/,'How to apply: $1','$1：申请方法','$1：�
 [/^다음: (.+)$/,'Next: $1','下一步：$1','次：$1','Tiếp theo: $1'],[/^(\d+)[개곳] 더 보기$/,'Show $1 more','再看$1个','あと$1件を見る','Xem thêm $1'],[/^제공기관 (\d+)곳$/,'$1 providers','$1家机构','提供機関$1か所','$1 nơi cung cấp'],
 [/^(.+) 제공기관 (\d+)곳$/,'$1: $2 providers','$1：$2家机构','$1：提供機関$2か所','$1: $2 nơi cung cấp'],[/^(\d+)개를 찾았습니다\.$/,'$1 found.','找到$1项。','$1件見つかりました。','Tìm thấy $1.'],[/^(.+) (\d+)가지$/,'$1: $2','$1：$2项','$1：$2件','$1: $2'],
 [/^(.+) 상담 창구$/,'$1 help desk','$1 咨询窗口','$1 相談窓口','$1: quầy tư vấn'],[/^(.+) 장애인복지 상담$/,'$1: disability welfare','$1 残疾人福利咨询','$1 障害者福祉相談','$1: tư vấn phúc lợi'],[/^(.+)청$/,'$1 Office','$1厅','$1庁','UBND $1'],[/^(.+)에서 받을 수 있는 서비스$/,'Services in $1','$1可享受的服务','$1で受けられるサービス','Dịch vụ tại $1'],[/^(.+) 서비스 보기$/,'See services: $1','查看$1的服务','$1のサービスを見る','Xem dịch vụ $1'],
-[/^동 중심에서 약 (.+)$/,'about $1 away','距洞中心约$1','洞の中心から約$1','cách khoảng $1'],[/^특수학급 (\d+)$/,'special classes: $1','特殊班$1个','特別支援学級$1','số lớp đặc biệt: $1'],[/^관할: (.+)$/,'Covers: $1','管辖：$1','管轄：$1','Phụ trách: $1'],[/^지원: (.+)$/,'Levels: $1','支援：$1','対象：$1','Cấp: $1'],[/^할 일 (\d+)개 중 (\d+)개 완료$/,'$2 of $1 done','$1项中已完成$2项','$1件中$2件完了','Xong $2/$1'],[/^(\d+)개 중 (\d+)개 완료$/,'$2 of $1 done','$1项中已完成$2项','$1件中$2件完了','Xong $2/$1'],[/^할 일 (\d+\/\d+)$/,'To do $1','待办 $1','すること $1','Việc $1'],[/^기록 (\d+)건$/,'$1 records','记录$1条','記録$1件','$1 ghi chép'],
+[/^동 중심에서 약 (.+)$/,'about $1 away','距洞中心约$1','洞の中心から約$1','cách khoảng $1'],[/^특수학급 (\d+)$/,'special classes: $1','特殊班$1个','特別支援学級$1','số lớp đặc biệt: $1'],[/^관할: (.+)$/,'Covers: $1','管辖：$1','管轄：$1','Phụ trách: $1'],[/^지원: (.+)$/,'Levels: $1','支援：$1','対象：$1','Cấp: $1'],[/^할 일 (\d+)개 중 (\d+)개 완료$/,'$2 of $1 done','$1项中已完成$2项','$1件中$2件完了','Xong $2/$1'],[/^(\d+)개 중 (\d+)개 완료$/,'$2 of $1 done','$1项中已完成$2项','$1件中$2件完了','Xong $2/$1'],[/^할 일 (\d+\/\d+)$/,'To do $1','待办 $1','すること $1','Việc $1'],[/^메모 (\d+)건$/,'$1 memos','便签$1条','メモ$1件','$1 ghi chú'],
 [/^부산 장애인복지관 (\d+)곳$/,'$1 welfare centers in Busan','釜山残疾人福利馆$1家','釜山の障害者福祉館$1か所','$1 TT phúc lợi ở Busan'],[/^(.+) 찾기$/,'Find: $1','查找：$1','探す：$1','Tìm: $1'],[/^(.+)의 길, 함께 합니다$/,'Walking the path with $1','与$1一起走的路','$1の道、一緒に歩みます','Đồng hành cùng $1'],[/^지금 (.+?)이?의 발걸음$/,'$1: next steps','$1现在的脚步','$1の今の歩み','Bước đi của $1'],[/^(.+) (\d+)$/,'$1 $2','$1 $2','$1 $2','$1 $2']];
 function T(s,d=0,part=0){if(!HG.test(s))return s;let r=TD[s]||CA[s];if(r)return r;if(d>3)return null;const i=LI.indexOf(LANG);
 for(const p of TP){const m=p[0].exec(s);if(!m)continue;const nk=/길, 함께|발걸음/.test(p[0].source),a=m.slice(1).map(x=>T(x,d+1)||(nk?x:null));if(a.includes(null))continue;return p[i].replace(/\$(\d)/g,(_,n)=>a[n-1])}
 if(s.includes(', ')&&!/[.?!]/.test(s)){const a=s.split(', ').map(x=>TD[x]);if(a.every(Boolean))return a.join(', ')}if(s.includes(' · ')){const a=s.split(' · ').map(x=>T(x,d+1));if(!a.includes(null))return a.join(' · ');if(part&&a.some(x=>x!==null)){const o=s.split(' · ');return a.map((x,j)=>x??o[j]).join(' · ')}}return null}
-const TSK='script,style,textarea,.logo,#bar b,.pre,.memo,#langs,#lnote',TNO='#side,#bar,#hits,.nl,.kmap,#nsvg,dialog,#toast,.memos,.hero h1,.go b,.wf,.org>p.s';
-const tOK=()=>!toff&&!/^#(record|memo|scrap|talk|ask|admin|backup|search)|-log$/.test(location.hash);
+const TSK='script,style,textarea,.logo,#bar b,.bz,.pre,.mx,.sheet,#langs,#lnote',TNO='#side,#bar,#hits,.nl,.kmap,#nsvg,dialog,#toast,.memos,.hero h1,.go b,.wf,.org>p.s';
+const tOK=()=>!toff&&!/^#(record|memo|scrap|talk|ask|admin|backup|search|print)/.test(location.hash);
 function trAll(){if(LANG==='ko')return;const w=document.createTreeWalker(document.body,4),l=[];let n;while(n=w.nextNode())if(n.__ko!==undefined&&n.data===n.__tr||HG.test(n.data))l.push(n);const ok=tOK(),nk=P().nick;
 for(const n of l){const e=n.parentElement;if(!e||e.closest(TSK))continue;if(n.data!==n.__tr)n.__ko=n.data;const k=n.__ko.trim();if(e.tagName==='OPTION'&&!e.hasAttribute('value'))e.setAttribute('value',k);const t=T(k,0,!!e.closest('.nl'));
 if(t!==null){const x=n.__ko.replace(k,()=>t);if(n.data!==x){n.data=x}n.__tr=x}else if(ok&&k.length<=600&&!TB.has(k)&&!e.closest(TNO)&&!(nk!=='우리 아이'&&k.includes(nk)))TQ.add(k)}
@@ -2425,7 +2540,7 @@ if(TQ.size){clearTimeout(tqT);tqT=setTimeout(tSend,250)}}
 async function tSend(){const L=LANG;while(TQ.size&&!toff&&L===LANG){const t=[];let c=0;for(const x of TQ){if(t.length>=60||c+x.length>4500)break;t.push(x);c+=x.length;TQ.delete(x);TB.add(x)}
 try{const j=await api({a:'tr',l:L,t});if(L!==LANG)return;(j.items||[]).forEach((x,i)=>{if(x)CA[t[i]]=x});lset('a2z-tr-'+L,JSON.stringify({d:today(),m:CA}));trAll();btnRows()}catch(e){toff=e!=='busy'}}}
 let lgOn=false;
-function langBar(){$('langs').innerHTML=`<button data-a="langs" class="lgb" aria-expanded="${lgOn}"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6.6"/><path d="M1.4 8h13.2M8 1.4c4 4 4 9.200 0 13.200M8 1.400c-4 4-4 9.200 0 13.200"/></svg>${LANG==='ko'?'<span>외국어 Language</span>':LG[LANG]}</button>`+(lgOn?LI:[]).map(k=>`<button data-a="lang" data-l="${k}" lang="${k}" aria-pressed="${k===LANG}">${LG[k]}</button>`).join('');$('lnote').innerHTML=LNOTE[LANG]?`${LNOTE[LANG]} <a href="tel:15771366">1577-1366</a>`:'';$('lnote').hidden=!LNOTE[LANG];document.documentElement.lang=LANG==='zh'?'zh-CN':LANG}
+function langBar(){$('langs').innerHTML=`<button data-a="big" class="bz" aria-label="큰 글자" aria-pressed="${BIG}">가+ 큰 글자</button><button data-a="langs" class="lgb" aria-expanded="${lgOn}"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6.6"/><path d="M1.4 8h13.2M8 1.4c4 4 4 9.200 0 13.200M8 1.400c-4 4-4 9.200 0 13.200"/></svg>${LANG==='ko'?'<span class="l2"><span>외국어</span> <span>Language</span></span>':LG[LANG]}</button>`+(lgOn?LI:[]).map(k=>`<button data-a="lang" data-l="${k}" lang="${k}" aria-pressed="${k===LANG}">${LG[k]}</button>`).join('');$('lnote').innerHTML=LNOTE[LANG]?`${LNOTE[LANG]} <a href="tel:15771366">1577-1366</a>`:'';$('lnote').hidden=!LNOTE[LANG];document.documentElement.lang=LANG==='zh'?'zh-CN':LANG}
 function setLang(l,first){lgOn=false;const w=document.createTreeWalker(document.body,4);let n;while(n=w.nextNode())if(n.__ko!==undefined){n.data=n.__ko;delete n.__ko;delete n.__tr}document.querySelectorAll('*').forEach(e=>{if(e.__at){for(const a in e.__at)e.setAttribute(a,e.__at[a]);delete e.__at}});
 LANG=LG[l]?l:'ko';if(!first)lset('a2z-lang',LANG);TD={};CA={};TQ.clear();TB.clear();toff=false;if(LANG!=='ko'){const i=LI.indexOf(LANG);for(const r of TDT.split('\n')){const a=r.split('|');if(a.length===5)TD[a[0]]=a[i]}try{const c=JSON.parse(lget('a2z-tr-'+LANG)||'{}');if(c.d===today())CA=c.m||{}}catch(e){}}
 langBar();render();trAll()}
@@ -2433,7 +2548,7 @@ langBar();render();trAll()}
 const rowN=r=>[...r.children].filter(x=>x.offsetWidth&&!x.matches('.brk')).map(x=>x.offsetTop+x.offsetHeight/2).sort((a,b)=>a-b).reduce((n,y,i,a)=>n+(!i||y-a[i-1]>18),0);
 function btnRows(){main.querySelectorAll('.row').forEach(r=>{const c=r.querySelector(':scope>.call'),k=r.querySelector(':scope>.brk');if(!c||r.children.length<3||!r.offsetWidth||k&&r.dataset.w===r.offsetWidth+':'+r.textContent.length)return;k?.remove();r.dataset.w=r.offsetWidth+':'+r.textContent.length;const n=rowN(r),i=document.createElement('i');i.className='brk';c.after(i);if(n<2||rowN(r)>n)i.classList.add('off')})}
 /* 휴대전화 줄바꿈: 한국어 안내글이 두 줄을 넘으면 줄 수는 그대로 두고 쉼표·말마디 뒤에서 줄을 바꿉니다. 넓은 화면과 다른 언어에는 쓰지 않습니다 */
-const MBL='p,li,h1,h2,h3,h4,label>span,summary b,.amt,.s',MBX='.pre,.memo,textarea,svg,.map,.kmap,#nsvg,button,a.b,.call,.tabs,.chips',MBK0=()=>new WeakMap();let MBK=MBK0();
+const MBL='p,li,h1,h2,h3,h4,label>span,summary b,.amt,.s',MBX='.pre,.memo,.sheet,textarea,svg,.map,.kmap,#nsvg,button,a.b,.call,.tabs,.chips',MBK0=()=>new WeakMap();let MBK=MBK0();
 function mbCost(a,b){if(/^[·,)]/.test(b))return 900;if(/[,:;”]$|·$/.test(a))return a.length>1&&/[^ ]·$/.test(a)?30:0;if(/^\(/.test(b))return 4;
 if(/^(수|것|곳|때|뿐|데|줄|적|등|만큼|이상|이하|안에|안팎)[을를이가은는도만에의과와로]?(인지|입니다|부터|까지|마다)?(?![가-힣])/.test(b))return 75;if(/\d(만|천|백|억)?$/.test(a))return 60;
 if(/^(수|한|두|세|네|이|그|저|각|매|첫|몇|꼭|더|안|못|잘|가장|다른|새|모든|바로|약|월|최대|만|제|내|우리|및|또는|함께|다시|먼저|아주|쉴|볼|할|쓸)$/.test(a))return 60;
@@ -2443,7 +2558,7 @@ if(/(에서|에게|으로|[가-힣]{2,}(에|로|은|는|도))$/.test(a)&&!/(하�
 if(/의$/.test(a))return 45;if(/[가-힣]나$/.test(a))return 10;if(/(을|를|이|가|와|과|고|서|면)$/.test(a))return 20;
 const c=a.charCodeAt(a.length-1)-44032;return c>=0&&c<11172&&(c%28===4||c%28===8)?36:27}
 function mbOff(e){e.querySelectorAll('br.mb').forEach(b=>{const p=b.parentNode;b.remove();p.normalize()})}
-function mbreak(){const on=innerWidth<680&&LANG==='ko';if(!on)MBK=MBK0();document.querySelectorAll('main,#dlg').forEach(R=>{if(!on){mbOff(R);return}
+function mbreak(){const on=innerWidth<680&&LANG==='ko'&&!BIG;if(!on)MBK=MBK0();document.querySelectorAll('main,#dlg').forEach(R=>{if(!on){mbOff(R);return}
 const todo=[];R.querySelectorAll(MBL).forEach(e=>{if(!e.offsetWidth||e.closest(MBX)||e.querySelector(MBL+',div,ul,ol,button,input,.b'))return;const c=getComputedStyle(e);if(/flex|grid/.test(c.display)||c.display==='inline')return;
 const k=innerWidth+'|'+e.parentElement.clientWidth+'|'+e.textContent.length+'|'+c.fontSize;if(MBK.get(e)===k&&e.__f===document.fonts?.status)return;MBK.set(e,k);e.__f=document.fonts?.status;todo.push(e)});
 todo.forEach(mbOff);const put=[];
@@ -2465,6 +2580,7 @@ put.sort((a,b)=>b.o-a.o).forEach(x=>{const b=document.createElement('br');b.clas
 let rzT;addEventListener('resize',()=>{clearTimeout(rzT);rzT=setTimeout(()=>{btnRows();mbreak()},150)});document.addEventListener('toggle',()=>{btnRows();mbreak()},true);document.fonts?.ready.then(()=>{main.querySelectorAll('.brk').forEach(x=>x.remove());btnRows();mbreak()});
 new MutationObserver((ms,o)=>{for(const m of ms)m.addedNodes.forEach(lines);folds();trAll();btnRows();mbreak();o.takeRecords()}).observe(document.body,{childList:true,subtree:true});
 if(/\.github\.io$/.test(location.hostname)){const im=new Image;im.alt='오늘 방문자 수';im.src='https://hits.sh/'+location.hostname+location.pathname.replace(/\/(index\.html)?$/,'')+'.svg?view=today-total&style=flat-square&label='+encodeURIComponent('오늘 / 전체')+'&color=2f2145&labelColor=c93a1c';$('visits').append('방문자 수',im)}else $('visits').textContent='방문자 수는 GitHub 주소에서 표시됩니다.';
+setBig(lget('a2z-big')==='1');
 setLang(new URLSearchParams(location.search).get('lang')||lget('a2z-lang')||'ko',1);
 }
 </script>
