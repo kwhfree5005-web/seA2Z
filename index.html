@@ -1309,7 +1309,7 @@ const GEO={"m":[[1958.82151, 0.75884], [-0.66365, -1533.63299], [-252260.77793, 
 /* ===== 내용(제도 안내). 금액·기준이 바뀌면 이 부분만 고치면 됩니다 ===== */
 const BASE='2026년 12월 확인';
 /* 항목별 확인 날짜: 다시 확인한 항목만 여기에 적습니다. 예: kid:'2027년 1월 확인'. 적지 않은 항목은 위 BASE 날짜로 보입니다 */
-const CHK={};
+const CHK=Object.fromEntries(['pension','actv','jobs','therapy','indp'].map(k=>[k,'2026년 12월 26일 확인']));
 const L={
 grow:['부산육아종합지원센터 우리아이 성장지킴이','https://busan.childcare.go.kr/lbusan/d3_20000/d3_20036.jsp','무료 발달검사와 해석상담'],
 penv:['부산 순회교육 안내','https://www.pen.go.kr/main/cm/cntnts/cntntsView.do?mi=31796&cntntsId=397','신청 절차와 센터별 전화'],
@@ -1441,7 +1441,7 @@ lk:['bss','work','kead','koddi','adiga'],tp:['진로 상담','현장실습','견
 {id:'adult',n:'성인기 생활·복지',m:'성인기',age:'만 18세~',lead:'낮 활동, 소득, 살 곳, 의사결정 지원을 하나씩 챙깁니다.',
 info:[['복지관 이용과 시설 입소는 다릅니다',`<ul><li>장애인복지관: 집에서 다니며 상담·교육·여가를 이용</li><li>주간이용시설·주간활동서비스: 낮 시간에 활동</li><li>공동생활가정: 소수가 함께 살며 자립을 준비</li><li>거주시설: 생활하며 돌봄을 받음</li></ul>`],
 ['거주시설 입소 순서',`<ul><li>구·군에 입소 가능 여부 확인</li><li>주민센터에 서비스 신청</li><li>국민연금공단이 방문해 종합조사</li><li>구·군이 판단해 결과 안내</li></ul>`],
-['자립을 준비한다면','장애인의 지역사회 자립과 주거 전환을 지원하는 법이 2027년 3월에 시행될 예정입니다. 부산의 자립지원 사업은 구·군청 장애인복지 담당에 물어보세요.'],
+['자립을 준비한다면','장애인의 지역사회 자립과 주거 전환을 지원하는 법이 2027년 3월 19일부터 시행됩니다. 부산의 자립지원 사업은 구·군청 장애인복지 담당에 물어보세요.'],
 ['부모 이후를 준비하기','공공후견(만 19세 이상)과 재산관리지원서비스를 알아보고, 아이의 하루·건강·좋아하는 것을 정리해 두세요. 이 사이트의 기록도 그대로 인계 자료가 됩니다.']],
 ck:['낮 활동 기관 알아보기','장애인연금·장애수당 확인하기','활동지원 다시 확인하기','개인별지원계획 신청하기','살 곳에 대한 본인의 뜻 나누기','후견·재산관리 상담하기'],
 lk:['broso','bsw','liv','act','bokjiro'],tp:['기관 방문','상담','신청','생활 기록'],tpl:'기관 이름:\n이용 시간·비용·대기:\n하루 활동:\n본인의 뜻:\n확인할 점:'}];
@@ -2096,7 +2096,7 @@ bload(){B.ready=false;render();loadB()},af(e,d){AF=d.k;render()},mset:(e,d)=>bDo
 menu:()=>menu(!$('side').classList.contains('on')),close:()=>dlg.close(),undo(){if(undo){db=norm(JSON.parse(undo));undo=null;store();$('toast').hidden=true;render()}},
 prof:()=>{menu(false);profAsk()},'p-new':()=>{menu(false);profAsk(true)},use(e,d){const sd=!!document.activeElement?.closest('.bks');menu(false);if(d.id===db.cur&&!MG)return;MG=false;WP='';db.cur=d.id;F={age:'',r:'',i:''};mAge=null;store();dlg.close();render();if(sd)$('sidein').querySelector('.bks [aria-pressed=true]')?.focus({preventScroll:true});toast(P().nick+' 기록장을 열었습니다')},
 'p-del'(e,d){const p=db.ps.find(x=>x.id===d.id);if(!p)return;menu(false);ask(`‘${esc(p.nick)}’ 기록장을 지울까요?`,`<p><b>메모 ${p.memos.length} · 스크랩 ${p.scraps.length}</b></p><p>이 기록장의 모든 내용이 지워집니다.</p><p>필요하면 먼저 백업하세요.</p>${db.ps.length<2?'<p>기록장이 하나뿐이라, 지우면 빈 기록장으로 새로 시작합니다.</p>':''}`,()=>withUndo('기록장을 지웠습니다',()=>{const c=p.id===db.cur;db.ps=db.ps.filter(x=>x.id!==p.id);if(!db.ps.length)db.ps.push(newP('우리 아이'));if(!db.ps.some(x=>x.id===db.cur))db.cur=db.ps[0].id;MX.delete(p.id);if(WP===p.id)WP='';if(db.ps.length<2)MG=false;if(c){F={age:'',r:'',i:''};mAge=null}}),'지우기');dlg.querySelector('[data-a=close]').focus()},
-notice(){ask('이용 안내',`<ul style="padding-left:1.2em"><li>${BASE} 자료를 바탕으로 정리한 안내입니다.</li><li>행정기관의 공식 사이트가 아닙니다.</li><li>금액과 기준은 해마다 달라지므로 신청 전에 접수 기관에 확인하세요.</li><li>복지 상담은 국번 없이 ${phT('129',1)} 입니다.</li><li>내 기록과 메모는 이 기기에만 저장되고, 질문과 정보교류에 올린 글만 관리자의 저장소로 보내집니다.</li></ul><h3 style="margin-top:14px">정보 점검</h3><ul style="padding-left:1.2em"><li>바뀌기 쉬운 금액·기준·날짜를 매월 1일에 점검합니다.</li><li>최근 점검은 2026년 12월 26일이고, 주요 지원부터 보았습니다.</li><li>모든 항목을 매달 확인하는 것은 아닙니다.</li></ul><h3 style="margin-top:14px">2027년에 달라지는 지원</h3><ul style="padding-left:1.2em"><li>장애아가족 양육지원은 연 1,200시간에서 1,320시간으로 늘어납니다.</li><li>양육지원 무료 기준(4인 가구)은 월 약 831만 6천 원 이하가 됩니다.</li><li>장애인일자리는 전일제 월 223만 6천 원, 복지일자리 월 59만 9천 원입니다.</li><li>장애인활동지원은 시간당 단가가 4% 오릅니다.</li><li>장애인연금은 7월부터 옛 3급 단일장애까지 넓어질 예정입니다.</li></ul>`,()=>{},'닫기');dlg.querySelector('[data-a=close]').remove();dlg.querySelector('.b.p').focus()},
+notice(){ask('이용 안내',`<ul style="padding-left:1.2em"><li>${BASE} 자료를 바탕으로 정리한 안내입니다.</li><li>행정기관의 공식 사이트가 아닙니다.</li><li>금액과 기준은 해마다 달라지므로 신청 전에 접수 기관에 확인하세요.</li><li>복지 상담은 국번 없이 ${phT('129',1)} 입니다.</li><li>내 기록과 메모는 이 기기에만 저장되고, 질문과 정보교류에 올린 글만 관리자의 저장소로 보내집니다.</li></ul><h3 style="margin-top:14px">정보 점검</h3><ul style="padding-left:1.2em"><li>바뀌기 쉬운 금액·기준·날짜를 매월 1일에 점검합니다.</li><li>최근 점검은 2026년 12월 26일이고, 주요 지원과 일부 전화번호를 보았습니다.</li><li>모든 항목을 매달 확인하는 것은 아닙니다.</li></ul><h3 style="margin-top:14px">2027년에 달라지는 지원</h3><ul style="padding-left:1.2em"><li>장애아가족 양육지원은 연 1,200시간에서 1,320시간으로 늘어납니다.</li><li>양육지원 무료 기준(4인 가구)은 월 약 831만 6천 원 이하가 됩니다.</li><li>장애인일자리는 전일제 월 223만 6천 원, 복지일자리 월 59만 9천 원입니다.</li><li>장애인활동지원은 시간당 단가가 4% 오릅니다.</li><li>장애인연금은 7월부터 옛 3급 단일장애까지 넓어질 예정입니다.</li></ul>`,()=>{},'닫기');dlg.querySelector('[data-a=close]').remove();dlg.querySelector('.b.p').focus()},
 stmore(){stAll=!stAll;render();document.querySelector('[data-a=stmore]')?.focus({preventScroll:true})},
 langs(){lgOn=!lgOn;langBar();document.querySelector('.lgb').focus()},
 admout(){B.adm=false;B.pw='';B.all=[];render();scrollTo(0,0)},
@@ -2535,6 +2535,7 @@ TV 수신료 면제|TV license fee exemption|免除电视收视费|テレビ受�
 틀린 정보 알리기|Report wrong information|反馈错误信息|間違いを知らせる|Báo thông tin sai
 어떤 점이 다른가요?|What is wrong?|哪里不对？|どこが違いますか？|Sai ở điểm nào?
 예: 전화번호가 바뀌었어요|e.g. The phone number has changed|例：电话号码变了|例：電話番号が変わりました|VD: Số điện thoại đã đổi
+2026년 12월 26일 확인|Checked December 26, 2026|2026年12月26日确认|2026年12月26日確認|Kiểm tra ngày 26/12/2026
 2026년 12월 확인|Checked December 2026|2026年12月确认|2026年12月確認|Kiểm tra tháng 12/2026
 병원, 학교, 주민센터에 가져갈 내용을 한 장에 모읍니다.|Gather what to bring to the clinic, school or community center on one page.|把要带去医院、学校、居民中心的内容汇总到一页。|病院、学校、住民センターに持っていく内容を1枚にまとめます。|Gom nội dung mang đến bệnh viện, trường học, trung tâm vào một trang.
 오늘 물어볼 것|Questions for today|今天要问的问题|今日聞きたいこと|Điều cần hỏi hôm nay
@@ -2624,7 +2625,7 @@ A4 한 장에 들어갑니다.|Fits on one A4 page.|可放入一张A4纸。|A4�
 본 사이트의 정보는 매월 1일 자동으로 업데이트 됩니다.|Information on this site is updated automatically on the 1st of each month.|本网站的信息于每月1日自动更新。|本サイトの情報は毎月1日に自動で更新されます。|Thông tin trên trang này được tự động cập nhật vào ngày 1 hằng tháng.
 정보 점검|Information checks|信息核查|情報の点検|Kiểm tra thông tin
 바뀌기 쉬운 금액·기준·날짜를 매월 1일에 점검합니다.|Amounts, rules and dates that change often are checked on the 1st of each month.|每月1日核查容易变动的金额、标准和日期。|変わりやすい金額・基準・日付を毎月1日に点検します。|Số tiền, tiêu chuẩn và ngày dễ thay đổi được kiểm tra vào ngày 1 hằng tháng.
-최근 점검은 2026년 12월 26일이고, 주요 지원부터 보았습니다.|Last check: December 26, 2026, covering major support first.|最近一次核查为2026年12月26日，先核查了主要支援项目。|直近の点検は2026年12月26日で、主な支援から確認しました。|Lần kiểm tra gần nhất: 26/12/2026, ưu tiên các hỗ trợ chính.
+최근 점검은 2026년 12월 26일이고, 주요 지원과 일부 전화번호를 보았습니다.|Last check: December 26, 2026, covering major support and some phone numbers.|最近一次核查为2026年12月26日，核查了主要支援项目和部分电话号码。|直近の点検は2026年12月26日で、主な支援と一部の電話番号を確認しました。|Lần kiểm tra gần nhất: 26/12/2026, gồm các hỗ trợ chính và một số số điện thoại.
 모든 항목을 매달 확인하는 것은 아닙니다.|Not every item is checked every month.|并非每月核查所有项目。|すべての項目を毎月確認するわけではありません。|Không phải mục nào cũng được kiểm tra hằng tháng.
 2027년에 달라지는 지원|Support changing in 2027|2027年有变化的支援|2027年に変わる支援|Hỗ trợ thay đổi năm 2027
 장애아가족 양육지원은 연 1,200시간에서 1,320시간으로 늘어납니다.|Family care support for disabled children rises from 1,200 to 1,320 hours a year.|残疾儿童家庭养育支援从每年1,200小时增至1,320小时。|障害児家族の養育支援は年1,200時間から1,320時間に増えます。|Hỗ trợ chăm sóc gia đình có trẻ khuyết tật tăng từ 1.200 lên 1.320 giờ/năm.
