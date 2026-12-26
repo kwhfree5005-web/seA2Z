@@ -1344,7 +1344,7 @@ edu:['에듀에이블','https://www.eduable.net','장애학생 학습·진로 �
 law:['특수교육법 원문','https://www.law.go.kr/법령/장애인등에대한특수교육법','국가법령정보센터'],
 easy:['찾기쉬운 생활법령: 장애인 교육','https://www.easylaw.go.kr/CSP/CsmMain.laf?csmSeq=1288','법을 쉬운 말로 풀이'],
 maj:['부산 마중물카드','https://busan.majungmul.or.kr/main/aboutInit.do','치료지원 포인트 조회'],
-work:['장애인 고용포털','https://www.worktogether.or.kr','채용·훈련 정보'],
+work:['고용24','https://www.work24.go.kr','온라인 구인·구직'],
 kead:['한국장애인고용공단','https://www.kead.or.kr','취업지원·발달장애인훈련센터'],
 koddi:['한국장애인개발원','https://www.koddi.or.kr','장애인일자리·채용 정보'],
 broso:['부산장애아동·발달장애인지원센터','https://www.broso.or.kr/busan','개인별지원계획·가족 상담'],
@@ -2095,7 +2095,7 @@ bload(){B.ready=false;render();loadB()},af(e,d){AF=d.k;render()},mset:(e,d)=>bDo
 menu:()=>menu(!$('side').classList.contains('on')),close:()=>dlg.close(),undo(){if(undo){db=norm(JSON.parse(undo));undo=null;store();$('toast').hidden=true;render()}},
 prof:()=>{menu(false);profAsk()},'p-new':()=>{menu(false);profAsk(true)},use(e,d){const sd=!!document.activeElement?.closest('.bks');menu(false);if(d.id===db.cur&&!MG)return;MG=false;WP='';db.cur=d.id;F={age:'',r:'',i:''};mAge=null;store();dlg.close();render();if(sd)$('sidein').querySelector('.bks [aria-pressed=true]')?.focus({preventScroll:true});toast(P().nick+' 기록장을 열었습니다')},
 'p-del'(e,d){const p=db.ps.find(x=>x.id===d.id);if(!p)return;menu(false);ask(`‘${esc(p.nick)}’ 기록장을 지울까요?`,`<p><b>메모 ${p.memos.length} · 스크랩 ${p.scraps.length}</b></p><p>이 기록장의 모든 내용이 지워집니다.</p><p>필요하면 먼저 백업하세요.</p>${db.ps.length<2?'<p>기록장이 하나뿐이라, 지우면 빈 기록장으로 새로 시작합니다.</p>':''}`,()=>withUndo('기록장을 지웠습니다',()=>{const c=p.id===db.cur;db.ps=db.ps.filter(x=>x.id!==p.id);if(!db.ps.length)db.ps.push(newP('우리 아이'));if(!db.ps.some(x=>x.id===db.cur))db.cur=db.ps[0].id;MX.delete(p.id);if(WP===p.id)WP='';if(db.ps.length<2)MG=false;if(c){F={age:'',r:'',i:''};mAge=null}}),'지우기');dlg.querySelector('[data-a=close]').focus()},
-notice(){ask('이용 안내',`<ul style="padding-left:1.2em"><li>${BASE} 자료를 바탕으로 정리한 안내입니다.</li><li>행정기관의 공식 사이트가 아닙니다.</li><li>금액과 기준은 해마다 달라지므로 신청 전에 접수 기관에 확인하세요.</li><li>복지 상담은 국번 없이 ${phT('129',1)} 입니다.</li><li>내 기록과 메모는 이 기기에만 저장되고, 질문과 정보교류에 올린 글만 관리자의 저장소로 보내집니다.</li></ul><h3 style="margin-top:14px">정보 점검</h3><ul style="padding-left:1.2em"><li>바뀌기 쉬운 금액·기준·날짜를 매월 1일에 점검합니다.</li><li>최근 점검은 2026년 12월 26일이고, 주요 지원과 일부 전화번호를 보았습니다.</li><li>모든 항목을 매달 확인하는 것은 아닙니다.</li></ul><h3 style="margin-top:14px">2027년에 달라지는 지원</h3><ul style="padding-left:1.2em"><li>장애아가족 양육지원은 연 1,200시간에서 1,320시간으로 늘어납니다.</li><li>양육지원 무료 기준(4인 가구)은 월 약 831만 6천 원 이하가 됩니다.</li><li>장애인일자리는 전일제 월 223만 6천 원, 복지일자리 월 59만 9천 원입니다.</li><li>장애인활동지원은 시간당 단가가 4% 오릅니다.</li><li>장애인연금은 7월부터 옛 3급 단일장애까지 넓어질 예정입니다.</li></ul>`,()=>{},'닫기');dlg.querySelector('[data-a=close]').remove();dlg.querySelector('.b.p').focus()},
+notice(){ask('이용 안내',`<ul style="padding-left:1.2em"><li>${BASE} 자료를 바탕으로 정리한 안내입니다.</li><li>행정기관의 공식 사이트가 아닙니다.</li><li>금액과 기준은 해마다 달라지므로 신청 전에 접수 기관에 확인하세요.</li><li>복지 상담은 국번 없이 ${phT('129',1)} 입니다.</li><li>내 기록과 메모는 이 기기에만 저장되고, 질문과 정보교류에 올린 글만 관리자의 저장소로 보내집니다.</li></ul><h3 style="margin-top:14px">정보 점검</h3><ul style="padding-left:1.2em"><li>바뀌기 쉬운 금액·기준·날짜를 매월 1일에 점검합니다.</li><li>최근 점검은 2026년 12월 26일이고, 주요 지원과 일부 전화번호, 링크를 보았습니다.</li><li>모든 항목을 매달 확인하는 것은 아닙니다.</li></ul><h3 style="margin-top:14px">2027년에 달라지는 지원</h3><ul style="padding-left:1.2em"><li>장애아가족 양육지원은 연 1,200시간에서 1,320시간으로 늘어납니다.</li><li>양육지원 무료 기준(4인 가구)은 월 약 831만 6천 원 이하가 됩니다.</li><li>장애인일자리는 전일제 월 223만 6천 원, 복지일자리 월 59만 9천 원입니다.</li><li>장애인활동지원은 시간당 단가가 4% 오릅니다.</li><li>장애인연금은 7월부터 옛 3급 단일장애까지 넓어질 예정입니다.</li></ul>`,()=>{},'닫기');dlg.querySelector('[data-a=close]').remove();dlg.querySelector('.b.p').focus()},
 stmore(){stAll=!stAll;render();document.querySelector('[data-a=stmore]')?.focus({preventScroll:true})},
 langs(){lgOn=!lgOn;langBar();document.querySelector('.lgb').focus()},
 admout(){B.adm=false;B.pw='';B.all=[];render();scrollTo(0,0)},
@@ -2624,7 +2624,9 @@ A4 한 장에 들어갑니다.|Fits on one A4 page.|可放入一张A4纸。|A4�
 본 사이트의 정보는 매월 1일 자동으로 업데이트 됩니다.|Information on this site is updated automatically on the 1st of each month.|本网站的信息于每月1日自动更新。|本サイトの情報は毎月1日に自動で更新されます。|Thông tin trên trang này được tự động cập nhật vào ngày 1 hằng tháng.
 정보 점검|Information checks|信息核查|情報の点検|Kiểm tra thông tin
 바뀌기 쉬운 금액·기준·날짜를 매월 1일에 점검합니다.|Amounts, rules and dates that change often are checked on the 1st of each month.|每月1日核查容易变动的金额、标准和日期。|変わりやすい金額・基準・日付を毎月1日に点検します。|Số tiền, tiêu chuẩn và ngày dễ thay đổi được kiểm tra vào ngày 1 hằng tháng.
-최근 점검은 2026년 12월 26일이고, 주요 지원과 일부 전화번호를 보았습니다.|Last check: December 26, 2026, covering major support and some phone numbers.|最近一次核查为2026年12月26日，核查了主要支援项目和部分电话号码。|直近の点検は2026年12月26日で、主な支援と一部の電話番号を確認しました。|Lần kiểm tra gần nhất: 26/12/2026, gồm các hỗ trợ chính và một số số điện thoại.
+최근 점검은 2026년 12월 26일이고, 주요 지원과 일부 전화번호, 링크를 보았습니다.|Last check: December 26, 2026, covering major support and some phone numbers and links.|最近一次核查为2026年12月26日，核查了主要支援项目和部分电话号码、链接。|直近の点検は2026年12月26日で、主な支援と一部の電話番号・リンクを確認しました。|Lần kiểm tra gần nhất: 26/12/2026, gồm các hỗ trợ chính và một số số điện thoại, liên kết.
+고용24|Work24 (Goyong24)|雇佣24|雇用24|Goyong24 (Work24)
+온라인 구인·구직|Online job search and hiring|在线招聘·求职|オンライン求人・求職|Tìm việc và tuyển dụng trực tuyến
 모든 항목을 매달 확인하는 것은 아닙니다.|Not every item is checked every month.|并非每月核查所有项目。|すべての項目を毎月確認するわけではありません。|Không phải mục nào cũng được kiểm tra hằng tháng.
 2027년에 달라지는 지원|Support changing in 2027|2027年有变化的支援|2027年に変わる支援|Hỗ trợ thay đổi năm 2027
 장애아가족 양육지원은 연 1,200시간에서 1,320시간으로 늘어납니다.|Family care support for disabled children rises from 1,200 to 1,320 hours a year.|残疾儿童家庭养育支援从每年1,200小时增至1,320小时。|障害児家族の養育支援は年1,200時間から1,320時間に増えます。|Hỗ trợ chăm sóc gia đình có trẻ khuyết tật tăng từ 1.200 lên 1.320 giờ/năm.
