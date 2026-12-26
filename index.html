@@ -1701,7 +1701,7 @@ const kl=none?[]:nearList().filter(x=>x.o[6]);kl.forEach(x=>fit.extend(new K.Lat
 if(none||N.i<0&&kl.length&&(N.all||N.c||!d)){kM.setBounds(fit);if(kM.getLevel()<4)kM.setLevel(4);if(none&&kM.getLevel()>9)kM.setLevel(9)}
 for(const x of kl){const b=document.createElement('button');b.className='kdot'+(x.i===N.i?' on':'');b.style.background=NC[x.o[0]][1];b.title=b.ariaLabel=x.o[1];b.dataset.a='npick';b.dataset.i=x.i;if(x.i===N.i)b.textContent=x.o[1];new K.CustomOverlay({map:kM,position:new K.LatLng(x.o[6],x.o[7]),content:b,zIndex:x.i===N.i?9:1,clickable:true})}}catch(e){box.innerHTML=nmap(gi()<0?[]:nearList());delete box.dataset.k}}
 /* ===== 부산 지원기관 ===== */
-const OG=[['부산광역시장애아동·발달장애인지원센터','051-714-7241','대표 051-714-7360','https://www.broso.or.kr/busan','동구 조방로 14 동일타워 8층 (누리집 주소. 방문 전 전화로 확인하세요)',['장애아동 개인별 지원계획 세우기','영유아 발달상담과 조기개입(6세 미만, 가정방문)','부모교육·부모상담·가족휴식','주간활동 등 발달장애인 서비스 연결']],
+const OG=[['부산광역시장애아동·발달장애인지원센터','051-714-7241','대표 051-714-7360','https://www.broso.or.kr/busan','부산진구 중앙대로 629-10 대휘빌딩 7층 (누리집 주소. 방문 전 전화로 확인하세요)',['장애아동 개인별 지원계획 세우기','영유아 발달상담과 조기개입(6세 미만, 가정방문)','부모교육·부모상담·가족휴식','주간활동 등 발달장애인 서비스 연결']],
 ['부산광역시장애인가족지원센터','051-892-2014','','https://bsfamily.co.kr','동구 중앙대로 264 커피타운빌딩 401호 (초량동)',['장애인 가족 상담(방문·전화·온라인)','가족 역량강화 프로그램','권리 옹호와 지역기관 연결']],
 ['우리아이발달지원단','051-790-6142','','https://www.rehabcenter.or.kr','연제구 중앙대로1150번길 15, 1층 열린상담실',['영유아 발달선별검사','검사 뒤 추적관리','아이에게 맞는 지원 연결']],
 ['부산광역시장애인종합복지관','051-790-6100','','https://www.rehabcenter.or.kr','연제구 중앙대로1150번길 15 (연산동)',['가족 상담과 맞춤형 종합컨설팅','재활치료·직업재활','평생교육·여성장애인 교육']],
