@@ -126,6 +126,10 @@ footer{margin-top:44px;border-top:1.5px solid var(--line);padding-top:16px;font-
 /* 교육청 로고(pen)와 승인 전 표시(draft). 승인을 받으면 draft와 '승인 검토 중인 시안' 문구, noindex를 지웁니다 */
 .pen{display:block;height:auto;background:#fff}#langs .pen{order:9;width:150px;margin-left:12px;background:none}#langs{align-items:center}#side .pen{display:none}@media(max-width:679px){#langs .pen{display:none}#side .pen{display:block;width:160px;margin:0 0 12px auto;background:none}}#side{padding-bottom:60px}footer .pen{float:right;width:170px;margin:0 0 10px 20px}@media(max-width:679px){footer .pen{float:none;width:160px;margin:0 0 10px auto}}#draft{position:fixed;left:12px;bottom:12px;z-index:5;background:#13233f;color:#fff;font-size:13px;font-weight:600;padding:5px 13px;border-radius:15px}@media(max-width:679px){#draft{bottom:66px;font-size:12px}html:not([lang=ko]) #draft{bottom:116px}}@media print{#draft{display:none}}
 .hero .in{position:relative;z-index:1}.map svg{overflow:visible}.map svg g[aria-hidden]{pointer-events:none}.fw{animation:fw 6s ease-in-out infinite}@keyframes fw{0%,100%{opacity:.55;transform:scale(.94)}45%{opacity:1;transform:scale(1.03)}}.gl2{animation:gl 9s ease-in-out infinite alternate}.g3{animation-duration:12s}@keyframes gl{from{transform:translate(-8px,3px)}to{transform:translate(10px,-4px)}}.mst{position:relative}
+/* 단계 넘기기: PC는 탭 줄 오른쪽(stt), 모든 화면은 본문 아래(stb) */
+html:has(.stb){overscroll-behavior-x:none}#main{overflow-x:clip}.stt a,.stb a{display:flex;align-items:center;gap:9px;border:1px solid #a9c8f0;border-radius:10px;background:#fff;color:var(--ink);text-decoration:none;line-height:1.25}.stt a:hover,.stb a:hover{border-color:var(--blue)}.stt i,.stb i{font:700 24px/1 sans-serif;color:var(--blue);margin-top:-3px}.stt small,.stb small{display:block;font-size:12px;color:var(--soft)}.nx{text-align:right}
+.tb>.in:has(.stt){display:flex;justify-content:space-between;align-items:center;gap:12px}.stt{display:flex;gap:8px}.stt a{min-height:40px;padding:2px 12px;font-size:14px;white-space:nowrap}.stt small{display:none}.stb{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:34px}.stb a{min-height:58px;padding:8px 14px}.stb .nx{grid-column:2;justify-content:flex-end}
+@media(max-width:1099px){.stt a{min-width:44px;justify-content:center}.stt span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}@media(max-width:679px){.tb>.in:has(.stt){display:block}.stt{display:none}.stb a{padding:8px 11px;font-size:15px}}
 /* 션이 */
 .map{position:relative}.sy{position:absolute;left:38.4%;top:0;margin-top:38.7%;width:23.5%;height:auto;transform:translateY(-95.5%);pointer-events:none;filter:drop-shadow(0 4px 6px #0a4cc040)}.head .in{position:relative}.syb,.sys{border-radius:50%;background:#fff;object-fit:cover}.syb{position:absolute;right:clamp(16px,3.5vw,44px);top:-4px;width:100px;height:100px;border:3px solid #fff;box-shadow:0 4px 16px #1a63cf2e}.head .in:has(.syb) h1,.head .in:has(.syb) p{padding-right:116px}.head .in:has(.syb) p{max-width:none}
 @media(max-width:940px){.map{margin-top:44px}.sy{width:36%;left:32%;margin-top:27.2%}}@media(max-width:679px){.sy{width:44%;left:28%}.syb{width:62px;height:62px;top:-14px;border-width:2px}.head .in:has(.syb) h1{padding-right:66px}.head .in:has(.syb) p{padding-right:0}}
@@ -1965,6 +1969,9 @@ ${field('stage','지금 있는 단계',`<select id="stage" data-c="stage">${S.ma
 ${going.length?`<section><h2>진행 중인 신청</h2><ul class="list">${going.map(a=>`<li><a href="#${a.s}-apply" data-a="goto" data-id="${a.id}"><b>${a.n}</b></a> <span class="tag on">${p.apply[a.id].st}</span></li>`).join('')}</ul></section>`:''}</div>`}
 const TAB={'':'할 일',find:'조회하기',apply:'신청하기'};
 let F={age:'',r:'',i:''};
+/* 이전·다음 단계로 넘기기: 보고 있던 탭(할 일·조회하기·신청하기)을 그대로 이어 갑니다 */
+const near2=(s,t)=>{const i=S.indexOf(s);return [S[i-1],S[i+1]].map(x=>x&&{n:x.m,h:'#'+x.id+(t?'-'+t:'')})};
+const stNav=(s,t,c)=>{const [p,n]=near2(s,t);return `<nav class="${c} noprt" aria-label="단계 넘기기">${p?`<a href="${p.h}" class="pv"><i aria-hidden="true">‹</i><span><small>이전 단계</small><b>${p.n}</b></span></a>`:''}${n?`<a href="${n.h}" class="nx"><span><small>다음 단계</small><b>${n.n}</b></span><i aria-hidden="true">›</i></a>`:''}</nav>`};
 function stage(s,t){let h='';const g=pct(s);
 if(t==='')h=`<section class="card"><div class="row sp"><h2>할 일</h2><span class="s">${g.t}개 중 ${g.n}개 완료</span></div><div class="pg" style="margin:6px 0 12px"><i style="width:${g.p}%"></i></div><p>할 일을 누르면 어디로 가서 무엇을 하는지 나옵니다. 사는 곳을 고르면 우리 동네 연락처로 바뀝니다.</p><div style="margin-top:12px">${guDong()}</div><ul class="tds">${todoL(s)}</ul></section><section><h2>알아두기</h2><div class="infos">${s.info.map((x,i)=>`<div class="info" id="in-${s.id}-${i}"><div class="row sp"><h3>${x[0]}</h3><span><button class="t" data-a="scrap-info" data-id="${s.id}" data-i="${i}">스크랩</button><button class="t" data-a="shinfo" data-id="${s.id}" data-i="${i}">공유하기</button></span></div>${x[1][0]==='<'?phT(x[1],1):'<p>'+phT(x[1],1)+'</p>'}</div>`).join('')}</div><p class="s" style="margin-top:10px">${BASE} 기준</p></section>`;
 if(t==='find')h=tool(s)+dir(s)+`<section><h2>공식 사이트에서 조회하기</h2>${links(s.lk)}</section>`;
@@ -1975,7 +1982,7 @@ if(t==='apply'){const all=s.id==='social'?benAll():A.filter(a=>a.s===s.id);let l
  if(s.id==='social'&&li.length){const has=Object.keys(BG).filter(k=>li.some(a=>a.g===k));if(!has.includes(BK))BK='';
   h=f+`<section><h2>종류별로 보기</h2><p class="s">지원 이름을 누르면 대상, 금액, 신청 방법, 준비물이 나옵니다.</p><div class="chips"><button data-a="bgrp" data-k="" aria-pressed="${!BK}">전체 ${li.length}</button>${has.map(k=>`<button data-a="bgrp" data-k="${k}" aria-pressed="${BK===k}">${BG[k]} ${li.filter(a=>a.g===k).length}</button>`).join('')}</div></section>`+(BK?`<section data-cap="99"><h2>${BG[BK]}</h2>${li.filter(a=>a.g===BK).map(apply).join('')}</section>`:`<section class="bix">${has.map(k=>`<div class="card"><h3>${BG[k]}</h3><ul>${li.filter(a=>a.g===k).map(a=>`<li><a href="#social-apply" data-a="bopen" data-id="${a.id}">${a.n}</a></li>`).join('')}</ul></div>`).join('')}</section>`)}
  else h=f+'<section><h2>신청할 것</h2>'+li.map(apply).join('')+(li.length?'':'<p>조건에 맞는 항목이 없습니다. 조건을 바꿔 보세요.</p>')+'</section>'}
-return `<div class="head"><div class="in"><h1>${s.n}</h1><p>${s.age} · ${s.lead}</p></div></div><div class="tb"><div class="in"><nav class="tabs" aria-label="${s.n} 메뉴">${Object.entries(TAB).map(([k,v])=>`<a href="#${s.id}${k?'-'+k:''}" ${k===t?'aria-current="page"':''}>${v}</a>`).join('')}</nav></div></div><div class="in">${h}</div>`}
+return `<div class="head"><div class="in"><h1>${s.n}</h1><p>${s.age} · ${s.lead}</p></div></div><div class="tb"><div class="in"><nav class="tabs" aria-label="${s.n} 메뉴">${Object.entries(TAB).map(([k,v])=>`<a href="#${s.id}${k?'-'+k:''}" ${k===t?'aria-current="page"':''}>${v}</a>`).join('')}</nav>${stNav(s,t,'stt')}</div></div><div class="in">${h}${stNav(s,t,'stb')}</div>`}
 const calc=(id,l,rows)=>{const v=drafts[dk(id)];return `<section class="card">${field(id,l,`<input id="${id}" type="date" data-dr data-c="re" value="${D(id)}">`)}${isD(v)?'<ul class="list" style="margin-top:12px">'+rows.map(([t,n])=>`<li class="row sp"><b>${t}</b><span>${kd(addD(v,n))} · ${dday(addD(v,n))}</span></li>`).join('')+'</ul>':'<p class="s" style="margin-top:8px">날짜를 넣으면 기한을 계산합니다.</p>'}</section>`};
 const guSel=guDong;
 const tl=n=>call(n);
@@ -2075,6 +2082,16 @@ $('sidein').innerHTML=`<img class="pen" src="img/pen-logo.svg" alt="부산광역
 main.innerHTML=(canSave?'':'<div class="in"><div class="note"><b>이 브라우저에서는 기록이 저장되지 않습니다.</b><p>비공개 창을 닫고 일반 창에서 열거나, 나가기 전에 기록을 내보내세요.</p></div></div>')+(s?stage(s,TAB[t]?t:''):V[id]?V[id]():home())+`<div class="in"><footer><img class="pen" src="img/pen-logo.svg" alt="부산광역시교육청" width="1365" height="378"><p>교육청 승인 검토 중인 시안입니다.</p><p style="margin-bottom:10px">본 사이트의 정보는 매월 1일 자동으로 업데이트 됩니다.</p><div><button class="b" data-a="notice">이용 안내</button><a class="b" href="#admin">관리자</a></div></footer></div>`;if(SY[cur])main.querySelector('.head .in')?.insertAdjacentHTML('afterbegin',`<img class="syb" src="img/shoni-${SY[cur]}.webp" alt="" width="100" height="100">`);if(cur==='near')drawK();if(!B.ready&&/^(talk|ask|admin)$/.test(cur)&&!B.go){B.go=1;loadB()}}
 const menu=o=>{$('side').classList.toggle('on',o);$('shade').hidden=!o};
 addEventListener('hashchange',()=>{if(location.hash!=='#memo')MG=false;menu(false);if(dlg.open)dlg.close();render();scrollTo(0,0);main.focus({preventScroll:true})});
+/* 휴대전화·태블릿: 단계 화면을 옆으로 밀면 이전·다음 단계로 갑니다. 화면 맨 가장자리는 브라우저의 뒤로 가기에 남겨 둡니다 */
+const stAt=u=>{const [id,t='']=(u.split('#')[1]||'').split('-');return [S.findIndex(x=>x.id===id),TAB[t]?t:'']};
+{let q=null;const o={passive:true};
+main.addEventListener('touchstart',e=>{q=null;const p=e.touches[0];if(e.touches.length>1||stAt(location.hash)[0]<0||p.clientX<24||p.clientX>innerWidth-24||(window.visualViewport?.scale||1)>1.05||e.target.closest('input:focus,textarea,[type=range],.kmap'))return;
+for(let n=e.target;n&&n!==main;n=n.parentElement)if(n.scrollWidth>n.clientWidth+2&&/auto|scroll/.test(getComputedStyle(n).overflowX))return;q=[p.clientX,p.clientY,e.timeStamp]},o);
+main.addEventListener('touchmove',e=>{if(e.touches.length>1)q=null},o);main.addEventListener('touchcancel',()=>q=null,o);
+main.addEventListener('touchend',e=>{if(!q)return;const p=e.changedTouches[0],x=p.clientX-q[0],y=p.clientY-q[1],ms=e.timeStamp-q[2];q=null;
+if(Math.abs(x)<70||Math.abs(x)<Math.abs(y)*2||ms>700||String(getSelection()))return;const [i,t]=stAt(location.hash),g=near2(S[i],t)[x<0?1:0];if(g)location.hash=g.h},o)}
+addEventListener('hashchange',e=>{const a=stAt(e.oldURL)[0],b=stAt(e.newURL)[0];if(a<0||b<0||a===b||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+for(const n of main.querySelectorAll('.head>.in,.tb+.in'))n.animate?.([{opacity:0,transform:`translateX(${b>a?36:-36}px)`},{opacity:1,transform:'none'}],{duration:220,easing:'ease-out'})});
 /* 대화상자 */
 const dlg=$('dlg');let onOk=null;
 function ask(t,h,ok,l='저장'){onOk=ok;dlg.innerHTML=`<form data-f="dlg"><h2>${t}</h2>${h}<div class="row"><button class="b p">${l}</button><button type="button" class="b" data-a="close">닫기</button></div></form>`;if(!dlg.open)dlg.showModal();dlg.querySelector('input,textarea,button')?.focus()}
@@ -2294,6 +2311,7 @@ const TDT=`부산시 전체|all of Busan|整个釜山|釜山全体|toàn Busan
 위치|Map|位置|地図|Vị trí
 접기|Show less|收起|閉じる|Thu gọn
 지금 단계|Current stage|当前阶段|今の段階|Giai đoạn hiện tại
+이전 단계|Previous stage|上一阶段|前の段階|Giai đoạn trước
 다음 단계|Next stage|下一阶段|次の段階|Giai đoạn tiếp theo
 사이트 전체 검색|Search the whole site|搜索全站|サイト全体を検索|Tìm toàn trang
 서비스, 할 일, 기관, 내 메모를 한 번에 찾습니다.|Search services, to-dos, organizations and your memos at once.|一次搜索服务、待办、机构和我的便签。|サービス、すること、機関、自分のメモを一度に探します。|Tìm dịch vụ, việc cần làm, cơ quan và ghi chú cùng lúc.
