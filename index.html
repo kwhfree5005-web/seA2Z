@@ -1935,7 +1935,7 @@ ${f?`<a href="#${f.s}-apply" data-a="goto" data-id="${f.id}"><b>진행 중인 �
 <a href="#fit"><b>나에게 맞는 서비스</b><span>${y===null?'나이와 상황으로 고르기':`신청할 수 있는 것 ${A.filter(a=>fits(a,y)).length}가지`}</span></a></div>`}
 function home(){const p=P(),cur=S.find(s=>s.id===p.stage),tot=S.reduce((a,s)=>a+s.ck.length,0),dn=S.reduce((a,s)=>a+pct(s).n,0),nx=nextList(),m=months(p.birth);
 const going=A.filter(a=>['준비 중','신청함','심사 중'].includes(p.apply[a.id]?.st)),todo=cur.ck.map((c,i)=>[c,i]).filter(([,i])=>!(p.ck[cur.id]||[]).includes(i)).slice(0,3);
-return `<div class="hero"><div class="in"><h1>삶의 모든 단계를 <span class="hl">함께합니다</span></h1><p>부산에 사는 장애인과 가족을 위한 안내입니다.<br>발달이 걱정되는 첫날부터 성인기의 삶까지, 단계를 눌러 알아보고 신청하고 기록하세요.</p><form class="sfind" data-f="find" role="search"><input id="hq" type="search" placeholder="예: 언어치료, 통학비, 두리발" aria-label="사이트 전체 검색"><button class="b p">찾기</button></form>${steps(cur,todo,going)}</div>${map()}</div>${backNote()}
+return `<div class="hero"><div class="in"><h1>삶의 모든 단계를 <span class="hl">함께합니다</span></h1><p>부산의 장애인과 가족 여러분의 오늘과 내일을 응원합니다.<br>발달을 살피는 첫걸음부터 성인기의 삶까지, 필요한 정보와 서비스를 정성껏 안내해 드립니다.</p><form class="sfind" data-f="find" role="search"><input id="hq" type="search" placeholder="예: 언어치료, 통학비, 두리발" aria-label="사이트 전체 검색"><button class="b p">찾기</button></form>${steps(cur,todo,going)}</div>${map()}</div>${backNote()}
 <div class="in"><section class="now"><div><div class="row sp"><h2>지금 할 일</h2><a class="s" href="#${cur.id}">${cur.n} 열기</a></div>
 ${todo.length?`<div class="ck">${todo.map(([c,i])=>`<div class="row" style="flex-wrap:nowrap"><label><input type="checkbox" id="h-${i}" data-c="ck" data-id="${cur.id}" data-i="${i}" aria-label="${c} 마침"></label><a href="#${cur.id}" data-a="gtd" data-k="${cur.id}-${i}">${c}</a></div>`).join('')}</div>`:'<div class="row"><img class="sys" src="img/shoni-fairy.webp" alt="" width="64" height="64"><p>이 단계의 할 일을 모두 마쳤습니다.</p></div>'}
 ${field('stage','지금 있는 단계',`<select id="stage" data-c="stage">${S.map(s=>`<option value="${s.id}" ${s.id===p.stage?'selected':''}>${s.n}</option>`).join('')}</select>`)}</div>
@@ -2249,8 +2249,8 @@ const TDT=`부산시 전체|all of Busan|整个釜山|釜山全体|toàn Busan
 내정보 이사|Move to a new device|换新设备|新しい端末へ引っ越し|Chuyển sang máy mới
 삶의 모든 단계를|At every stage of life,|人生的每个阶段，|人生のすべての段階に|Trong mọi giai đoạn cuộc đời,
 함께합니다|we are with you|与您同行|寄り添います|chúng tôi luôn đồng hành
-부산에 사는 장애인과 가족을 위한 안내입니다.|A guide for people with disabilities and their families in Busan.|为居住在釜山的残疾人及其家人提供的指南。|釜山で暮らす障害のある方と家族のための案内です。|Hướng dẫn dành cho người khuyết tật và gia đình sống ở Busan.
-발달이 걱정되는 첫날부터 성인기의 삶까지, 단계를 눌러 알아보고 신청하고 기록하세요.|From the first worry about development to adult life: tap a stage to learn, apply and keep records.|从最初担心发育到成年生活，点击各阶段即可了解、申请和记录。|発達が気になった日から成人期まで、段階を押して調べ、申請し、記録しましょう。|Từ ngày đầu lo lắng về sự phát triển đến khi trưởng thành: nhấn từng giai đoạn để tìm hiểu, đăng ký và ghi lại.
+부산의 장애인과 가족 여러분의 오늘과 내일을 응원합니다.|We stand with people with disabilities and their families in Busan, today and tomorrow.|我们支持釜山的残疾人及其家人的今天与明天。|釜山の障害のある方とご家族の、今日と明日を応援します。|Chúng tôi luôn ủng hộ người khuyết tật và gia đình tại Busan, hôm nay và mai sau.
+발달을 살피는 첫걸음부터 성인기의 삶까지, 필요한 정보와 서비스를 정성껏 안내해 드립니다.|From the first developmental check to adult life, we carefully guide you to the information and services you need.|从最初的发育检查到成年生活，我们用心为您介绍所需的信息与服务。|発達を見守る第一歩から成人期の暮らしまで、必要な情報とサービスを心を込めてご案内します。|Từ bước đầu theo dõi phát triển đến cuộc sống trưởng thành, chúng tôi tận tâm hướng dẫn thông tin và dịch vụ quý vị cần.
 등록·사회서비스|Registration|登记·服务|登録・福祉|Đăng ký & DV
 영유아 기관|Early childhood|婴幼儿机构|乳幼児機関|Mầm non
 진단·선정·배치|Evaluation|诊断·安置|診断・配置|Đánh giá
