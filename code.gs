@@ -1,5 +1,5 @@
 /**
- * 특수교육 A2Z — 질문하기 · 정보교류 저장소
+ * 생애길잡이 — 질문하기 · 정보교류 저장소
  * 구글 스프레드시트 > 확장 프로그램 > Apps Script 에 붙여 넣고 웹 앱으로 배포합니다.
  * 관리자 비밀번호: 프로젝트 설정 > 스크립트 속성에 ADMIN 이라는 이름으로 넣습니다. (이 파일에 적지 마세요)
  */
@@ -55,7 +55,7 @@ function add_(o) {
   sh.getRange(at, 1, 1, COL.length).setNumberFormat('@').setValues([line_(r)]);
   try {
     var to = Session.getEffectiveUser().getEmail(), kind = { q: '질문', p: '정보교류 글', c: '댓글', r: '신고' }[r.k];
-    if (to && MailApp.getRemainingDailyQuota() > 5) MailApp.sendEmail(to, '[특수교육 A2Z] 새 ' + kind + '이 왔습니다', '사이트의 관리자 화면에서 확인해 주세요.');
+    if (to && MailApp.getRemainingDailyQuota() > 5) MailApp.sendEmail(to, '[생애길잡이] 새 ' + kind + '이 왔습니다', '사이트의 관리자 화면에서 확인해 주세요.');
   } catch (err) {}
   return { ok: true, item: strip_(r) };
 }
