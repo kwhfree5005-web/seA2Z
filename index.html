@@ -1630,7 +1630,7 @@ const sel3=(id,k,l,no,yes)=>field(id,l,`<select id="${id}" data-c="flt" data-k="
 const FG={check:'발달 확인',early:'어린이집·유치원',assess:'특수교육 선정·배치',school:'학교 교육서비스',career:'진로·직업'};
 function fit(){const age=fAge(),l=A.filter(a=>fits(a,age)),gl=(o,k)=>Object.keys(o).map(g=>[o[g],l.filter(a=>k(a)===g)]).filter(x=>x[1].length),box=x=>`<div class="bix">${x.map(([n,a])=>`<div class="card"><h3>${n}</h3><ul>${a.map(a=>`<li><a href="#${a.s}-apply" data-a="goto" data-id="${a.id}">${a.n}</a></li>`).join('')}</ul></div>`).join('')}</div>`,c=CT.find(c=>P().gu&&c[2].split(' ').includes(P().gu));
 const ed=gl(FG,a=>BG[a.g]?'':a.s),so=gl(BG,a=>a.g);
-return page('우리 아이 맞춤 목록','나이와 상황을 고르면 신청할 수 있는 것만 모아 보여 줍니다.',`<section class="card"><div class="form">${field('fa','만 나이',`<input id="fa" type="number" min="0" max="120" inputmode="numeric" data-c="flt" data-k="age" value="${age??''}">`)}${sel3('fr','r','장애 등록','아직 안 했어요','했어요')}${sel3('ft','t','특수교육대상자 선정','아직 안 됐어요','됐어요')}${sel3('fi','i','기초수급·차상위','아니에요','맞아요')}</div><div style="margin-top:12px">${guDong()}</div><p class="s" style="margin-top:8px">${l.length}개를 찾았습니다. 최종 대상 여부는 접수 기관이 정합니다.</p></section>
+return page('나에게 맞는 서비스','나이와 상황을 고르면 신청할 수 있는 것만 모아 보여 줍니다.',`<section class="card"><div class="form">${field('fa','만 나이',`<input id="fa" type="number" min="0" max="120" inputmode="numeric" data-c="flt" data-k="age" value="${age??''}">`)}${sel3('fr','r','장애 등록','아직 안 했어요','했어요')}${sel3('ft','t','특수교육대상자 선정','아직 안 됐어요','됐어요')}${sel3('fi','i','기초수급·차상위','아니에요','맞아요')}</div><div style="margin-top:12px">${guDong()}</div><p class="s" style="margin-top:8px">${l.length}개를 찾았습니다. 최종 대상 여부는 접수 기관이 정합니다.</p></section>
 ${ed.length?`<section><h2>교육서비스</h2>${box(ed)}</section>`:''}${so.length?`<section><h2>사회서비스</h2>${box(so)}</section>`:''}
 ${gi()<0?'':office()}${c?`<section class="card"><h2>우리 동네 특수교육지원센터</h2><p><b>${c[0]}</b> ${call(c[1])}</p></section>`:''}`)}
 let BK='';
@@ -1901,10 +1901,10 @@ function steps(cur,todo,going){const g=pct(cur),p=P(),m=months(p.birth),y=m===nu
 return `<div class="go"><a href="#${cur.id}" ${t?`data-a="gtd" data-k="${cur.id}-${t[1]}"`:''}><b>지금 ${esc(nmI(p.nick))}의 발걸음<i aria-label="할 일 ${g.t}개 중 ${g.n}개 마침">${g.n}/${g.t}</i></b><span>${t?'다음: '+t[0]:cur.n+' 모두 마침'}</span></a>
 <a href="#near"><b>우리 동네 서비스</b><span>${k?`${p.gu} 제공기관 ${k}곳`:'사는 곳 고르기'}</span></a>
 ${f?`<a href="#${f.s}-apply" data-a="goto" data-id="${f.id}"><b>진행 중인 신청</b><span>${f.n}${going.length>1?` 외 ${going.length-1}건`:''} · ${p.apply[f.id].st}</span></a>`:`<a href="#${n?cur.id:'social'}-apply"><b>지금 신청할 것</b><span>${n?cur.n+' '+n:'사회서비스 '+ac('social')}가지</span></a>`}
-<a href="#fit"><b>우리 아이 맞춤 목록</b><span>${y===null?'나이와 상황으로 고르기':`신청할 수 있는 것 ${A.filter(a=>fits(a,y)).length}가지`}</span></a></div>`}
+<a href="#fit"><b>나에게 맞는 서비스</b><span>${y===null?'나이와 상황으로 고르기':`신청할 수 있는 것 ${A.filter(a=>fits(a,y)).length}가지`}</span></a></div>`}
 function home(){const p=P(),cur=S.find(s=>s.id===p.stage),tot=S.reduce((a,s)=>a+s.ck.length,0),dn=S.reduce((a,s)=>a+pct(s).n,0),nx=nextList(),m=months(p.birth);
 const going=A.filter(a=>['준비 중','신청함','심사 중'].includes(p.apply[a.id]?.st)),todo=cur.ck.map((c,i)=>[c,i]).filter(([,i])=>!(p.ck[cur.id]||[]).includes(i)).slice(0,3);
-return `<div class="hero"><div class="in"><h1>${esc(p.nick)}의 길, 함께 합니다</h1><p>부산에 사는 아이와 가족을 위한 안내입니다.<br>발달이 걱정되는 첫날부터 성인기의 삶까지, 단계를 눌러 알아보고 신청하고 기록하세요.</p><form class="sfind" data-f="find" role="search"><input id="hq" type="search" placeholder="예: 언어치료, 통학비, 두리발" aria-label="사이트 전체 검색"><button class="b p">찾기</button></form>${steps(cur,todo,going)}</div>${map()}</div>${backNote()}
+return `<div class="hero"><div class="in"><h1>삶의 모든 단계를 함께합니다</h1><p>부산에 사는 장애인과 가족을 위한 안내입니다.<br>발달이 걱정되는 첫날부터 성인기의 삶까지, 단계를 눌러 알아보고 신청하고 기록하세요.</p><form class="sfind" data-f="find" role="search"><input id="hq" type="search" placeholder="예: 언어치료, 통학비, 두리발" aria-label="사이트 전체 검색"><button class="b p">찾기</button></form>${steps(cur,todo,going)}</div>${map()}</div>${backNote()}
 <div class="in"><section class="now"><div><div class="row sp"><h2>지금 할 일</h2><a class="s" href="#${cur.id}">${cur.n} 열기</a></div>
 ${todo.length?`<div class="ck">${todo.map(([c,i])=>`<div class="row" style="flex-wrap:nowrap"><label><input type="checkbox" id="h-${i}" data-c="ck" data-id="${cur.id}" data-i="${i}" aria-label="${c} 마침"></label><a href="#${cur.id}" data-a="gtd" data-k="${cur.id}-${i}">${c}</a></div>`).join('')}</div>`:'<p>이 단계의 할 일을 모두 마쳤습니다.</p>'}
 ${field('stage','지금 있는 단계',`<select id="stage" data-c="stage">${S.map(s=>`<option value="${s.id}" ${s.id===p.stage?'selected':''}>${s.n}</option>`).join('')}</select>`)}</div>
@@ -2012,7 +2012,7 @@ backup:()=>page('내정보 이사','기록을 파일 하나로 내보내 다른 
 <div class="card"><h2>2. 새 기기에서 가져오기</h2><p style="margin:8px 0">받은 파일을 고르세요. 이미 있는 기록은 지우지 않고 합칩니다.</p>${field('file','백업 파일',`<input id="file" type="file" accept=".json,application/json" data-c="file">`)}<details style="margin-top:10px"><summary>복사한 글자로 가져오기</summary><textarea id="paste" aria-label="복사한 백업 글자"></textarea><button class="b" data-a="paste">가져오기</button></details></div></section>
 <div class="note"><b>백업 파일에는 아이의 민감한 정보가 들어 있습니다.</b><p>비밀번호로 잠기지 않으니 공용 컴퓨터나 단체 대화방에 올리지 마세요. 기록은 이 기기의 브라우저에만 있어, 방문 기록을 지우면 함께 사라질 수 있습니다. 한 달에 한 번은 백업하세요.</p></div>
 <section><h2>기록장</h2><ul class="list">${db.ps.map(p=>`<li class="row sp"><div><b>${esc(p.nick)}</b> ${p.id===db.cur?'<span class="tag on">사용 중</span>':''}<div class="s">메모 ${p.memos.length} · 스크랩 ${p.scraps.length}</div></div><div>${p.id===db.cur?'<button class="t" data-a="prof">별명 고치기</button>':`<button class="t" data-a="use" data-id="${p.id}">열기</button>`}<button class="t" data-a="p-del" data-id="${p.id}">지우기</button></div></li>`).join('')}</ul><button class="b" data-a="p-new">기록장 추가</button></section>`)};
-const TL={memo:'메모·신청 현황·스크랩',fit:'우리 아이 맞춤 목록',print:'상담용 한 장 인쇄',search:'사이트 전체 검색',backup:'내정보 이사'};
+const TL={memo:'메모·신청 현황·스크랩',fit:'나에게 맞는 서비스',print:'상담용 한 장 인쇄',search:'사이트 전체 검색',backup:'내정보 이사'};
 function render(){const see=/^#see-(\w+)$/.exec(location.hash),sa=see&&A.find(a=>a.id===see[1]);if(sa){openA.add(sa.id);BK=sa.g||'';history.replaceState(null,'','#'+sa.s+'-apply');setTimeout(()=>document.querySelector(`[data-ap="${sa.id}"]`)?.scrollIntoView({block:'start'}),120)}
 const go=/^#(in|do)-(\w+)-(\d+)$/.exec(location.hash);if(go&&S.some(s=>s.id===go[2])){const k=go[2]+'-'+go[3];if(go[1]==='do')OT.add(k);history.replaceState(null,'','#'+go[2]);setTimeout(()=>$((go[1]==='do'?'td-':'in-')+k)?.scrollIntoView({block:'start'}),120)}
 if(/-log$/.test(location.hash))history.replaceState(null,'','#memo');const h=location.hash.slice(1)||'home',[id,t='']=h.replace(/^(place|service|register|benefit)(?=-|$)/,k=>OLDS[k][0]).split('-'),s=S.find(x=>x.id===id),p=P(),cur=s?s.id:V[id]?id:'home';
@@ -2212,7 +2212,8 @@ const TDT=`부산시 전체|all of Busan|整个釜山|釜山全体|toàn Busan
 찾아볼 말|Search words|搜索词|検索する言葉|Từ cần tìm
 찾을 말|Search words|搜索词|検索する言葉|Từ cần tìm
 내정보 이사|Move to a new device|换新设备|新しい端末へ引っ越し|Chuyển sang máy mới
-부산에 사는 아이와 가족을 위한 안내입니다.|A guide for children and families living in Busan.|为居住在釜山的孩子和家庭提供的指南。|釜山で暮らす子どもと家族のための案内です。|Hướng dẫn dành cho trẻ em và gia đình sống ở Busan.
+삶의 모든 단계를 함께합니다|With you at every stage of life|陪伴人生的每个阶段|人生のすべての段階に寄り添います|Đồng hành trong mọi giai đoạn cuộc đời
+부산에 사는 장애인과 가족을 위한 안내입니다.|A guide for people with disabilities and their families in Busan.|为居住在釜山的残疾人及其家人提供的指南。|釜山で暮らす障害のある方と家族のための案内です。|Hướng dẫn dành cho người khuyết tật và gia đình sống ở Busan.
 발달이 걱정되는 첫날부터 성인기의 삶까지, 단계를 눌러 알아보고 신청하고 기록하세요.|From the first worry about development to adult life: tap a stage to learn, apply and keep records.|从最初担心发育到成年生活，点击各阶段即可了解、申请和记录。|発達が気になった日から成人期まで、段階を押して調べ、申請し、記録しましょう。|Từ ngày đầu lo lắng về sự phát triển đến khi trưởng thành: nhấn từng giai đoạn để tìm hiểu, đăng ký và ghi lại.
 발달 살피기|Development|发育观察|発達の確認|Phát triển
 등록·사회서비스|Registration|登记·服务|登録・福祉|Đăng ký & DV
@@ -2515,7 +2516,7 @@ TV 수신료 면제|TV license fee exemption|免除电视收视费|テレビ受�
 기록장|Notebook|记录本|記録帳|Sổ ghi
 날짜|Date|日期|日付|Ngày
 색|Color|颜色|色|Màu
-우리 아이 맞춤 목록|List for my child|适合我孩子的清单|わが子に合うリスト|Danh sách cho con tôi
+나에게 맞는 서비스|Services for me|适合我的服务|自分に合うサービス|Dịch vụ phù hợp với tôi
 상담용 한 장 인쇄|Print a one-page summary|打印一页咨询资料|相談用に1枚印刷|In một trang để tư vấn
 나이와 상황을 고르면 신청할 수 있는 것만 모아 보여 줍니다.|Choose age and situation to see only what you can apply for.|选择年龄和情况，只显示可以申请的项目。|年齢と状況を選ぶと、申請できるものだけを表示します。|Chọn tuổi và hoàn cảnh để chỉ xem những gì có thể đăng ký.
 특수교육대상자 선정|Special education eligibility|特殊教育对象选定|特別支援教育の対象認定|Được công nhận GD đặc biệt
